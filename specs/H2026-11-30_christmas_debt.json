@@ -1,0 +1,50 @@
+{
+ "scenes": [
+  {
+   "type": "paper",
+   "lines": [
+    "Christmas lasts",
+    "one day."
+   ],
+   "seconds": 3.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "The credit card",
+    "lasts all year."
+   ],
+   "seconds": 3.2
+  },
+  {
+   "type": "punch",
+   "text": "DON'T\nFINANCE\nTHE TINSEL.",
+   "seconds": 1.8
+  },
+  {
+   "type": "toggles",
+   "off": "Credit",
+   "on": "Cash",
+   "seconds": 2.3
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Being skint in January",
+    "is a shit present."
+   ],
+   "seconds": 3.6,
+   "per_word": 0.3,
+   "size": 72
+  },
+  {
+   "type": "clock",
+   "text": "Set the limit now.",
+   "seconds": 2.2
+  },
+  {
+   "type": "outro",
+   "seconds": 2.6
+  }
+ ]
+}

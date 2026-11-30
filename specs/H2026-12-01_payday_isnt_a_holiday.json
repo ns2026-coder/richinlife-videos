@@ -1,0 +1,49 @@
+{
+ "scenes": [
+  {
+   "type": "paper",
+   "lines": [
+    "Day one:",
+    "rich as hell."
+   ],
+   "seconds": 3.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Day twenty:",
+    "beans on toast."
+   ],
+   "seconds": 3.0
+  },
+  {
+   "type": "punch",
+   "text": "PAYDAY\nISN'T A\nHOLIDAY.",
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Plan the money",
+    "before it lands."
+   ],
+   "seconds": 3.2,
+   "per_word": 0.34
+  },
+  {
+   "type": "toggles",
+   "off": "Splurge",
+   "on": "Plan",
+   "seconds": 2.3
+  },
+  {
+   "type": "clock",
+   "text": "Where's it going?",
+   "seconds": 2.2
+  },
+  {
+   "type": "outro",
+   "seconds": 2.6
+  }
+ ]
+}

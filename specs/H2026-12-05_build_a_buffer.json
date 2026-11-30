@@ -1,0 +1,50 @@
+{
+ "scenes": [
+  {
+   "type": "paper",
+   "lines": [
+    "The boiler breaks.",
+    "The car dies."
+   ],
+   "seconds": 3.2
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Same week.",
+    "Always."
+   ],
+   "seconds": 2.4
+  },
+  {
+   "type": "punch",
+   "text": "BUILD\nA\nBUFFER.",
+   "seconds": 1.6
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Cash stops one bad week",
+    "becoming a shit year."
+   ],
+   "seconds": 3.8,
+   "per_word": 0.3,
+   "size": 68
+  },
+  {
+   "type": "toggles",
+   "off": "Panic",
+   "on": "Prepared",
+   "seconds": 2.3
+  },
+  {
+   "type": "clock",
+   "text": "Start this payday.",
+   "seconds": 2.2
+  },
+  {
+   "type": "outro",
+   "seconds": 2.6
+  }
+ ]
+}

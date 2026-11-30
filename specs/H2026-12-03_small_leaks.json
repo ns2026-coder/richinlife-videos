@@ -1,0 +1,53 @@
+{
+ "scenes": [
+  {
+   "type": "paper",
+   "lines": [
+    "\u00a35 here.",
+    "\u00a35 there."
+   ],
+   "seconds": 2.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Every day",
+    "for a year?"
+   ],
+   "seconds": 2.6
+  },
+  {
+   "type": "punch",
+   "text": "\u00a31,825.",
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Small leaks",
+    "sink big ships."
+   ],
+   "seconds": 3.0,
+   "per_word": 0.34
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Find the leak.",
+    "Fix the bloody leak."
+   ],
+   "seconds": 3.4,
+   "per_word": 0.3,
+   "size": 72
+  },
+  {
+   "type": "clock",
+   "text": "What's yours?",
+   "seconds": 2.0
+  },
+  {
+   "type": "outro",
+   "seconds": 2.6
+  }
+ ]
+}

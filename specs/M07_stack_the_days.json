@@ -1,0 +1,65 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "paper",
+   "lines": [
+    "One good day"
+   ],
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "changes nothing."
+   ],
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "A hundred of them"
+   ],
+   "seconds": 1.9
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "change everything."
+   ],
+   "seconds": 1.9
+  },
+  {
+   "type": "punch",
+   "text": "STACK\nTHE\nDAYS.",
+   "seconds": 1.8
+  },
+  {
+   "type": "picture",
+   "pic": "stairs",
+   "text": "DAY BY\nDAY",
+   "seconds": 2.4
+  },
+  {
+   "type": "toggles",
+   "off": "Someday",
+   "on": "Today",
+   "seconds": 2.0
+  },
+  {
+   "type": "picture",
+   "pic": "wide",
+   "text": "BUILT\nDAILY",
+   "seconds": 2.4
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Win today."
+   ],
+   "seconds": 1.8
+  }
+ ]
+}

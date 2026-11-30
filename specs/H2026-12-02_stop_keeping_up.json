@@ -1,0 +1,53 @@
+{
+ "scenes": [
+  {
+   "type": "paper",
+   "lines": [
+    "Their car",
+    "is on finance."
+   ],
+   "seconds": 3.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Their stress",
+    "is too."
+   ],
+   "seconds": 2.6
+  },
+  {
+   "type": "punch",
+   "text": "STOP\nKEEPING\nUP.",
+   "seconds": 1.6
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Nobody gives a damn",
+    "what you drive."
+   ],
+   "seconds": 3.4,
+   "per_word": 0.3,
+   "size": 72
+  },
+  {
+   "type": "toggles",
+   "off": "Impressing",
+   "on": "Building",
+   "seconds": 2.3
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Run your",
+    "own race."
+   ],
+   "seconds": 2.6
+  },
+  {
+   "type": "outro",
+   "seconds": 2.6
+  }
+ ]
+}

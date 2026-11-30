@@ -1,0 +1,52 @@
+{
+ "scenes": [
+  {
+   "type": "paper",
+   "lines": [
+    "Flexing feels good."
+   ],
+   "seconds": 2.4
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "For about",
+    "a week."
+   ],
+   "seconds": 2.4
+  },
+  {
+   "type": "punch",
+   "text": "BORING\nBUILDS\nWEALTH.",
+   "seconds": 1.8
+  },
+  {
+   "type": "toggles",
+   "off": "Flexing",
+   "on": "Building",
+   "seconds": 2.3
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Same habits.",
+    "Every month."
+   ],
+   "seconds": 3.0,
+   "per_word": 0.34
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Boring as hell.",
+    "Rich in life."
+   ],
+   "seconds": 3.2,
+   "per_word": 0.32
+  },
+  {
+   "type": "outro",
+   "seconds": 2.6
+  }
+ ]
+}

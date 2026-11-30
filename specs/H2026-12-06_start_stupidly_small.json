@@ -1,0 +1,51 @@
+{
+ "scenes": [
+  {
+   "type": "paper",
+   "lines": [
+    "\"\u00a310 is too small",
+    "to matter.\""
+   ],
+   "seconds": 3.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "\u00a310 a week",
+    "is \u00a3520 a year."
+   ],
+   "seconds": 3.2,
+   "per_word": 0.34
+  },
+  {
+   "type": "punch",
+   "text": "START\nSTUPIDLY\nSMALL.",
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Waiting for 'enough'",
+    "gets you fuck all."
+   ],
+   "seconds": 3.4,
+   "per_word": 0.3,
+   "size": 72
+  },
+  {
+   "type": "toggles",
+   "off": "Someday",
+   "on": "Today",
+   "seconds": 2.3
+  },
+  {
+   "type": "clock",
+   "text": "If not now, when?",
+   "seconds": 2.2
+  },
+  {
+   "type": "outro",
+   "seconds": 2.6
+  }
+ ]
+}

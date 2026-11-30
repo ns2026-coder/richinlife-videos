@@ -1,0 +1,60 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "paper",
+   "lines": [
+    "Your future self"
+   ],
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "is watching",
+    "you right now."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "punch",
+   "text": "MAKE\nTHEM\nPROUD.",
+   "seconds": 1.8
+  },
+  {
+   "type": "picture",
+   "pic": "road",
+   "text": "THE LONG\nROAD",
+   "seconds": 2.4
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Every choice today",
+    "is a vote."
+   ],
+   "seconds": 2.2
+  },
+  {
+   "type": "toggles",
+   "off": "Later",
+   "on": "Now",
+   "seconds": 2.0
+  },
+  {
+   "type": "picture",
+   "pic": "summit",
+   "text": "WORTH\nIT",
+   "seconds": 2.4
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Start today."
+   ],
+   "seconds": 1.8
+  }
+ ]
+}

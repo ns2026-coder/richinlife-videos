@@ -1,0 +1,67 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "paper",
+   "lines": [
+    "You're tired."
+   ],
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Do it tired."
+   ],
+   "seconds": 1.8
+  },
+  {
+   "type": "punch",
+   "text": "TIRED\nIS NOT\nA REASON.",
+   "seconds": 1.8
+  },
+  {
+   "type": "picture",
+   "pic": "stairs",
+   "text": "ONE MORE\nSTEP",
+   "seconds": 2.4
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Nobody claps",
+    "on the bad days."
+   ],
+   "seconds": 2.2
+  },
+  {
+   "type": "toggles",
+   "off": "Excuses",
+   "on": "Effort",
+   "seconds": 2.0
+  },
+  {
+   "type": "picture",
+   "pic": "arms",
+   "text": "KEEP\nGOING",
+   "seconds": 2.2
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "The days you",
+    "don't feel like it"
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "count double."
+   ],
+   "seconds": 1.8
+  }
+ ]
+}
