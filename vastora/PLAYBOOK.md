@@ -1,0 +1,55 @@
+# Vastora TikTok video playbook
+
+How the weekly Vastora video run works. Store: hellovastora.com (Shopify "Vastora", GBP). TikTok is posted through Metricool (brand id 8432316, timezone Europe/London).
+
+## Hard rules (from Norman)
+- **Every video has a voiceover. None go out silent.** TikTok won't add automatic music to video posts through Metricool.
+- **Every video shows `hellovastora.com`**: small along the bottom the whole way through, then an "Order now at / hellovastora.com" end card on the last clip.
+- Only post videos for products that are **ACTIVE in Shopify**. Check first, because a video for a draft product sends people to a dead page.
+- Never post the Beckett clips as they are. Re-cut them, blur out other creators' burned-in captions, add our own captions and remove the original audio.
+- Don't make videos for the Wine Pump (TikTok doesn't allow ads that promote alcohol) or the Laser Slingshot.
+- Keep claims honest: the charger is 1500mAh, a top-up and not a full charge. The football reflects light and doesn't glow.
+
+## Assets
+- `clips/<product>/adN.mp4`: original Beckett ad clips (576x1024 or 540x960)
+- `tools/build.py`: the ffmpeg builder (scale to 1080x1920, blur bands, Poppins Bold captions, link on every video, end card). `seg(file, start, end, [blur bands as (top, bottom) height fractions], [caption lines], caption_y, end=False)`
+- Finished videos: `vastora_<product>_<n>.mp4`. Voiced versions end in `_voice.mp4`. Only the `_voice` versions get scheduled.
+
+## Burned-in caption positions to blur (fractions of the frame height)
+| Clip | Text band(s) | Notes |
+|---|---|---|
+| gamecase ad1 | 0.12–0.34 | |
+| gamecase ad2 | 0.14–0.31 | |
+| gamecase ad3 | 0.45–0.63 | |
+| gamecase ad4 | 0.10–0.24 and 0.58–0.72 | |
+| gamecase ad5 | 0.10–0.29 and 0.60–0.74 | |
+| gamecase ad6, ad7 | none | clean |
+| charger ad1 | 0.66–0.88 | |
+| charger ad2 | 0.28–0.47 (first 4s only) | later frames have text over the phone screen |
+| charger ad3 | none | clean |
+| football ad1 | none | clean night footage |
+| football ad2 | 0.08–0.36 | |
+| football ad3 | 0.15–0.36 | |
+| football ad4 | 0.08–0.46 | |
+| dispenser ad1 | top text plus a comment sticker around 0.55–0.70 | use sparingly |
+| dispenser ad2 | 0.03–0.40 | |
+| dispenser ad3 | US soda brands on screen | avoid |
+| dispenser ad4 | none | clean, 38s |
+| octopus ad1 | 0.15–0.33 and 0.80–0.95 | the original caption swears, so blur it fully |
+| octopus ad2 | none | clean |
+| octopus ad3 | 0.60–0.80, plus cartoon stickers at the end | avoid |
+| balloons ad1 | 0.08–0.36 and 0.48–0.62 | |
+| balloons ad2 | 0.15–0.32 | |
+| balloons ad3 | 0.08–0.45 | |
+| balloons ad4 | 0.08–0.42 | |
+
+## Voiceover
+- ElevenLabs voice **Cedric M** (`RC8oAA5RAiRVQbaOrbkz`), model `eleven_v4`, 1 take (generations_count 1). Flow "Vastora TikTok voiceovers - Game Case" (`KyxI9WDUf4obVvmNWWzL`), or a new flow per week.
+- Script: about 30–40 words, a hook first, ending "Order now at hello vastora dot com." UK English.
+- Get the take's `full_res_url` with creative_get_generations and download it with curl. Then mux: delay the voice by 0.3s, loudnorm I=-14, and freeze the last frame (`tpad`) if the voice runs longer than the video.
+
+## Posting
+- Push the videos to `ns2026-coder/richinlife-videos` under `vastora/`, then create the Metricool posts with the media URL `https://raw.githubusercontent.com/ns2026-coder/richinlife-videos/main/vastora/<file>`.
+- tiktokData: `privacyOption PUBLIC_TO_EVERYONE`, `commercialContentOwnBrand true`, `autoAddMusic false` (video posts reject true).
+- Slots: video at 12:30 every day (19:00 on days a photo post already has 12:30). Check getScheduledPosts first so nothing doubles up.
+- Captions: a short hook, then "Order at hellovastora.com 🔗", then 4–5 hashtags including #ukshop.
