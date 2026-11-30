@@ -51,5 +51,6 @@ How the weekly Vastora video run works. Store: hellovastora.com (Shopify "Vastor
 ## Posting
 - Push the videos to `ns2026-coder/richinlife-videos` under `vastora/`, then create the Metricool posts with the media URL `https://raw.githubusercontent.com/ns2026-coder/richinlife-videos/main/vastora/<file>`.
 - tiktokData: `privacyOption PUBLIC_TO_EVERYONE`, `commercialContentOwnBrand true`, `autoAddMusic false` (video posts reject true).
-- Slots: video at 12:30 every day (19:00 on days a photo post already has 12:30). Check getScheduledPosts first so nothing doubles up.
+- Slots: 12:30 and 19:00, at most 2 posts a day. Check getScheduledPosts first so nothing doubles up.
+- **Rotation (Norman's rule):** each day's posts must be different products. Never put the same product on two days in a row or twice in one day, counting photo AND video posts. Alternate products (A, B, A, B...). If there aren't enough products, leave the slot empty rather than repeat one.
 - Captions: a short hook, then "Order at hellovastora.com 🔗", then 4–5 hashtags including #ukshop.
