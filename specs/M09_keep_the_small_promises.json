@@ -1,0 +1,73 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "paper",
+   "lines": [
+    "You broke a promise"
+   ],
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "to yourself today."
+   ],
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Nobody noticed."
+   ],
+   "seconds": 1.7
+  },
+  {
+   "type": "punch",
+   "text": "EXCEPT\nYOU.",
+   "seconds": 1.7
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Every broken promise"
+   ],
+   "seconds": 1.9
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "teaches you",
+    "your word means nothing."
+   ],
+   "seconds": 2.3
+  },
+  {
+   "type": "picture",
+   "pic": "stairs",
+   "text": "SMALLER\nPROMISES",
+   "seconds": 2.4
+  },
+  {
+   "type": "toggles",
+   "off": "Big talk",
+   "on": "Small wins",
+   "seconds": 2.0
+  },
+  {
+   "type": "picture",
+   "pic": "wide",
+   "text": "KEEP YOUR\nWORD",
+   "seconds": 2.4
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Start with yourself."
+   ],
+   "seconds": 1.9
+  }
+ ]
+}
