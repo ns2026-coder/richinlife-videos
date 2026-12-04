@@ -1,0 +1,292 @@
+{
+ "slug": "pound_cost_averaging",
+ "title": "Pound cost averaging explained",
+ "yt": "Pound cost averaging explained with 3 numbers #shorts",
+ "tags": [
+  "pound cost averaging",
+  "investing basics",
+  "monthly investing",
+  "uk money"
+ ],
+ "hashtags": "#poundcostaveraging #investingforbeginners #moneytok #financetok #learnontiktok #moneytips #personalfinanceuk #richinlife",
+ "search": "Pound cost averaging explained (UK)",
+ "hook": "Same hundred pounds a month. But you paid seven pounds fifty a unit, not eight thirty three.",
+ "q": "Lump sum or monthly?",
+ "disc": "Simplified, illustrative example. Does not prevent losses. Capital at risk. Not financial advice.",
+ "foot": [
+  "Illustrative example. Not financial advice.",
+  "Investments can fall in value. Capital at risk."
+ ],
+ "thumb": [
+  {
+   "t": "Same £100",
+   "c": "white"
+  },
+  {
+   "t": "cheaper",
+   "c": "green"
+  },
+  {
+   "t": "units?",
+   "c": "yellow"
+  }
+ ],
+ "scenes": [
+  {
+   "kind": "stack",
+   "say": "Same hundred pounds a month. But you paid seven pounds fifty a unit, not eight thirty three.",
+   "cap": "Same £100 a month. But you paid £7.50 a unit, not £8.33.",
+   "foot": false,
+   "items": [
+    {
+     "t": "£7.50",
+     "s": "hero",
+     "c": "green"
+    },
+    {
+     "t": "not £8.33",
+     "s": "xl",
+     "c": "red",
+     "at": 0.35
+    },
+    {
+     "t": "a unit",
+     "s": "m",
+     "c": "white",
+     "at": 0.55
+    }
+   ]
+  },
+  {
+   "kind": "stack",
+   "say": "That's pound cost averaging, explained.",
+   "bg": "blue",
+   "items": [
+    {
+     "t": "Pound cost",
+     "s": "l",
+     "c": "white"
+    },
+    {
+     "t": "averaging",
+     "s": "xl",
+     "c": "yellow",
+     "at": 0.2
+    },
+    {
+     "t": "explained",
+     "s": "m",
+     "c": "muted",
+     "at": 0.45
+    }
+   ]
+  },
+  {
+   "kind": "question",
+   "say": "Quick one first. Lump sum, or a bit every month?",
+   "foot": false,
+   "lines": [
+    "Lump sum or",
+    "every month?"
+   ],
+   "options": [
+    "Lump sum",
+    "Monthly",
+    "Not yet"
+   ],
+   "pick": 1
+  },
+  {
+   "kind": "flow",
+   "say": "Pound cost averaging means investing the same amount regularly, whatever the price is doing.",
+   "cap": "Investing the same amount regularly, whatever the price is doing.",
+   "title": "How it works",
+   "nodes": [
+    {
+     "t": "Same amount",
+     "c": "white"
+    },
+    {
+     "t": "Every month",
+     "c": "yellow"
+    },
+    {
+     "t": "Whatever the price",
+     "c": "green"
+    }
+   ]
+  },
+  {
+   "kind": "count",
+   "say": "Say you put in one hundred pounds a month.",
+   "cap": "Say you put in £100 a month.",
+   "pre": "You invest",
+   "to": 100,
+   "prefix": "£",
+   "suffix": "",
+   "post": "every month",
+   "c": "green",
+   "dp": 0
+  },
+  {
+   "kind": "bars",
+   "say": "The price is ten pounds, then it drops to five, then it's back to ten.",
+   "cap": "The price is £10, then it drops to £5, then it's back to £10.",
+   "title": "Price per unit",
+   "items": [
+    {
+     "label": "Month 1",
+     "v": 10,
+     "show": "£10",
+     "c": "white"
+    },
+    {
+     "label": "Month 2",
+     "v": 5,
+     "show": "£5",
+     "c": "red"
+    },
+    {
+     "label": "Month 3",
+     "v": 10,
+     "show": "£10",
+     "c": "white"
+    }
+   ]
+  },
+  {
+   "kind": "bars",
+   "say": "So you buy ten units, then twenty, then ten.",
+   "cap": "So you buy 10 units, then 20, then 10.",
+   "title": "Units £100 buys",
+   "items": [
+    {
+     "label": "Month 1",
+     "v": 10,
+     "show": "10 units",
+     "c": "white"
+    },
+    {
+     "label": "Month 2",
+     "v": 20,
+     "show": "20 units",
+     "c": "green"
+    },
+    {
+     "label": "Month 3",
+     "v": 10,
+     "show": "10 units",
+     "c": "white"
+    }
+   ]
+  },
+  {
+   "kind": "stack",
+   "say": "That's forty units for three hundred pounds.",
+   "cap": "That's 40 units for £300.",
+   "items": [
+    {
+     "t": "40 units",
+     "s": "xl",
+     "c": "green"
+    },
+    {
+     "t": "for £300",
+     "s": "l",
+     "c": "white",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "kind": "versus",
+   "say": "Your average cost is seven pounds fifty a unit. But the average price was about eight pounds thirty three.",
+   "cap": "Your average cost is £7.50 a unit. But the average price was about £8.33.",
+   "a": {
+    "label": "Average price",
+    "value": "£8.33",
+    "c": "red"
+   },
+   "b": {
+    "label": "Your average cost",
+    "value": "£7.50",
+    "c": "green"
+   },
+   "lesson": "£300 ÷ 40 units = £7.50"
+  },
+  {
+   "kind": "stack",
+   "say": "When prices fall, the same money buys more.",
+   "bg": "green",
+   "items": [
+    {
+     "t": "Price falls",
+     "s": "l",
+     "c": "red"
+    },
+    {
+     "t": "£100 buys more",
+     "s": "l",
+     "c": "green",
+     "at": 0.35
+    }
+   ]
+  },
+  {
+   "kind": "check",
+   "say": "It takes the timing guesswork out, and it builds a habit.",
+   "title": "Why people use it",
+   "items": [
+    {
+     "t": "No timing guesswork",
+     "c": "green"
+    },
+    {
+     "t": "Builds a habit",
+     "c": "green"
+    }
+   ]
+  },
+  {
+   "kind": "versus",
+   "say": "The catch. When markets mostly rise, a lump sum invested earlier has often done better.",
+   "bg": "red",
+   "cap": "The catch. When markets mostly rise, a lump sum invested earlier has often done better.",
+   "a": {
+    "label": "Monthly",
+    "value": "Smoother",
+    "c": "white"
+   },
+   "b": {
+    "label": "Lump sum earlier",
+    "value": "Often did better",
+    "c": "yellow"
+   },
+   "lesson": "When markets mostly rose"
+  },
+  {
+   "kind": "list",
+   "say": "And it doesn't stop losses. Your investments can still fall in value.",
+   "title": "Remember",
+   "items": [
+    {
+     "t": "It doesn't stop losses",
+     "c": "red"
+    },
+    {
+     "t": "Investments can fall",
+     "c": "red"
+    }
+   ]
+  },
+  {
+   "kind": "question",
+   "say": "So, lump sum or monthly? Tell me in the comments.",
+   "foot": false,
+   "lines": [
+    "Lump sum",
+    "or monthly?"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.12,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "YOU BROKE\nA PROMISE\nTODAY.",
+   "say": "You broke a promise today. And nobody noticed."
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Nobody noticed.",
+    "Except you."
+   ],
+   "say": "Except you."
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Up at six.",
+    "Gym after work.",
+    "No phone till nine."
+   ],
+   "say": "You said you'd be up at six. Gym after work. No phone until nine."
+  },
+  {
+   "type": "punch",
+   "text": "THEN YOU\nDIDN'T.",
+   "say": "And then you didn't."
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Every broken promise",
+    "teaches you",
+    "your word means nothing."
+   ],
+   "say": "Here's the problem. Every small promise you break teaches your brain one thing. Your word means nothing. Not to other people. To you."
+  },
+  {
+   "type": "clock",
+   "text": "Do you trust yourself?",
+   "say": "So when the big goals come, the business, the savings, the body, you already know how it ends. You don't trust yourself."
+  },
+  {
+   "type": "picture",
+   "pic": "stairs",
+   "text": "SMALLER\nPROMISES",
+   "say": "The fix isn't a bigger goal. It's a smaller promise. Ten press ups. One page. Five pounds saved."
+  },
+  {
+   "type": "toggles",
+   "off": "Big talk",
+   "on": "Small wins",
+   "say": "Make it so small you can't fail. Then keep it. Every single day."
+  },
+  {
+   "type": "picture",
+   "pic": "summit",
+   "text": "PROOF,\nNOT HOPE",
+   "say": "Every promise you keep is proof. Proof that you do what you say. Stack enough of them, and confidence stops being a feeling. It becomes a fact."
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "One promise",
+    "you'll keep today?"
+   ],
+   "say": "So what's one small promise you'll keep today? Tell me in the comments."
+  },
+  {
+   "type": "picture",
+   "pic": "wide",
+   "text": "KEEP YOUR\nWORD",
+   "say": "Keep your word. Start with yourself."
+  }
+ ]
+}

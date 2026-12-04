@@ -1,0 +1,272 @@
+{
+ "slug": "christmas_budget_3_pots",
+ "title": "Christmas budget in 3 pots",
+ "yt": "A Christmas budget in 3 pots (so January doesn't hurt) #shorts",
+ "tags": [
+  "christmas budget",
+  "budgeting",
+  "christmas money",
+  "uk money"
+ ],
+ "hashtags": "#christmasbudget #budgeting #christmasmoney #moneytok #financetok #learnontiktok #moneytips #ukmoney #richinlife",
+ "search": "How to budget for Christmas (UK)",
+ "hook": "Christmas doesn't just cost one day. It costs January too, unless you split it into three pots.",
+ "q": "What's your biggest Christmas cost?",
+ "disc": "Illustrative example. Not financial advice.",
+ "foot": [
+  "Illustrative example. Not financial advice."
+ ],
+ "thumb": [
+  {
+   "t": "Christmas",
+   "c": "white"
+  },
+  {
+   "t": "in 3 pots",
+   "c": "green"
+  },
+  {
+   "t": "no debt",
+   "c": "yellow"
+  }
+ ],
+ "scenes": [
+  {
+   "kind": "stack",
+   "say": "Christmas doesn't just cost one day. It costs January too, unless you split it into three pots.",
+   "foot": false,
+   "items": [
+    {
+     "t": "Christmas",
+     "s": "xl",
+     "c": "white"
+    },
+    {
+     "t": "costs January too",
+     "s": "l",
+     "c": "red",
+     "at": 0.3
+    },
+    {
+     "t": "unless: 3 pots",
+     "s": "m",
+     "c": "green",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "kind": "stack",
+   "say": "Here's a Christmas budget in three pots.",
+   "bg": "blue",
+   "items": [
+    {
+     "t": "Christmas budget",
+     "s": "l",
+     "c": "white"
+    },
+    {
+     "t": "3 pots",
+     "s": "hero",
+     "c": "yellow",
+     "at": 0.25
+    }
+   ]
+  },
+  {
+   "kind": "question",
+   "say": "Be honest. Do you set a Christmas budget?",
+   "foot": false,
+   "lines": [
+    "Do you set a",
+    "Christmas budget?"
+   ],
+   "options": [
+    "Always",
+    "Sometimes",
+    "Never"
+   ],
+   "pick": 1
+  },
+  {
+   "kind": "check",
+   "say": "Start with one number. What you can spend without borrowing, and without touching your bills.",
+   "title": "Your one number",
+   "items": [
+    {
+     "t": "No borrowing",
+     "c": "green"
+    },
+    {
+     "t": "Bills untouched",
+     "c": "green"
+    }
+   ]
+  },
+  {
+   "kind": "count",
+   "say": "Say that's four hundred pounds.",
+   "cap": "Say that's £400.",
+   "pre": "Your Christmas number",
+   "to": 400,
+   "prefix": "£",
+   "suffix": "",
+   "post": "total",
+   "c": "green",
+   "dp": 0
+  },
+  {
+   "kind": "stack",
+   "say": "Pot one, gifts. Two hundred pounds. Write a list, with a price next to every name.",
+   "cap": "Pot 1, gifts. £200. Write a list, with a price next to every name.",
+   "items": [
+    {
+     "t": "Pot 1: Gifts",
+     "s": "l",
+     "c": "yellow"
+    },
+    {
+     "t": "£200",
+     "s": "hero",
+     "c": "green",
+     "at": 0.25
+    },
+    {
+     "t": "a price next to every name",
+     "s": "s",
+     "c": "white",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "kind": "stack",
+   "say": "Pot two, food and drink. One hundred and twenty pounds. Plan one big shop, not ten little ones.",
+   "cap": "Pot 2, food and drink. £120. Plan one big shop, not 10 little ones.",
+   "items": [
+    {
+     "t": "Pot 2: Food & drink",
+     "s": "l",
+     "c": "yellow"
+    },
+    {
+     "t": "£120",
+     "s": "hero",
+     "c": "green",
+     "at": 0.25
+    },
+    {
+     "t": "one big shop",
+     "s": "s",
+     "c": "white",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "kind": "stack",
+   "say": "Pot three, going out and extras. Eighty pounds. Travel, wrapping paper, the work do.",
+   "cap": "Pot 3, going out and extras. £80. Travel, wrapping paper, the work do.",
+   "items": [
+    {
+     "t": "Pot 3: Extras",
+     "s": "l",
+     "c": "yellow"
+    },
+    {
+     "t": "£80",
+     "s": "hero",
+     "c": "green",
+     "at": 0.25
+    },
+    {
+     "t": "travel, wrapping, the work do",
+     "s": "s",
+     "c": "white",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "kind": "bars",
+   "say": "Two hundred, plus one twenty, plus eighty. Four hundred. Done.",
+   "cap": "£200 + £120 + £80. £400. Done.",
+   "title": "£400 in 3 pots",
+   "items": [
+    {
+     "label": "Gifts",
+     "v": 200,
+     "show": "£200",
+     "c": "green"
+    },
+    {
+     "label": "Food & drink",
+     "v": 120,
+     "show": "£120",
+     "c": "yellow"
+    },
+    {
+     "label": "Extras",
+     "v": 80,
+     "show": "£80",
+     "c": "white"
+    }
+   ]
+  },
+  {
+   "kind": "versus",
+   "say": "When a pot is empty, it's empty. Move money between pots, never onto a card.",
+   "bg": "red",
+   "a": {
+    "label": "Pot empty?",
+    "value": "Onto a card",
+    "c": "red"
+   },
+   "b": {
+    "label": "Pot empty?",
+    "value": "Move between pots",
+    "c": "green"
+   },
+   "lesson": "Empty means empty"
+  },
+  {
+   "kind": "steps",
+   "say": "One trick. Keep each pot separate, so you can watch it go down.",
+   "bg": "green",
+   "title": "One trick",
+   "items": [
+    {
+     "t": "Keep each pot separate",
+     "c": "green"
+    },
+    {
+     "t": "Watch it go down",
+     "c": "yellow"
+    }
+   ]
+  },
+  {
+   "kind": "versus",
+   "say": "The goal isn't a cheap Christmas. It's a Christmas you don't pay for in February.",
+   "a": {
+    "label": "Not the goal",
+    "value": "Cheap Christmas",
+    "c": "white"
+   },
+   "b": {
+    "label": "The goal",
+    "value": "Nothing to pay in Feb",
+    "c": "green"
+   }
+  },
+  {
+   "kind": "question",
+   "say": "What's your biggest Christmas cost? Tell me in the comments.",
+   "foot": false,
+   "lines": [
+    "Your biggest",
+    "Christmas cost?"
+   ]
+  }
+ ]
+}

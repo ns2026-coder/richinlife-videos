@@ -1,0 +1,70 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.12,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "HARD NOW.\nEASY\nLATER.",
+   "say": "Hard now, easy later. Or easy now, hard later. You don't get to skip the hard part."
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "You only pick",
+    "when you pay."
+   ],
+   "say": "You only get to pick when you pay."
+  },
+  {
+   "type": "toggles",
+   "off": "Hard now",
+   "on": "Easy now",
+   "say": "Easy now looks like scrolling instead of studying. A takeaway instead of cooking. Spending payday instead of saving it."
+  },
+  {
+   "type": "picture",
+   "pic": "road",
+   "text": "THE BILL\nCOMES LATER",
+   "say": "It feels great tonight. Then the bill comes later. With interest."
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Hard now",
+    "is boring."
+   ],
+   "say": "Hard now is boring. Early alarms. The extra hour of learning. Saying no when your mates say yes."
+  },
+  {
+   "type": "picture",
+   "pic": "stairs",
+   "text": "NOBODY\nCLAPS",
+   "say": "Nobody claps for it. Nobody even sees it. But it stacks up quietly, every single day."
+  },
+  {
+   "type": "clock",
+   "text": "Which bill are you paying?",
+   "say": "Five years from now, you'll either be paying for today's comfort, or living off today's discipline."
+  },
+  {
+   "type": "punch",
+   "text": "CHOOSE\nYOUR\nHARD.",
+   "say": "Both are hard. Choose your hard."
+  },
+  {
+   "type": "picture",
+   "pic": "wide",
+   "text": "PAY IT\nNOW",
+   "say": "Pay it now, while it's cheap. Do the thing you're avoiding. Today."
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Hard now",
+    "or hard later?"
+   ],
+   "say": "So be honest. Hard now, or hard later? Tell me in the comments."
+  }
+ ]
+}
