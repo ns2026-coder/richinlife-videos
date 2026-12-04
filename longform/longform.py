@@ -12,7 +12,7 @@ card kinds:
   {"kind": "list", "title": "...", "items": ["...", "..."]}        items appear one by one
   {"kind": "versus", "a": ["label", "value"], "b": ["label", "value"]}
   {"kind": "question", "text": "...", "options": ["A", "B"]}
-The spoken sign-off (assets/signoff_oliver.mp3, optional) and an end card are added after the last beat.
+The spoken sign-off (assets/signoff_owen.mp3) and an end card are added after the last beat.
 Beat lengths come from the voice: characters split proportionally, snapped to nearby pauses.
 Output: out_dir/final.mp4 (loudness-normalised to -14 LUFS) and out_dir/thumb.jpg.
 """
@@ -206,7 +206,7 @@ def render_chunk(args):
 
 def timings(spec, voice, out):
     says = [b["say"] for b in spec["beats"]]
-    so = os.path.join(os.path.dirname(HERE), "assets", "signoff_oliver.mp3")
+    so = os.path.join(os.path.dirname(HERE), "assets", "signoff_owen.mp3")
     if voice == "-":
         L = sum(len(s) for s in says) / 15.0  # ~15 characters a second
         full = os.path.join(out, "voice_full.wav")
