@@ -1,0 +1,76 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.16,
+ "sign_lines": [
+  "Follow for more.",
+  "Now move."
+ ],
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "SHUT UP\nAND DO IT.",
+   "say": "Shut up, and do it."
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Stop telling people",
+    "your plans."
+   ],
+   "say": "Stop telling everyone your plans."
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Talking feels",
+    "like progress."
+   ],
+   "say": "Talking about it feels like progress. It isn't. It's a distraction."
+  },
+  {
+   "type": "toggles",
+   "off": "Talking",
+   "on": "Doing",
+   "say": "Less talking. More doing."
+  },
+  {
+   "type": "picture",
+   "pic": "stairs",
+   "text": "WORK IN\nSILENCE",
+   "say": "Work in silence. Every day. No updates. No announcements."
+  },
+  {
+   "type": "punch",
+   "text": "NOBODY\nCARES YET.",
+   "say": "Honestly? Nobody cares about your plans. They care about results."
+  },
+  {
+   "type": "picture",
+   "pic": "wide",
+   "text": "LET IT\nSPEAK",
+   "say": "So build something that talks for you."
+  },
+  {
+   "type": "clock",
+   "text": "What did you finish?",
+   "say": "Not what you said. What did you actually finish?"
+  },
+  {
+   "type": "punch",
+   "text": "GO\nFINISH\nIT.",
+   "say": "Now stop talking shit, and go finish it."
+  }
+ ],
+ "cuts": [
+  0.0,
+  2.22,
+  4.62,
+  9.0,
+  11.24,
+  16.14,
+  20.57,
+  22.98,
+  26.25
+ ]
+}

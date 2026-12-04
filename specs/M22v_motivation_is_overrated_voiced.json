@@ -1,0 +1,76 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.16,
+ "sign_lines": [
+  "Follow for more.",
+  "Now move."
+ ],
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "FORGET\nMOTIVATION.",
+   "say": "Forget motivation. Motivation is shit."
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "It shows up",
+    "when it wants."
+   ],
+   "say": "It turns up when it feels like it, and leaves the second things get hard."
+  },
+  {
+   "type": "toggles",
+   "off": "Motivation",
+   "on": "Discipline",
+   "say": "You don't need motivation. You need discipline."
+  },
+  {
+   "type": "picture",
+   "pic": "road",
+   "text": "SHOW UP\nANYWAY",
+   "say": "Discipline is showing up when you can't be arsed."
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Rain. Tired.",
+    "Bad mood."
+   ],
+   "say": "Raining? Go. Tired? Go. In a bad mood? Go anyway."
+  },
+  {
+   "type": "picture",
+   "pic": "stairs",
+   "text": "EVERY\nSINGLE DAY",
+   "say": "Every single day, whether you feel like it or not."
+  },
+  {
+   "type": "punch",
+   "text": "FEELINGS\nLIE.",
+   "say": "Your feelings lie to you. Your results don't."
+  },
+  {
+   "type": "clock",
+   "text": "Waiting to feel like it?",
+   "say": "So stop waiting to feel like it."
+  },
+  {
+   "type": "punch",
+   "text": "DO THE\nTHING.",
+   "say": "Get up, and do the fucking thing."
+  }
+ ],
+ "cuts": [
+  0.0,
+  3.32,
+  7.62,
+  10.88,
+  13.64,
+  18.68,
+  22.25,
+  25.4,
+  27.96
+ ]
+}

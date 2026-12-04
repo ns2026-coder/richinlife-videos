@@ -1,0 +1,76 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.16,
+ "sign_lines": [
+  "Follow for more.",
+  "Now move."
+ ],
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "EXCUSES\nDON'T PAY\nRENT.",
+   "say": "Excuses don't pay rent."
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "No time.",
+    "No money."
+   ],
+   "say": "No time. No money. No energy. Heard it all before."
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Landlord",
+    "doesn't care."
+   ],
+   "say": "Your landlord doesn't care. Your bills don't care. Life doesn't care."
+  },
+  {
+   "type": "toggles",
+   "off": "Excuses",
+   "on": "Results",
+   "say": "You can have excuses, or you can have results. Not both."
+  },
+  {
+   "type": "picture",
+   "pic": "stairs",
+   "text": "START\nSMALL",
+   "say": "Start small. One extra hour. One extra shift. One new skill."
+  },
+  {
+   "type": "punch",
+   "text": "NO ONE'S\nCOMING.",
+   "say": "Nobody is coming to bail you out. It's on you."
+  },
+  {
+   "type": "picture",
+   "pic": "summit",
+   "text": "BUILD\nYOUR WAY OUT",
+   "say": "And that's good news, because it means you can build your own way out."
+  },
+  {
+   "type": "clock",
+   "text": "Still making excuses?",
+   "say": "So are you still making excuses?"
+  },
+  {
+   "type": "punch",
+   "text": "GET\nTO WORK.",
+   "say": "Then stop crying about it, and get to fucking work."
+  }
+ ],
+ "cuts": [
+  0.0,
+  2.49,
+  7.03,
+  11.64,
+  15.48,
+  20.6,
+  24.04,
+  28.36,
+  30.89
+ ]
+}

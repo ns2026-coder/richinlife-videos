@@ -1,0 +1,76 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.16,
+ "sign_lines": [
+  "Follow for more.",
+  "Now move."
+ ],
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "PUT THE\nPHONE DOWN.",
+   "say": "Put the phone down. Seriously."
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Four hours",
+    "a day."
+   ],
+   "say": "Four hours a day scrolling. That's twenty eight hours a week."
+  },
+  {
+   "type": "picture",
+   "pic": "road",
+   "text": "A WHOLE\nSIDE JOB",
+   "say": "That's a whole part time job you're giving away for free."
+  },
+  {
+   "type": "toggles",
+   "off": "Scrolling",
+   "on": "Building",
+   "say": "Every hour scrolling is an hour not building."
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Watching other people",
+    "live their lives."
+   ],
+   "say": "Watching other people live their lives while yours sits on pause."
+  },
+  {
+   "type": "punch",
+   "text": "YOU'RE\nBEING ROBBED.",
+   "say": "You're being robbed, and you're holding the door open."
+  },
+  {
+   "type": "picture",
+   "pic": "arms",
+   "text": "TAKE IT\nBACK",
+   "say": "Take one hour back today. Just one."
+  },
+  {
+   "type": "clock",
+   "text": "Where did today go?",
+   "say": "Because the clock keeps going either way."
+  },
+  {
+   "type": "punch",
+   "text": "PHONE\nDOWN.\nWORK UP.",
+   "say": "So put the fucking phone down, and get to work."
+  }
+ ],
+ "cuts": [
+  0.0,
+  2.84,
+  6.89,
+  10.36,
+  13.64,
+  17.88,
+  21.35,
+  24.56,
+  27.2
+ ]
+}

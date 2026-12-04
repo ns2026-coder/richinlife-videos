@@ -175,7 +175,9 @@ def build(spec, cuts):
         else:
             raise ValueError(k)
     sd = cuts[-1] - cuts[-2] + 0.3
-    scenes.append(make.scene_paper(SIGN_LINES, sd, per_word=min(0.5, sd * 0.75 / 11), size=72))
+    sl = spec.get("sign_lines", SIGN_LINES)  # hype videos: e.g. ["Follow for more.", "Now move."]
+    nw = max(sum(len(l.split()) for l in sl), 1)
+    scenes.append(make.scene_paper(sl, sd, per_word=min(0.5, sd * 0.75 / nw), size=72 if len(sl) > 3 else 96))
     return scenes
 
 
