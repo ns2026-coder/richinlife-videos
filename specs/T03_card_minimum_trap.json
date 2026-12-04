@@ -1,0 +1,51 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "£1,000\nON A CARD.",
+   "seconds": 1.7
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "24% APR.",
+    "You pay £25 a month."
+   ],
+   "seconds": 2.4
+  },
+  {
+   "type": "punch",
+   "text": "6 YEARS\nTO CLEAR.",
+   "seconds": 1.9
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "About £793 in interest."
+   ],
+   "seconds": 2.2
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Pay more each month,",
+    "and it shrinks fast."
+   ],
+   "seconds": 2.5
+  },
+  {
+   "type": "picture",
+   "pic": "stairs",
+   "text": "PAY IT\nDOWN",
+   "seconds": 2.2
+  },
+  {
+   "type": "clock",
+   "text": "Do you pay the minimum?",
+   "seconds": 2.2
+  }
+ ]
+}

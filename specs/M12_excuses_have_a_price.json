@@ -1,0 +1,68 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "paper",
+   "lines": [
+    "Every excuse"
+   ],
+   "seconds": 1.5
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "has a price."
+   ],
+   "seconds": 1.5
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "\"I'll start Monday.\""
+   ],
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Cost: another week."
+   ],
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "\"I'm too tired.\""
+   ],
+   "seconds": 1.6
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Cost: another year."
+   ],
+   "seconds": 1.8
+  },
+  {
+   "type": "punch",
+   "text": "STOP\nPAYING\nFOR IT.",
+   "seconds": 1.9
+  },
+  {
+   "type": "picture",
+   "pic": "road",
+   "text": "START\nTODAY",
+   "seconds": 2.3
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "What's your",
+    "most expensive excuse?"
+   ],
+   "seconds": 2.3
+  }
+ ]
+}

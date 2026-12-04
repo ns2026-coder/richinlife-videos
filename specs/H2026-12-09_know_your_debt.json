@@ -1,0 +1,55 @@
+{
+ "scenes": [
+  {
+   "type": "paper",
+   "lines": [
+    "You know what you owe."
+   ],
+   "seconds": 2.4
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "But do you know",
+    "what it costs you?"
+   ],
+   "seconds": 2.8
+  },
+  {
+   "type": "punch",
+   "text": "CHECK\nTHE\nAPR.",
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Every month",
+    "you don't look,"
+   ],
+   "seconds": 2.6
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "the interest",
+    "screws you quietly."
+   ],
+   "seconds": 2.8
+  },
+  {
+   "type": "toggles",
+   "off": "Guessing",
+   "on": "Knowing",
+   "seconds": 2.2
+  },
+  {
+   "type": "clock",
+   "text": "What's your APR?",
+   "seconds": 2.0
+  },
+  {
+   "type": "outro",
+   "seconds": 2.6
+  }
+ ]
+}

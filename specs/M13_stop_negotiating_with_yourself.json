@@ -1,0 +1,68 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "paper",
+   "lines": [
+    "Alarm goes off."
+   ],
+   "seconds": 1.6
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "\"Five more minutes.\""
+   ],
+   "seconds": 1.7
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Gym time."
+   ],
+   "seconds": 1.4
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "\"Tomorrow, maybe.\""
+   ],
+   "seconds": 1.7
+  },
+  {
+   "type": "punch",
+   "text": "STOP\nNEGOTIATING\nWITH YOURSELF.",
+   "seconds": 2.1
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Decide once.",
+    "Then just do it."
+   ],
+   "seconds": 2.2
+  },
+  {
+   "type": "picture",
+   "pic": "arms",
+   "text": "NO\nDEBATE",
+   "seconds": 2.3
+  },
+  {
+   "type": "toggles",
+   "off": "Maybe",
+   "on": "Done",
+   "seconds": 2.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "What do you",
+    "argue yourself out of?"
+   ],
+   "seconds": 2.3
+  }
+ ]
+}

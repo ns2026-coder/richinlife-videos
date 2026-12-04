@@ -1,0 +1,58 @@
+{
+ "scenes": [
+  {
+   "type": "paper",
+   "lines": [
+    "When did you last",
+    "check your bank app?"
+   ],
+   "seconds": 3.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Not glance.",
+    "Actually check."
+   ],
+   "seconds": 2.6
+  },
+  {
+   "type": "punch",
+   "text": "ONCE\nA WEEK.",
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Ten minutes.",
+    "That's it."
+   ],
+   "seconds": 2.6
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Ignoring it",
+    "doesn't make it go away."
+   ],
+   "seconds": 3.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "It makes it",
+    "bloody worse."
+   ],
+   "seconds": 2.8
+  },
+  {
+   "type": "clock",
+   "text": "Check it tonight.",
+   "seconds": 2.0
+  },
+  {
+   "type": "outro",
+   "seconds": 2.6
+  }
+ ]
+}

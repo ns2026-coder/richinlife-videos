@@ -1,0 +1,50 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "£10,000\nIN CASH.",
+   "seconds": 1.7
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Left for 10 years."
+   ],
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Prices rise 3% a year."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "punch",
+   "text": "IT BUYS\nWHAT £7,441\nBUYS TODAY.",
+   "seconds": 2.4
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "The number stays the same.",
+    "What it buys shrinks."
+   ],
+   "seconds": 2.6
+  },
+  {
+   "type": "picture",
+   "pic": "stairs",
+   "text": "BEAT\nINFLATION",
+   "seconds": 2.1
+  },
+  {
+   "type": "clock",
+   "text": "Is your savings rate above inflation?",
+   "seconds": 2.4
+  }
+ ]
+}

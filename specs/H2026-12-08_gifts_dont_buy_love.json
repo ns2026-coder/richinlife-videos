@@ -1,0 +1,50 @@
+{
+ "scenes": [
+  {
+   "type": "paper",
+   "lines": [
+    "Christmas gifts",
+    "on a credit card?"
+   ],
+   "seconds": 3.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Nobody remembers",
+    "what you bought them."
+   ],
+   "seconds": 3.0
+  },
+  {
+   "type": "punch",
+   "text": "THEY\nREMEMBER\nYOU.",
+   "seconds": 1.9
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Spend what you have.",
+    "Not what you'll owe."
+   ],
+   "seconds": 3.2
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "January doesn't give",
+    "a damn about your gifts."
+   ],
+   "seconds": 3.2
+  },
+  {
+   "type": "clock",
+   "text": "Set the limit now.",
+   "seconds": 2.0
+  },
+  {
+   "type": "outro",
+   "seconds": 2.6
+  }
+ ]
+}

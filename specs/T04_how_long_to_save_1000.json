@@ -1,0 +1,52 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "HOW LONG\nTO SAVE\n£1,000?",
+   "seconds": 1.9
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "£20 a week:",
+    "50 weeks."
+   ],
+   "seconds": 2.2
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "£50 a week:",
+    "20 weeks."
+   ],
+   "seconds": 2.2
+  },
+  {
+   "type": "punch",
+   "text": "PICK\nYOUR\nPACE.",
+   "seconds": 1.7
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Move it on payday,",
+    "before you can spend it."
+   ],
+   "seconds": 2.5
+  },
+  {
+   "type": "picture",
+   "pic": "road",
+   "text": "WEEK BY\nWEEK",
+   "seconds": 2.2
+  },
+  {
+   "type": "clock",
+   "text": "£20 or £50 a week?",
+   "seconds": 2.1
+  }
+ ]
+}

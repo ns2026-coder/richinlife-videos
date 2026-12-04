@@ -1,0 +1,65 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "paper",
+   "lines": [
+    "They doubted you."
+   ],
+   "seconds": 1.7
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Fine."
+   ],
+   "seconds": 1.3
+  },
+  {
+   "type": "punch",
+   "text": "DON'T PROVE\nTHEM\nWRONG.",
+   "seconds": 1.9
+  },
+  {
+   "type": "punch",
+   "text": "PROVE\nYOURSELF\nRIGHT.",
+   "seconds": 1.9
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Their opinion",
+    "isn't your fuel."
+   ],
+   "seconds": 2.2
+  },
+  {
+   "type": "picture",
+   "pic": "stairs",
+   "text": "YOUR\nREASON",
+   "seconds": 2.3
+  },
+  {
+   "type": "toggles",
+   "off": "Their doubt",
+   "on": "Your goal",
+   "seconds": 2.0
+  },
+  {
+   "type": "picture",
+   "pic": "summit",
+   "text": "BUILT\nQUIETLY",
+   "seconds": 2.3
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Who are you",
+    "doing it for?"
+   ],
+   "seconds": 2.1
+  }
+ ]
+}
