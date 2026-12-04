@@ -1,0 +1,55 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "paper",
+   "lines": [
+    "Gifts to impress",
+    "people you don't like?"
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "punch",
+   "text": "STOP\nIT.",
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "A card and a laugh",
+    "beats debt."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Nobody remembers",
+    "the price tag."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "clock",
+   "text": "Best cheap gift you've had?",
+   "seconds": 2.1
+  },
+  {
+   "type": "outro",
+   "seconds": 2.6
+  }
+ ],
+ "post": {
+  "title": "Gifts don't need to impress #shorts",
+  "caption": "Nobody remembers the price tag. Not financial advice.\n#moneytips #ukmoney #christmasmoney #richinlife",
+  "tags": [
+   "money tips",
+   "uk money",
+   "christmas budget",
+   "money habits"
+  ]
+ }
+}

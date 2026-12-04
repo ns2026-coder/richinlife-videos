@@ -1,0 +1,60 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "paper",
+   "lines": [
+    "You'd never let",
+    "a mate down."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "punch",
+   "text": "SO WHY\nLET YOURSELF\nDOWN?",
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Keep the small",
+    "promises to you."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "picture",
+   "pic": "summit",
+   "text": "SELF\nRESPECT",
+   "seconds": 2.0
+  },
+  {
+   "type": "toggles",
+   "off": "Snooze",
+   "on": "Stand up",
+   "seconds": 2.0
+  },
+  {
+   "type": "punch",
+   "text": "SHOW\nUP.",
+   "seconds": 1.8
+  },
+  {
+   "type": "clock",
+   "text": "What did you promise yourself?",
+   "seconds": 2.1
+  }
+ ],
+ "post": {
+  "title": "Keep the promises you make to yourself #shorts",
+  "caption": "Keep the small promises. That's self-respect. 👇\n#motivation #discipline #selfimprovement #mindset #richinlife",
+  "tags": [
+   "motivation",
+   "discipline",
+   "self improvement",
+   "mindset"
+  ]
+ }
+}

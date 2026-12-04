@@ -1,0 +1,54 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "CAR MOT\n+ SERVICE?",
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "About £300 a year."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Divide by 12."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "punch",
+   "text": "£25 A\nMONTH.",
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "No more",
+    "surprise bills."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "clock",
+   "text": "What bill always catches you out?",
+   "seconds": 2.1
+  }
+ ],
+ "post": {
+  "title": "Stop car bills catching you out #shorts",
+  "caption": "£300 a year ÷ 12 = £25 a month. Illustrative. Not financial advice.\n#moneytips #ukmoney #personalfinanceuk #savingmoney #richinlife",
+  "tags": [
+   "money tips",
+   "uk money",
+   "personal finance uk",
+   "saving money"
+  ]
+ }
+}

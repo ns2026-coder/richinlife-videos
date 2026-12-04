@@ -1,0 +1,63 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "paper",
+   "lines": [
+    "Nobody claps",
+    "at 6am."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "punch",
+   "text": "DO IT\nANYWAY.",
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Quiet work.",
+    "Loud results."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "picture",
+   "pic": "stairs",
+   "text": "KEEP\nCLIMBING",
+   "seconds": 2.0
+  },
+  {
+   "type": "toggles",
+   "off": "Applause",
+   "on": "Progress",
+   "seconds": 2.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "They'll notice",
+    "when it's done."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "clock",
+   "text": "What are you building?",
+   "seconds": 2.1
+  }
+ ],
+ "post": {
+  "title": "Quiet work, loud results #shorts",
+  "caption": "Nobody claps at 6am. Do it anyway. 👇\n#motivation #discipline #selfimprovement #mindset #richinlife",
+  "tags": [
+   "motivation",
+   "discipline",
+   "self improvement",
+   "mindset"
+  ]
+ }
+}

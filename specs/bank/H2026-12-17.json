@@ -1,0 +1,53 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "paper",
+   "lines": [
+    "Payday hits."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Gone in a week."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "punch",
+   "text": "WHERE'S\nIT GOING?",
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Check your bank app.",
+    "Every damn Sunday."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "clock",
+   "text": "Do you know where it went?",
+   "seconds": 2.1
+  },
+  {
+   "type": "outro",
+   "seconds": 2.6
+  }
+ ],
+ "post": {
+  "title": "Where does your money go? #shorts",
+  "caption": "Check your bank app every week. Not financial advice.\n#moneytips #ukmoney #christmasmoney #richinlife",
+  "tags": [
+   "money tips",
+   "uk money",
+   "christmas budget",
+   "money habits"
+  ]
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "LIVE ONE\nMONTH\nAHEAD.",
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "This month's pay",
+    "covers next month."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "No more",
+    "payday panic."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Build it slowly:",
+    "a bit each month."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "punch",
+   "text": "BREATHE.",
+   "seconds": 1.8
+  },
+  {
+   "type": "clock",
+   "text": "How far ahead are you?",
+   "seconds": 2.1
+  }
+ ],
+ "post": {
+  "title": "Get one month ahead #shorts",
+  "caption": "Spend last month's pay, not this month's. Not financial advice.\n#moneytips #ukmoney #personalfinanceuk #savingmoney #richinlife",
+  "tags": [
+   "money tips",
+   "uk money",
+   "personal finance uk",
+   "saving money"
+  ]
+ }
+}

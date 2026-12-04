@@ -1,0 +1,54 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "PAYDAY\nPLAN.",
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Day 1:",
+    "bills, savings, pots."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "What's left",
+    "is for spending."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "toggles",
+   "off": "Guessing",
+   "on": "Planning",
+   "seconds": 2.0
+  },
+  {
+   "type": "punch",
+   "text": "10 MINUTES.\nDONE.",
+   "seconds": 1.8
+  },
+  {
+   "type": "clock",
+   "text": "Got a payday plan?",
+   "seconds": 2.1
+  }
+ ],
+ "post": {
+  "title": "A 10-minute payday plan #shorts",
+  "caption": "Bills, savings and pots on day one. What's left is for spending. Not financial advice.\n#moneytips #ukmoney #personalfinanceuk #savingmoney #richinlife",
+  "tags": [
+   "money tips",
+   "uk money",
+   "personal finance uk",
+   "saving money"
+  ]
+ }
+}

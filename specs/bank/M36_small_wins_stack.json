@@ -1,0 +1,59 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "10 PUSH-UPS\nA DAY.",
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Feels like nothing."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "365 days later:",
+    "3,650 push-ups."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "picture",
+   "pic": "summit",
+   "text": "SMALL\nSTACKS UP",
+   "seconds": 2.0
+  },
+  {
+   "type": "toggles",
+   "off": "Someday",
+   "on": "Daily",
+   "seconds": 2.0
+  },
+  {
+   "type": "punch",
+   "text": "START\nSMALL.",
+   "seconds": 1.8
+  },
+  {
+   "type": "clock",
+   "text": "What's your daily 10?",
+   "seconds": 2.1
+  }
+ ],
+ "post": {
+  "title": "Small things every day add up #shorts",
+  "caption": "10 a day is 3,650 a year. What's your daily 10? 👇\n#motivation #discipline #selfimprovement #mindset #richinlife",
+  "tags": [
+   "motivation",
+   "discipline",
+   "self improvement",
+   "mindset"
+  ]
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.16,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "ONE\nYEAR.",
+   "say": "Give me one year."
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "No excuses."
+   ],
+   "say": "One year of no excuses."
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Train. Save.",
+    "Learn."
+   ],
+   "say": "Gym four times a week. Save every month. Learn one skill."
+  },
+  {
+   "type": "picture",
+   "pic": "summit",
+   "text": "NEW\nYOU",
+   "say": "One year from now you won't recognise yourself."
+  },
+  {
+   "type": "toggles",
+   "off": "Same",
+   "on": "Different",
+   "say": "Your bank, your body, your head, all different."
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Or moan again",
+    "next Christmas."
+   ],
+   "say": "Or stay the same and moan about it again next Christmas."
+  },
+  {
+   "type": "clock",
+   "text": "Your choice.",
+   "say": "Your choice."
+  },
+  {
+   "type": "punch",
+   "text": "NO\nEXCUSES.",
+   "say": "One year. No excuses. Go."
+  }
+ ],
+ "post": {
+  "title": "Give me one year #shorts",
+  "caption": "Give me one year. Follow for more. 👇\n#motivation #discipline #selfimprovement #mindset #richinlife",
+  "tags": [
+   "motivation",
+   "discipline",
+   "self improvement",
+   "mindset"
+  ]
+ },
+ "sign_lines": [
+  "Follow for more.",
+  "Now move."
+ ]
+}

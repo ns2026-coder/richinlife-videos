@@ -1,0 +1,55 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "paper",
+   "lines": [
+    "Christmas on",
+    "a credit card?"
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "punch",
+   "text": "JANUARY\nREMEMBERS.",
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Interest doesn't",
+    "care about tinsel."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Spend what you have.",
+    "Not what you'll owe."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "clock",
+   "text": "Paying for last Christmas still?",
+   "seconds": 2.1
+  },
+  {
+   "type": "outro",
+   "seconds": 2.6
+  }
+ ],
+ "post": {
+  "title": "January remembers #shorts",
+  "caption": "Spend what you have, not what you'll owe. Not financial advice.\n#moneytips #ukmoney #christmasmoney #richinlife",
+  "tags": [
+   "money tips",
+   "uk money",
+   "christmas budget",
+   "money habits"
+  ]
+ }
+}

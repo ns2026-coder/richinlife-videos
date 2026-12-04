@@ -1,0 +1,54 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "PAY YOURSELF\nFIRST.",
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Payday:",
+    "savings go out first."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Then bills.",
+    "Then spending."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "toggles",
+   "off": "Save what's left",
+   "on": "Spend what's left",
+   "seconds": 2.0
+  },
+  {
+   "type": "punch",
+   "text": "AUTOMATE\nIT.",
+   "seconds": 1.8
+  },
+  {
+   "type": "clock",
+   "text": "Do you save first?",
+   "seconds": 2.1
+  }
+ ],
+ "post": {
+  "title": "Pay yourself first #shorts",
+  "caption": "Savings out on payday, then bills, then spending. Not financial advice.\n#moneytips #ukmoney #personalfinanceuk #savingmoney #richinlife",
+  "tags": [
+   "money tips",
+   "uk money",
+   "personal finance uk",
+   "saving money"
+  ]
+ }
+}

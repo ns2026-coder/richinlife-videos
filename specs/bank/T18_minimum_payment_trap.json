@@ -1,0 +1,56 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "MINIMUM\nPAYMENTS?",
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "They keep you",
+    "in debt for years."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Pay more than",
+    "the minimum."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Even £20 extra",
+    "cuts the interest."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "punch",
+   "text": "CLEAR IT\nFASTER.",
+   "seconds": 1.8
+  },
+  {
+   "type": "clock",
+   "text": "Paying the minimum?",
+   "seconds": 2.1
+  }
+ ],
+ "post": {
+  "title": "The minimum payment trap #shorts",
+  "caption": "Pay more than the minimum when you can. Struggling? MoneyHelper is free and impartial. Not financial advice.\n#moneytips #ukmoney #personalfinanceuk #savingmoney #richinlife",
+  "tags": [
+   "money tips",
+   "uk money",
+   "personal finance uk",
+   "saving money"
+  ]
+ }
+}

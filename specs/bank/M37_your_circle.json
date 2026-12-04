@@ -1,0 +1,62 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "paper",
+   "lines": [
+    "Look at your",
+    "five closest people."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "punch",
+   "text": "THAT'S\nYOUR\nLEVEL.",
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Want more?"
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "picture",
+   "pic": "arms",
+   "text": "RAISE\nTHE ROOM",
+   "seconds": 2.0
+  },
+  {
+   "type": "toggles",
+   "off": "Moaners",
+   "on": "Builders",
+   "seconds": 2.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Choose the room",
+    "you grow in."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "clock",
+   "text": "Who pushes you?",
+   "seconds": 2.1
+  }
+ ],
+ "post": {
+  "title": "Your circle sets your level #shorts",
+  "caption": "Choose the room you grow in. Who pushes you? 👇\n#motivation #discipline #selfimprovement #mindset #richinlife",
+  "tags": [
+   "motivation",
+   "discipline",
+   "self improvement",
+   "mindset"
+  ]
+ }
+}

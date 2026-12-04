@@ -1,0 +1,55 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "CHRISTMAS\nIN 3 POTS.",
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Gifts. Food.",
+    "Going out."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "£300 budget?"
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "£150 gifts",
+    "£100 food · £50 out"
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "punch",
+   "text": "POT EMPTY?\nSTOP.",
+   "seconds": 1.8
+  },
+  {
+   "type": "clock",
+   "text": "Which pot runs out first?",
+   "seconds": 2.1
+  }
+ ],
+ "post": {
+  "title": "Christmas budget in 3 pots #shorts",
+  "caption": "£300 split into gifts, food and going out. Illustrative. Which pot runs out first? 👇 Not financial advice.\n#moneytips #ukmoney #personalfinanceuk #savingmoney #richinlife",
+  "tags": [
+   "money tips",
+   "uk money",
+   "personal finance uk",
+   "saving money"
+  ]
+ }
+}

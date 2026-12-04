@@ -1,0 +1,69 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.16,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "THEY SAID\nNEVER.",
+   "say": "They said you'd never do it."
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Remember it."
+   ],
+   "say": "Good. Write their names down."
+  },
+  {
+   "type": "picture",
+   "pic": "stairs",
+   "text": "USE IT\nAS FUEL",
+   "say": "Not to hate them. To remember."
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Early mornings.",
+    "Late nights."
+   ],
+   "say": "Every early morning, every late night, every no."
+  },
+  {
+   "type": "toggles",
+   "off": "Explaining",
+   "on": "Proving",
+   "say": "Turn it into fuel."
+  },
+  {
+   "type": "picture",
+   "pic": "summit",
+   "text": "RESULTS\nTALK",
+   "say": "Stop explaining yourself to people who don't get it."
+  },
+  {
+   "type": "clock",
+   "text": "Let them watch.",
+   "say": "Let the results talk."
+  },
+  {
+   "type": "punch",
+   "text": "MAKE IT\nLOUD.",
+   "say": "And make them so fucking loud they can't be missed."
+  }
+ ],
+ "post": {
+  "title": "Let your results talk #shorts",
+  "caption": "Let your results talk. Follow for more. 👇\n#motivation #discipline #selfimprovement #mindset #richinlife",
+  "tags": [
+   "motivation",
+   "discipline",
+   "self improvement",
+   "mindset"
+  ]
+ },
+ "sign_lines": [
+  "Follow for more.",
+  "Now move."
+ ]
+}

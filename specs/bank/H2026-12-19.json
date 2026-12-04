@@ -1,0 +1,55 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "paper",
+   "lines": [
+    "New year,",
+    "new phone?"
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "punch",
+   "text": "YOURS\nWORKS.",
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "£40 a month",
+    "for 2 years."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "That's £960",
+    "for slightly better selfies."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "clock",
+   "text": "How old is your phone?",
+   "seconds": 2.1
+  },
+  {
+   "type": "outro",
+   "seconds": 2.6
+  }
+ ],
+ "post": {
+  "title": "Your phone still works #shorts",
+  "caption": "£40 a month for 2 years is £960. Illustrative. Not financial advice.\n#moneytips #ukmoney #christmasmoney #richinlife",
+  "tags": [
+   "money tips",
+   "uk money",
+   "christmas budget",
+   "money habits"
+  ]
+ }
+}

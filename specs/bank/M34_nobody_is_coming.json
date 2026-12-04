@@ -1,0 +1,60 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "NOBODY'S\nCOMING.",
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "No rescue.",
+    "No perfect moment."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "picture",
+   "pic": "road",
+   "text": "IT'S\nON YOU",
+   "seconds": 2.0
+  },
+  {
+   "type": "toggles",
+   "off": "Waiting",
+   "on": "Working",
+   "seconds": 2.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Hard? Yes.",
+    "Worth it? Also yes."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "punch",
+   "text": "START\nTODAY.",
+   "seconds": 1.8
+  },
+  {
+   "type": "clock",
+   "text": "What are you starting?",
+   "seconds": 2.1
+  }
+ ],
+ "post": {
+  "title": "Nobody is coming to save you #shorts",
+  "caption": "Nobody's coming. So start. What are you starting this week? 👇\n#motivation #discipline #selfimprovement #mindset #richinlife",
+  "tags": [
+   "motivation",
+   "discipline",
+   "self improvement",
+   "mindset"
+  ]
+ }
+}

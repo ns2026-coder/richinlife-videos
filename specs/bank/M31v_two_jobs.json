@@ -1,0 +1,70 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.16,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "TWO JOBS.\nSTILL\nSKINT?",
+   "say": "Working two jobs and still skint?"
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "It's not the hours.",
+    "It's the plan."
+   ],
+   "say": "Then the hours aren't the problem. The plan is."
+  },
+  {
+   "type": "picture",
+   "pic": "road",
+   "text": "KNOW EVERY\nPOUND",
+   "say": "Know where every pound goes."
+  },
+  {
+   "type": "toggles",
+   "off": "Busy",
+   "on": "Building",
+   "say": "Cut what doesn't matter. Save before you spend."
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Save first.",
+    "Spend second."
+   ],
+   "say": "Hard work plus a plan beats hard work alone."
+  },
+  {
+   "type": "picture",
+   "pic": "summit",
+   "text": "GRAFT\nCOUNTS",
+   "say": "Grafting with no plan is just being busy."
+  },
+  {
+   "type": "clock",
+   "text": "Got a plan?",
+   "say": "Make your graft count."
+  },
+  {
+   "type": "punch",
+   "text": "WORK\nSMART.",
+   "say": "Work hard, and work bloody smart."
+  }
+ ],
+ "post": {
+  "title": "Hard work needs a plan #shorts",
+  "caption": "Hard work needs a plan. Follow for more. 👇\n#motivation #discipline #selfimprovement #mindset #richinlife",
+  "tags": [
+   "motivation",
+   "discipline",
+   "self improvement",
+   "mindset"
+  ]
+ },
+ "sign_lines": [
+  "Follow for more.",
+  "Now move."
+ ]
+}

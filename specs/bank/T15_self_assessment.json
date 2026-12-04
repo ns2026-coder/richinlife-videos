@@ -1,0 +1,55 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "SELF-EMPLOYED?\nSIDE HUSTLE?",
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Online tax return",
+    "due 31 January."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Miss it:",
+    "£100 fine straight away."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "punch",
+   "text": "DON'T LEAVE\nIT TILL\nJANUARY.",
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Start it this week."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "clock",
+   "text": "Done yours yet?",
+   "seconds": 2.1
+  }
+ ],
+ "post": {
+  "title": "Self Assessment deadline: 31 January #shorts",
+  "caption": "Online returns are due 31 January, and late ones get a £100 penalty. Check GOV.UK. Not financial advice.\n#moneytips #ukmoney #personalfinanceuk #savingmoney #richinlife",
+  "tags": [
+   "money tips",
+   "uk money",
+   "personal finance uk",
+   "saving money"
+  ]
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "paper",
+   "lines": [
+    "Coffee £2.60."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Round up to £3.",
+    "40p saved."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "punch",
+   "text": "ON EVERY\nCARD\nPAYMENT.",
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Small change",
+    "adds up quietly."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "clock",
+   "text": "Use round-ups?",
+   "seconds": 2.1
+  }
+ ],
+ "post": {
+  "title": "Round-ups: saving without noticing #shorts",
+  "caption": "Round each card payment up to the next pound and save the difference. Not financial advice.\n#moneytips #ukmoney #personalfinanceuk #savingmoney #richinlife",
+  "tags": [
+   "money tips",
+   "uk money",
+   "personal finance uk",
+   "saving money"
+  ]
+ }
+}

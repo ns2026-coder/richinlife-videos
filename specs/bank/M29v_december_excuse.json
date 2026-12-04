@@ -1,0 +1,70 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.16,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "NOT\nJANUARY.",
+   "say": "Don't you dare say you'll start in January."
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "You said that",
+    "last year."
+   ],
+   "say": "January is just December with worse weather."
+  },
+  {
+   "type": "picture",
+   "pic": "road",
+   "text": "START\nTODAY",
+   "say": "You said that last year. And the year before."
+  },
+  {
+   "type": "toggles",
+   "off": "January",
+   "on": "Today",
+   "say": "Start today. Badly, if you have to."
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "4 weeks",
+    "ahead."
+   ],
+   "say": "By January you'll be four weeks ahead."
+  },
+  {
+   "type": "picture",
+   "pic": "summit",
+   "text": "ALREADY\nMOVING",
+   "say": "While everyone else is just starting, you're moving."
+  },
+  {
+   "type": "clock",
+   "text": "Start badly.",
+   "say": "Nobody remembers who started on the first."
+  },
+  {
+   "type": "punch",
+   "text": "DON'T\nSTOP.",
+   "say": "They remember who didn't fucking stop."
+  }
+ ],
+ "post": {
+  "title": "Don't wait for January #shorts",
+  "caption": "Don't wait for January. Follow for more. 👇\n#motivation #discipline #selfimprovement #mindset #richinlife",
+  "tags": [
+   "motivation",
+   "discipline",
+   "self improvement",
+   "mindset"
+  ]
+ },
+ "sign_lines": [
+  "Follow for more.",
+  "Now move."
+ ]
+}

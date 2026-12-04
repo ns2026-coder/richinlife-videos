@@ -1,0 +1,48 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "10%\nCASHBACK!",
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Spend £100,",
+    "get £10 back."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "punch",
+   "text": "YOU'RE STILL\n£90\nDOWN.",
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Only buy what you",
+    "were buying anyway."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "clock",
+   "text": "Fallen for this?",
+   "seconds": 2.1
+  }
+ ],
+ "post": {
+  "title": "Cashback isn't saving #shorts",
+  "caption": "Spend £100, get £10 back: you're still £90 down. Not financial advice.\n#moneytips #ukmoney #personalfinanceuk #savingmoney #richinlife",
+  "tags": [
+   "money tips",
+   "uk money",
+   "personal finance uk",
+   "saving money"
+  ]
+ }
+}

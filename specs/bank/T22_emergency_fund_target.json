@@ -1,0 +1,56 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "EMERGENCY\nFUND?",
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Step 1:",
+    "£1,000."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Step 2:",
+    "3 months of essentials."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Essentials £1,200/month?",
+    "Target £3,600."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "punch",
+   "text": "START\nAT £1,000.",
+   "seconds": 1.8
+  },
+  {
+   "type": "clock",
+   "text": "How far are you?",
+   "seconds": 2.1
+  }
+ ],
+ "post": {
+  "title": "How big should your emergency fund be? #shorts",
+  "caption": "£1,200 a month of essentials x 3 = £3,600. Illustrative. Not financial advice.\n#moneytips #ukmoney #personalfinanceuk #savingmoney #richinlife",
+  "tags": [
+   "money tips",
+   "uk money",
+   "personal finance uk",
+   "saving money"
+  ]
+ }
+}

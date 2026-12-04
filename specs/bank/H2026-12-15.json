@@ -1,0 +1,55 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "paper",
+   "lines": [
+    "Buy now.",
+    "Pay later."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "punch",
+   "text": "STILL\nPAYING.",
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Later comes",
+    "bloody fast."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "If you can't buy it now,",
+    "you can't afford it."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "clock",
+   "text": "Ever regretted one?",
+   "seconds": 2.1
+  },
+  {
+   "type": "outro",
+   "seconds": 2.6
+  }
+ ],
+ "post": {
+  "title": "Buy now, pay later still means paying #shorts",
+  "caption": "If you can't buy it now, you can't afford it. Not financial advice.\n#moneytips #ukmoney #christmasmoney #richinlife",
+  "tags": [
+   "money tips",
+   "uk money",
+   "christmas budget",
+   "money habits"
+  ]
+ }
+}

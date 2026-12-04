@@ -1,0 +1,56 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "WHAT'S\nAER?",
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "The yearly rate",
+    "with interest added in."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "£1,000 at 4% AER",
+    "≈ £1,040 after a year."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "punch",
+   "text": "COMPARE\nAER.",
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Not the headline",
+    "bonus rate."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "clock",
+   "text": "What rate is yours?",
+   "seconds": 2.1
+  }
+ ],
+ "post": {
+  "title": "What AER means on savings #shorts",
+  "caption": "AER = the yearly rate including compounding. Illustrative. Rates change. Not financial advice.\n#moneytips #ukmoney #personalfinanceuk #savingmoney #richinlife",
+  "tags": [
+   "money tips",
+   "uk money",
+   "personal finance uk",
+   "saving money"
+  ]
+ }
+}

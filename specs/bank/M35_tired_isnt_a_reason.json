@@ -1,0 +1,62 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "paper",
+   "lines": [
+    "Tired?"
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "punch",
+   "text": "DO IT\nTIRED.",
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Tired people",
+    "still build things."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "picture",
+   "pic": "stairs",
+   "text": "ONE MORE\nSTEP",
+   "seconds": 2.0
+  },
+  {
+   "type": "toggles",
+   "off": "Excuse",
+   "on": "Effort",
+   "seconds": 2.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Rest after.",
+    "Not instead."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "clock",
+   "text": "Done it tired today?",
+   "seconds": 2.1
+  }
+ ],
+ "post": {
+  "title": "Tired isn't a reason to stop #shorts",
+  "caption": "Rest after. Not instead. 👇\n#motivation #discipline #selfimprovement #mindset #richinlife",
+  "tags": [
+   "motivation",
+   "discipline",
+   "self improvement",
+   "mindset"
+  ]
+ }
+}

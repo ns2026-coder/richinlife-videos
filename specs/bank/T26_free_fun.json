@@ -1,0 +1,48 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "FREE\nDECEMBER\nPLANS.",
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Lights walk.",
+    "Film night."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Board games.",
+    "Park run."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "punch",
+   "text": "FUN ISN'T\nA PRICE\nTAG.",
+   "seconds": 1.8
+  },
+  {
+   "type": "clock",
+   "text": "Best free plan?",
+   "seconds": 2.1
+  }
+ ],
+ "post": {
+  "title": "Free things to do in December #shorts",
+  "caption": "Fun isn't a price tag. Best free plan? 👇 Not financial advice.\n#moneytips #ukmoney #personalfinanceuk #savingmoney #richinlife",
+  "tags": [
+   "money tips",
+   "uk money",
+   "personal finance uk",
+   "saving money"
+  ]
+ }
+}

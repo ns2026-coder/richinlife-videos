@@ -1,0 +1,55 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "£3.50\nA DAY.",
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "5 days a week."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "£17.50 a week",
+    "= £910 a year."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "punch",
+   "text": "NOT\n'JUST A\nCOFFEE'.",
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Keep it if you love it.",
+    "Just know the number."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "clock",
+   "text": "What's your daily £3.50?",
+   "seconds": 2.1
+  }
+ ],
+ "post": {
+  "title": "The real cost of a daily £3.50 #shorts",
+  "caption": "£3.50 x 5 days x 52 weeks = £910 a year. Not financial advice.\n#moneytips #ukmoney #personalfinanceuk #savingmoney #richinlife",
+  "tags": [
+   "money tips",
+   "uk money",
+   "personal finance uk",
+   "saving money"
+  ]
+ }
+}

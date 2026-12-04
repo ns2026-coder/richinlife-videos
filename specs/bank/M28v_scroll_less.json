@@ -1,0 +1,69 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.16,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "2 HOURS\nSCROLLING.",
+   "say": "You've scrolled for two hours today."
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Watching other",
+    "people live."
+   ],
+   "say": "Two hours watching other people live their lives."
+  },
+  {
+   "type": "punch",
+   "text": "14 HOURS\nA WEEK.",
+   "say": "That's fourteen hours a week. Gone."
+  },
+  {
+   "type": "picture",
+   "pic": "stairs",
+   "text": "BUILD\nINSTEAD",
+   "say": "Imagine putting that into something that pays you back."
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "A skill.",
+    "A side hustle."
+   ],
+   "say": "A skill. A side hustle. Your body."
+  },
+  {
+   "type": "toggles",
+   "off": "Scroll",
+   "on": "Build",
+   "say": "Your phone is making someone else rich."
+  },
+  {
+   "type": "clock",
+   "text": "Put it down.",
+   "say": "Put it down."
+  },
+  {
+   "type": "punch",
+   "text": "BUILD\nYOURS.",
+   "say": "And build your own shit for once."
+  }
+ ],
+ "post": {
+  "title": "Put the phone down #shorts",
+  "caption": "Put the phone down. Follow for more. 👇\n#motivation #discipline #selfimprovement #mindset #richinlife",
+  "tags": [
+   "motivation",
+   "discipline",
+   "self improvement",
+   "mindset"
+  ]
+ },
+ "sign_lines": [
+  "Follow for more.",
+  "Now move."
+ ]
+}

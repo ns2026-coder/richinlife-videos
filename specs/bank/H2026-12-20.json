@@ -1,0 +1,55 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "paper",
+   "lines": [
+    "Boxing Day sale.",
+    "Saving 50%!"
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "punch",
+   "text": "SPENDING\n50%.",
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "A bargain you",
+    "didn't need is crap value."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Make the list",
+    "before you shop."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "clock",
+   "text": "Sales: list or no list?",
+   "seconds": 2.1
+  },
+  {
+   "type": "outro",
+   "seconds": 2.6
+  }
+ ],
+ "post": {
+  "title": "A sale is still spending #shorts",
+  "caption": "Make the list before you shop. Not financial advice.\n#moneytips #ukmoney #christmasmoney #richinlife",
+  "tags": [
+   "money tips",
+   "uk money",
+   "christmas budget",
+   "money habits"
+  ]
+ }
+}

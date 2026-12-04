@@ -1,0 +1,59 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "2 WEEKS\nLEFT.",
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Most people",
+    "have already quit."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Not you."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "picture",
+   "pic": "road",
+   "text": "FINISH\nSTRONG",
+   "seconds": 2.0
+  },
+  {
+   "type": "toggles",
+   "off": "January",
+   "on": "Now",
+   "seconds": 2.0
+  },
+  {
+   "type": "punch",
+   "text": "WHY\nWAIT?",
+   "seconds": 1.8
+  },
+  {
+   "type": "clock",
+   "text": "What will you finish?",
+   "seconds": 2.1
+  }
+ ],
+ "post": {
+  "title": "Finish the year strong #shorts",
+  "caption": "Don't wait for January. What will you finish before the year's out? 👇\n#motivation #discipline #selfimprovement #mindset #richinlife",
+  "tags": [
+   "motivation",
+   "discipline",
+   "self improvement",
+   "mindset"
+  ]
+ }
+}

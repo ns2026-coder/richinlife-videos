@@ -1,0 +1,70 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.16,
+ "scenes": [
+  {
+   "type": "picture",
+   "pic": "road",
+   "text": "NOBODY\nOWES YOU",
+   "say": "Nobody owes you a damn thing."
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Not your boss.",
+    "Not your mates."
+   ],
+   "say": "Not your boss. Not the government. Not your mates."
+  },
+  {
+   "type": "punch",
+   "text": "GO GET\nIT.",
+   "say": "If you want more, you go and get it."
+  },
+  {
+   "type": "toggles",
+   "off": "Waiting",
+   "on": "Working",
+   "say": "Stop waiting for someone to notice you."
+  },
+  {
+   "type": "picture",
+   "pic": "stairs",
+   "text": "CAN'T\nIGNORE YOU",
+   "say": "Get better so they can't ignore you."
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Every morning",
+    "is a chance."
+   ],
+   "say": "Every morning you get up is another chance."
+  },
+  {
+   "type": "clock",
+   "text": "Use it.",
+   "say": "Use it, or someone else will."
+  },
+  {
+   "type": "punch",
+   "text": "GO TAKE\nIT.",
+   "say": "So get off your arse and go take it."
+  }
+ ],
+ "post": {
+  "title": "Nobody owes you anything #shorts",
+  "caption": "Nobody owes you anything. Follow for more. 👇\n#motivation #discipline #selfimprovement #mindset #richinlife",
+  "tags": [
+   "motivation",
+   "discipline",
+   "self improvement",
+   "mindset"
+  ]
+ },
+ "sign_lines": [
+  "Follow for more.",
+  "Now move."
+ ]
+}

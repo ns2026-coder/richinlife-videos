@@ -1,0 +1,55 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "paper",
+   "lines": [
+    "Christmas party",
+    "£80 night out."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Taxi, drinks,",
+    "kebab, regret."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "punch",
+   "text": "SET A\nLIMIT.",
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Cash in your pocket.",
+    "Card stays home."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "clock",
+   "text": "What's your party limit?",
+   "seconds": 2.1
+  },
+  {
+   "type": "outro",
+   "seconds": 2.6
+  }
+ ],
+ "post": {
+  "title": "Set a limit for the Christmas party #shorts",
+  "caption": "Cash in your pocket, card stays home. Not financial advice.\n#moneytips #ukmoney #christmasmoney #richinlife",
+  "tags": [
+   "money tips",
+   "uk money",
+   "christmas budget",
+   "money habits"
+  ]
+ }
+}

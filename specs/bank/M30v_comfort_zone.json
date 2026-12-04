@@ -1,0 +1,72 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.16,
+ "scenes": [
+  {
+   "type": "paper",
+   "lines": [
+    "Your comfort zone",
+    "is lovely."
+   ],
+   "say": "Your comfort zone is lovely."
+  },
+  {
+   "type": "punch",
+   "text": "NOTHING\nGROWS\nTHERE.",
+   "say": "Nothing grows there."
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Same job.",
+    "Same moans."
+   ],
+   "say": "Same job. Same money. Same moans. Every year."
+  },
+  {
+   "type": "toggles",
+   "off": "Comfort",
+   "on": "Growth",
+   "say": "Want something different? Do something different."
+  },
+  {
+   "type": "picture",
+   "pic": "stairs",
+   "text": "DO\nDIFFERENT",
+   "say": "Ask for the raise. Learn the skill. Make the call."
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Scared?",
+    "Good."
+   ],
+   "say": "Scared? Good. That means it matters."
+  },
+  {
+   "type": "clock",
+   "text": "Get uncomfortable.",
+   "say": "Comfort today is regret later."
+  },
+  {
+   "type": "punch",
+   "text": "GET AFTER\nIT.",
+   "say": "So get uncomfortable, and get after it."
+  }
+ ],
+ "post": {
+  "title": "Nothing grows in your comfort zone #shorts",
+  "caption": "Nothing grows in your comfort zone. Follow for more. 👇\n#motivation #discipline #selfimprovement #mindset #richinlife",
+  "tags": [
+   "motivation",
+   "discipline",
+   "self improvement",
+   "mindset"
+  ]
+ },
+ "sign_lines": [
+  "Follow for more.",
+  "Now move."
+ ]
+}
