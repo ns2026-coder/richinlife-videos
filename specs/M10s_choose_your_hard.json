@@ -1,0 +1,66 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "paper",
+   "lines": [
+    "Being broke is hard."
+   ],
+   "seconds": 1.7
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Saving is hard."
+   ],
+   "seconds": 1.5
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Being unfit is hard."
+   ],
+   "seconds": 1.7
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Training is hard."
+   ],
+   "seconds": 1.5
+  },
+  {
+   "type": "punch",
+   "text": "CHOOSE\nYOUR\nHARD.",
+   "seconds": 1.8
+  },
+  {
+   "type": "picture",
+   "pic": "road",
+   "text": "HARD NOW\nEASY LATER",
+   "seconds": 2.3
+  },
+  {
+   "type": "toggles",
+   "off": "Easy now",
+   "on": "Hard now",
+   "seconds": 2.0
+  },
+  {
+   "type": "picture",
+   "pic": "wide",
+   "text": "PAY IT\nNOW",
+   "seconds": 2.3
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Which hard",
+    "are you picking?"
+   ],
+   "seconds": 2.2
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "frame": "square",
+ "disclaimer": "For education only. Not financial advice.",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "5 POTS\nTO START\nBEFORE JAN.",
+   "seconds": 1.9
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "So nothing in 2027",
+    "catches you out."
+   ],
+   "seconds": 2.4
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "1. Next Christmas"
+   ],
+   "seconds": 1.5
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "2. Car: MOT, tyres"
+   ],
+   "seconds": 1.6
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "3. Birthdays"
+   ],
+   "seconds": 1.4
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "4. Holidays"
+   ],
+   "seconds": 1.4
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "5. Yearly bills"
+   ],
+   "seconds": 1.5
+  },
+  {
+   "type": "punch",
+   "text": "YEARLY\nCOST\n÷ 12.",
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Save that monthly.",
+    "No more surprises."
+   ],
+   "seconds": 2.4
+  },
+  {
+   "type": "clock",
+   "text": "Which pot first?",
+   "seconds": 2.0
+  }
+ ]
+}

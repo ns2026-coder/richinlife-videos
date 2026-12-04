@@ -1,0 +1,58 @@
+{
+ "frame": "square",
+ "disclaimer": "Illustrative: 7% a year, monthly, no fees. Capital at risk. Not financial advice.",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "£100\nA MONTH.",
+   "seconds": 1.6
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "For 30 years."
+   ],
+   "seconds": 1.6
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "You put in £36,000."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "punch",
+   "text": "IT COULD\nBE £122K.",
+   "seconds": 2.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "If it grew 7% a year.",
+    "Not guaranteed."
+   ],
+   "seconds": 2.6
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Most of that",
+    "isn't you. It's growth."
+   ],
+   "seconds": 2.6
+  },
+  {
+   "type": "picture",
+   "pic": "stairs",
+   "text": "START\nSMALL",
+   "seconds": 2.2
+  },
+  {
+   "type": "clock",
+   "text": "When will you start?",
+   "seconds": 2.2
+  }
+ ]
+}
