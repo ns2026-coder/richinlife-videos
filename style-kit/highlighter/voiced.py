@@ -149,6 +149,8 @@ def audio(spec, voice, signoff, out):
         cum += len(s); g = cum / tot * L
         m = min(mids, key=lambda x: abs(x - g)) if mids else g
         cuts.append(round(max(m if abs(m - g) < 2.0 else g, cuts[-1] + 1.0), 2))
+    if spec.get("cuts"):  # exact scene starts (e.g. from ElevenLabs word timings) beat pause-guessing
+        cuts = [float(c) for c in spec["cuts"]][:len(says)]
     cuts += [round(L, 2), round(total, 2)]
     return full, cuts
 
