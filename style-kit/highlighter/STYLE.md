@@ -37,3 +37,10 @@ Norman wants more motivational videos in this look, with pictures. On motivation
 - Use 3-5 picture scenes per long video, 1-2 in a short one.
 - **Look = Norman's reference clip (23 Nov 2026):** set `"frame": "square"` (square paper panel in the middle, black above and below), quick 1.5-2.5 s cuts with a sideways whip blur between scenes (automatic), big serif text (96 px), `wide` silhouette (arms out) for the hero picture. Shorts run ~20 s with 8-10 scenes.
 - **Music = `hype_bed.mp3`** (default in voiced.py): original 140 BPM track made in code by `make_hype_bed.py` (trap drums, 808, dark synth stabs), 68 s, no licence issues. Norman found the old bed too calm for motivation. Use `"music": 0.9` for shorts, `0.12` under Dan's voice.
+
+## Hype motivation, voiced (approved by Norman, 4 Dec 2026)
+Norman: "something more upbeat for the motivation videos … like get off your fucking arse and get to work". Test `specs/M21v_get_off_your_arse_voiced.json` approved ("that's better").
+- Voice: Dan (`DvhK1yIWv9GpUpAD6dsU`) on `eleven_v4` with tags like `[intense, shouting]`, `[angry]`, `[firm]`. Short, hard lines that talk straight at the viewer.
+- Swearing is allowed in the voice on punchlines (about 2-3 per video). Never in the caption, title, hashtags or thumbnail, and never aimed at a person or group.
+- Put `"cuts"` in the spec (scene start times from the ElevenLabs word timings) so cuts land on the words.
+- 35-50 s, hype_bed at 0.16 under the voice.
