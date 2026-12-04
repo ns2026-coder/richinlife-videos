@@ -1,0 +1,67 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "paper",
+   "lines": [
+    "Slept through the alarm?"
+   ],
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Skipped the gym?"
+   ],
+   "seconds": 1.5
+  },
+  {
+   "type": "punch",
+   "text": "A BAD\nMORNING...",
+   "seconds": 1.7
+  },
+  {
+   "type": "punch",
+   "text": "ISN'T A\nBAD DAY.",
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Don't wait",
+    "for tomorrow."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Pick the next hour.",
+    "Win that."
+   ],
+   "seconds": 2.2
+  },
+  {
+   "type": "picture",
+   "pic": "stairs",
+   "text": "RESET\nAT NOON",
+   "seconds": 2.2
+  },
+  {
+   "type": "toggles",
+   "off": "Write off",
+   "on": "Restart",
+   "seconds": 2.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "What's your",
+    "next hour?"
+   ],
+   "seconds": 2.1
+  }
+ ]
+}

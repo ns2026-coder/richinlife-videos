@@ -1,0 +1,67 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "paper",
+   "lines": [
+    "Your habits"
+   ],
+   "seconds": 1.4
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "are voting"
+   ],
+   "seconds": 1.4
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "for who you become."
+   ],
+   "seconds": 1.8
+  },
+  {
+   "type": "punch",
+   "text": "EVERY\nDAY\nCOUNTS.",
+   "seconds": 1.8
+  },
+  {
+   "type": "toggles",
+   "off": "Excuses",
+   "on": "Evidence",
+   "seconds": 2.0
+  },
+  {
+   "type": "picture",
+   "pic": "road",
+   "text": "ONE\nVOTE",
+   "seconds": 2.3
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "You don't need",
+    "a new year."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "picture",
+   "pic": "wide",
+   "text": "START\nTODAY",
+   "seconds": 2.3
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "What did you",
+    "vote for today?"
+   ],
+   "seconds": 2.1
+  }
+ ]
+}

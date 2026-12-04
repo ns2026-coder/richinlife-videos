@@ -1,0 +1,58 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "BIG PAYSLIP\nTHIS MONTH?",
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "£2,100 with overtime."
+   ],
+   "seconds": 1.9
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "£1,800 without it."
+   ],
+   "seconds": 1.9
+  },
+  {
+   "type": "punch",
+   "text": "BUDGET ON\n£1,800.",
+   "seconds": 1.9
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Overtime isn't",
+    "guaranteed pay."
+   ],
+   "seconds": 2.1
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Save the extra",
+    "or clear a bill."
+   ],
+   "seconds": 2.1
+  },
+  {
+   "type": "toggles",
+   "off": "Spend it",
+   "on": "Save it",
+   "seconds": 2.0
+  },
+  {
+   "type": "clock",
+   "text": "Do you budget on overtime?",
+   "seconds": 2.2
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "3 WEEKS\nLEFT.",
+   "seconds": 1.7
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Most people"
+   ],
+   "seconds": 1.3
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "wait for January."
+   ],
+   "seconds": 1.6
+  },
+  {
+   "type": "punch",
+   "text": "YOU\nDON'T.",
+   "seconds": 1.6
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Start now.",
+    "Arrive in January ahead."
+   ],
+   "seconds": 2.4
+  },
+  {
+   "type": "picture",
+   "pic": "stairs",
+   "text": "HEAD\nSTART",
+   "seconds": 2.3
+  },
+  {
+   "type": "toggles",
+   "off": "January",
+   "on": "Today",
+   "seconds": 2.0
+  },
+  {
+   "type": "picture",
+   "pic": "summit",
+   "text": "FINISH\nSTRONG",
+   "seconds": 2.3
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "What are you",
+    "starting this week?"
+   ],
+   "seconds": 2.2
+  }
+ ]
+}

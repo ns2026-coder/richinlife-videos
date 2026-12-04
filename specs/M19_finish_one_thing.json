@@ -1,0 +1,68 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "paper",
+   "lines": [
+    "Five things started."
+   ],
+   "seconds": 1.7
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "None finished."
+   ],
+   "seconds": 1.5
+  },
+  {
+   "type": "punch",
+   "text": "FINISH\nONE.",
+   "seconds": 1.6
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Before you start",
+    "something new."
+   ],
+   "seconds": 2.1
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Finished beats",
+    "perfect."
+   ],
+   "seconds": 1.9
+  },
+  {
+   "type": "picture",
+   "pic": "summit",
+   "text": "DONE IS\nPOWERFUL",
+   "seconds": 2.3
+  },
+  {
+   "type": "toggles",
+   "off": "Start more",
+   "on": "Finish one",
+   "seconds": 2.0
+  },
+  {
+   "type": "picture",
+   "pic": "wide",
+   "text": "FINISH\nIT",
+   "seconds": 2.2
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "What will you",
+    "finish today?"
+   ],
+   "seconds": 2.1
+  }
+ ]
+}

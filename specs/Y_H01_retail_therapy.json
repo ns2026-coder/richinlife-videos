@@ -1,0 +1,50 @@
+{
+ "scenes": [
+  {
+   "type": "paper",
+   "lines": [
+    "Bad day?",
+    "Basket full?"
+   ],
+   "seconds": 3.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Feels good",
+    "for an hour."
+   ],
+   "seconds": 2.6
+  },
+  {
+   "type": "punch",
+   "text": "THEN THE\nBILL.",
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Shopping won't fix",
+    "a shit day."
+   ],
+   "seconds": 3.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Walk. Call a mate.",
+    "Close the app."
+   ],
+   "seconds": 3.2
+  },
+  {
+   "type": "clock",
+   "text": "What do you buy when you're down?",
+   "seconds": 2.4
+  },
+  {
+   "type": "outro",
+   "seconds": 2.6
+  }
+ ]
+}

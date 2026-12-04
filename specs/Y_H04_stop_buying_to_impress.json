@@ -1,0 +1,50 @@
+{
+ "scenes": [
+  {
+   "type": "paper",
+   "lines": [
+    "Buying stuff",
+    "to impress people?"
+   ],
+   "seconds": 3.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "They're not",
+    "even watching."
+   ],
+   "seconds": 2.6
+  },
+  {
+   "type": "punch",
+   "text": "NOBODY\nCARES.",
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Impress your bank balance.",
+    "It actually remembers."
+   ],
+   "seconds": 3.2
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Broke in designer gear",
+    "is still broke as hell."
+   ],
+   "seconds": 3.0
+  },
+  {
+   "type": "clock",
+   "text": "Who are you buying it for?",
+   "seconds": 2.2
+  },
+  {
+   "type": "outro",
+   "seconds": 2.6
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "£24 A MONTH\nOR £220\nA YEAR?",
+   "seconds": 2.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Monthly for a year:",
+    "£24 × 12 = £288."
+   ],
+   "seconds": 2.4
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Yearly saves £68."
+   ],
+   "seconds": 1.9
+  },
+  {
+   "type": "punch",
+   "text": "BUT ONLY\nIF YOU\nSTAY.",
+   "seconds": 1.9
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "£220 ÷ £24 ≈ 9.",
+    "9 months to break even."
+   ],
+   "seconds": 2.5
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Quit before then?",
+    "Monthly wins."
+   ],
+   "seconds": 2.2
+  },
+  {
+   "type": "clock",
+   "text": "Monthly or yearly?",
+   "seconds": 2.1
+  }
+ ]
+}

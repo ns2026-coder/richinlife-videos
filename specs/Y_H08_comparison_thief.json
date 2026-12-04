@@ -1,0 +1,50 @@
+{
+ "scenes": [
+  {
+   "type": "paper",
+   "lines": [
+    "Their new car.",
+    "Their holiday."
+   ],
+   "seconds": 2.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Their finance deal",
+    "you can't see."
+   ],
+   "seconds": 3.0
+  },
+  {
+   "type": "punch",
+   "text": "STOP\nCOMPARING.",
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "You see their highlights.",
+    "Not their statement."
+   ],
+   "seconds": 3.2
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Run your own",
+    "bloody race."
+   ],
+   "seconds": 2.8
+  },
+  {
+   "type": "clock",
+   "text": "Who do you compare to?",
+   "seconds": 2.0
+  },
+  {
+   "type": "outro",
+   "seconds": 2.6
+  }
+ ]
+}

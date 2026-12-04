@@ -1,0 +1,49 @@
+{
+ "scenes": [
+  {
+   "type": "paper",
+   "lines": [
+    "Your mates earn more?"
+   ],
+   "seconds": 2.6
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Then their nights out",
+    "aren't your budget."
+   ],
+   "seconds": 3.0
+  },
+  {
+   "type": "punch",
+   "text": "SAY NO\nSOMETIMES.",
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Real mates",
+    "won't care."
+   ],
+   "seconds": 2.6
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "The fake ones",
+    "can piss off."
+   ],
+   "seconds": 2.8
+  },
+  {
+   "type": "clock",
+   "text": "Ever said yes and regretted it?",
+   "seconds": 2.2
+  },
+  {
+   "type": "outro",
+   "seconds": 2.6
+  }
+ ]
+}

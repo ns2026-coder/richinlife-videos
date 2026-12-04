@@ -1,0 +1,50 @@
+{
+ "scenes": [
+  {
+   "type": "paper",
+   "lines": [
+    "Ordered a salad.",
+    "Paid for steak."
+   ],
+   "seconds": 3.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Because they said",
+    "\"let's just split it.\""
+   ],
+   "seconds": 3.0
+  },
+  {
+   "type": "punch",
+   "text": "SAY IT\nBEFORE\nYOU ORDER.",
+   "seconds": 1.9
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "\"I'll pay for mine,",
+    "if that's alright.\""
+   ],
+   "seconds": 3.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Awkward for a second.",
+    "Skint for a bloody month."
+   ],
+   "seconds": 3.2
+  },
+  {
+   "type": "clock",
+   "text": "Split it or pay yours?",
+   "seconds": 2.1
+  },
+  {
+   "type": "outro",
+   "seconds": 2.6
+  }
+ ]
+}

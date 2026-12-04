@@ -1,0 +1,50 @@
+{
+ "scenes": [
+  {
+   "type": "paper",
+   "lines": [
+    "Lending money",
+    "to a mate?"
+   ],
+   "seconds": 2.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Only lend",
+    "what you can lose."
+   ],
+   "seconds": 2.8
+  },
+  {
+   "type": "punch",
+   "text": "OR CALL\nIT A\nGIFT.",
+   "seconds": 1.9
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Then if it comes back,",
+    "it's a bonus."
+   ],
+   "seconds": 3.2
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "If not, you didn't lose",
+    "a damn friend too."
+   ],
+   "seconds": 3.2
+  },
+  {
+   "type": "clock",
+   "text": "Ever been burned?",
+   "seconds": 2.0
+  },
+  {
+   "type": "outro",
+   "seconds": 2.6
+  }
+ ]
+}

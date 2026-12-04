@@ -1,0 +1,58 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "£90\nTRAINERS.",
+   "seconds": 1.6
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "You take home",
+    "£12 an hour."
+   ],
+   "seconds": 2.1
+  },
+  {
+   "type": "punch",
+   "text": "THAT'S\n7.5 HOURS.",
+   "seconds": 1.9
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "£90 ÷ £12",
+    "= 7.5 hours of work."
+   ],
+   "seconds": 2.4
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Still worth it?",
+    "Then buy it."
+   ],
+   "seconds": 2.2
+  },
+  {
+   "type": "toggles",
+   "off": "Pounds",
+   "on": "Hours",
+   "seconds": 2.0
+  },
+  {
+   "type": "picture",
+   "pic": "stairs",
+   "text": "PRICE IN\nHOURS",
+   "seconds": 2.1
+  },
+  {
+   "type": "clock",
+   "text": "How many hours is it?",
+   "seconds": 2.1
+  }
+ ]
+}

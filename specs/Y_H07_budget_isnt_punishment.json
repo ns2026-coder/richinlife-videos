@@ -1,0 +1,49 @@
+{
+ "scenes": [
+  {
+   "type": "paper",
+   "lines": [
+    "A budget",
+    "isn't a punishment."
+   ],
+   "seconds": 3.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "It's permission."
+   ],
+   "seconds": 2.4
+  },
+  {
+   "type": "punch",
+   "text": "SPEND IT\nGUILT\nFREE.",
+   "seconds": 1.9
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Bills. Savings.",
+    "Then fun money."
+   ],
+   "seconds": 3.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Plan the damn fun",
+    "or it plans you."
+   ],
+   "seconds": 3.2
+  },
+  {
+   "type": "clock",
+   "text": "Do you budget for fun?",
+   "seconds": 2.0
+  },
+  {
+   "type": "outro",
+   "seconds": 2.6
+  }
+ ]
+}

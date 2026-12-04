@@ -1,0 +1,59 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "FREE\nDELIVERY?",
+   "seconds": 1.6
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Delivery was £3."
+   ],
+   "seconds": 1.6
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "So you added",
+    "£10 more stuff."
+   ],
+   "seconds": 2.2
+  },
+  {
+   "type": "punch",
+   "text": "YOU SPENT\n£7 MORE.",
+   "seconds": 1.9
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "£10 extra − £3 saved",
+    "= £7 more out."
+   ],
+   "seconds": 2.5
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Just pay the £3.",
+    "Or walk away."
+   ],
+   "seconds": 2.2
+  },
+  {
+   "type": "picture",
+   "pic": "road",
+   "text": "CLOSE\nTHE TAB",
+   "seconds": 2.1
+  },
+  {
+   "type": "clock",
+   "text": "Ever done this?",
+   "seconds": 2.0
+  }
+ ]
+}

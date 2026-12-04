@@ -1,0 +1,50 @@
+{
+ "scenes": [
+  {
+   "type": "paper",
+   "lines": [
+    "Free trial.",
+    "Seven days."
+   ],
+   "seconds": 2.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Then £9.99",
+    "every month."
+   ],
+   "seconds": 2.6
+  },
+  {
+   "type": "punch",
+   "text": "SET A\nREMINDER.",
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "The day before",
+    "it renews."
+   ],
+   "seconds": 2.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Don't pay for crap",
+    "you forgot about."
+   ],
+   "seconds": 3.0
+  },
+  {
+   "type": "clock",
+   "text": "Phone out. Do it now.",
+   "seconds": 2.0
+  },
+  {
+   "type": "outro",
+   "seconds": 2.6
+  }
+ ]
+}

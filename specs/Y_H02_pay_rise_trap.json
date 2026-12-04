@@ -1,0 +1,49 @@
+{
+ "scenes": [
+  {
+   "type": "paper",
+   "lines": [
+    "Got a pay rise?"
+   ],
+   "seconds": 2.4
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Bigger car.",
+    "Bigger rent."
+   ],
+   "seconds": 2.6
+  },
+  {
+   "type": "punch",
+   "text": "STILL\nSKINT.",
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Save half the rise",
+    "before you see it."
+   ],
+   "seconds": 3.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Don't let your lifestyle",
+    "eat the damn raise."
+   ],
+   "seconds": 3.2
+  },
+  {
+   "type": "clock",
+   "text": "Where's your rise going?",
+   "seconds": 2.2
+  },
+  {
+   "type": "outro",
+   "seconds": 2.6
+  }
+ ]
+}

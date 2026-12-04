@@ -1,0 +1,65 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "paper",
+   "lines": [
+    "Want to know"
+   ],
+   "seconds": 1.4
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "what you really value?"
+   ],
+   "seconds": 1.7
+  },
+  {
+   "type": "punch",
+   "text": "READ YOUR\nBANK\nSTATEMENT.",
+   "seconds": 2.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Not your plans."
+   ],
+   "seconds": 1.6
+  },
+  {
+   "type": "punch",
+   "text": "YOUR\nSPENDING.",
+   "seconds": 1.7
+  },
+  {
+   "type": "toggles",
+   "off": "Said",
+   "on": "Spent",
+   "seconds": 2.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Make them match."
+   ],
+   "seconds": 1.8
+  },
+  {
+   "type": "picture",
+   "pic": "road",
+   "text": "SPEND ON\nPURPOSE",
+   "seconds": 2.2
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Would your statement",
+    "agree with you?"
+   ],
+   "seconds": 2.3
+  }
+ ]
+}

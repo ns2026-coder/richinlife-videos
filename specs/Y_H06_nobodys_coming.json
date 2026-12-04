@@ -1,0 +1,50 @@
+{
+ "scenes": [
+  {
+   "type": "paper",
+   "lines": [
+    "Nobody's coming",
+    "to clear your debt."
+   ],
+   "seconds": 3.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "No rich uncle.",
+    "No lottery."
+   ],
+   "seconds": 2.6
+  },
+  {
+   "type": "punch",
+   "text": "IT'S\nYOU.",
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Smallest debt first.",
+    "Then the next."
+   ],
+   "seconds": 3.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Slow as hell.",
+    "Still works."
+   ],
+   "seconds": 2.8
+  },
+  {
+   "type": "clock",
+   "text": "Which one's first?",
+   "seconds": 2.0
+  },
+  {
+   "type": "outro",
+   "seconds": 2.6
+  }
+ ]
+}
