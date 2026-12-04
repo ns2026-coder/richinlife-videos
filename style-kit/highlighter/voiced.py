@@ -219,7 +219,7 @@ if __name__ == "__main__":
         vol = spec.get("music", 1.0)
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", silent, "-i", full, "-stream_loop", "-1", "-i", music, "-filter_complex",
                     f"[2:a]volume={vol}[m];[1:a][m]amix=inputs=2:duration=first:normalize=0[a];"
-                    f"[0:v]{SQ}setpts=PTS/{SPEED}[v];[a]atempo={SPEED}[a2]",
+                    f"[0:v]{SQ}setpts=PTS/{SPEED}[v];[a]atempo={SPEED},loudnorm=I=-14:TP=-1.5:LRA=11[a2]",
                     "-map", "[v]", "-map", "[a2]", "-r", "30", "-c:v", "libx264", "-preset", "medium", "-b:v", f"{vb}k", "-maxrate", f"{int(vb*1.4)}k", "-bufsize", f"{vb*2}k",
                     "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", final], check=True)
     th = os.path.join(out, "thumb.jpg")
