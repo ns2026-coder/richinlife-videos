@@ -1,0 +1,187 @@
+{
+ "slug": "L01_emergency_fund_from_zero",
+ "title": "How to build an emergency fund from zero (UK)",
+ "disclaimer": "General education only. Illustrative figures. Not financial advice.",
+ "beats": [
+  {
+   "say": "Most people are one bad week away from debt.",
+   "tag": "[curious]",
+   "card": {
+    "kind": "big",
+    "text": "One bad week from debt",
+    "c": "red"
+   }
+  },
+  {
+   "say": "A boiler breaks. The car fails its MOT.",
+   "tag": "",
+   "card": {
+    "kind": "list",
+    "title": "It happens to everyone",
+    "items": [
+     "The boiler breaks",
+     "The car fails its MOT"
+    ]
+   }
+  },
+  {
+   "say": "And suddenly, it's on a credit card at twenty four percent.",
+   "tag": "[dramatic pause]",
+   "card": {
+    "kind": "number",
+    "value": "24%",
+    "label": "on a credit card",
+    "c": "red"
+   }
+  },
+  {
+   "say": "So today, I'm going to show you how to build an emergency fund from absolutely zero, in four steps.",
+   "tag": "[excited]",
+   "card": {
+    "kind": "title",
+    "text": "Emergency fund from zero",
+    "sub": "4 steps"
+   }
+  },
+  {
+   "say": "Quick question first. Do you have one right now? Yes, no, or working on it? Tell me in the comments.",
+   "tag": "",
+   "card": {
+    "kind": "question",
+    "text": "Got an emergency fund?",
+    "options": [
+     "Yes",
+     "No",
+     "Working on it"
+    ]
+   }
+  },
+  {
+   "say": "Step one. Pick your first target. Not six months of wages. Just one thousand pounds.",
+   "tag": "[confident]",
+   "card": {
+    "kind": "number",
+    "value": "£1,000",
+    "label": "Step 1: your first target",
+    "c": "green"
+   }
+  },
+  {
+   "say": "Why a thousand? Because it covers most of the everyday disasters. A repair, a bill you forgot, a week off sick.",
+   "tag": "",
+   "card": {
+    "kind": "list",
+    "title": "What £1,000 covers",
+    "items": [
+     "A car or boiler repair",
+     "A bill you forgot",
+     "A short gap in pay"
+    ]
+   }
+  },
+  {
+   "say": "Step two. Make it automatic. On payday, move the money before you can spend it.",
+   "tag": "",
+   "card": {
+    "kind": "big",
+    "text": "Step 2: Automate it",
+    "sub": "Move it on payday, before you spend",
+    "c": "yellow"
+   }
+  },
+  {
+   "say": "Twenty pounds a week gets you there in fifty weeks. Fifty pounds a week, just twenty.",
+   "tag": "",
+   "card": {
+    "kind": "versus",
+    "a": [
+     "£20 a week",
+     "50 weeks"
+    ],
+    "b": [
+     "£50 a week",
+     "20 weeks"
+    ]
+   }
+  },
+  {
+   "say": "Step three. Keep it somewhere separate. Easy to reach in an emergency, but out of sight day to day.",
+   "tag": "",
+   "card": {
+    "kind": "big",
+    "text": "Step 3: Keep it separate",
+    "sub": "Easy access, out of sight",
+    "c": "yellow"
+   }
+  },
+  {
+   "say": "Lots of people use an easy access savings account for this. Check the interest rate, and make sure you can get it out quickly.",
+   "tag": "",
+   "card": {
+    "kind": "list",
+    "title": "What to look for",
+    "items": [
+     "Easy access, no notice",
+     "A decent interest rate",
+     "Separate from spending money"
+    ]
+   }
+  },
+  {
+   "say": "Step four. Once you hit a thousand, build towards three months of essentials. Rent, bills, food, travel.",
+   "tag": "",
+   "card": {
+    "kind": "title",
+    "text": "Step 4: Three months",
+    "sub": "of essential costs, not your whole salary"
+   }
+  },
+  {
+   "say": "If your essentials are fifteen hundred a month, that's four and a half thousand pounds.",
+   "tag": "",
+   "card": {
+    "kind": "number",
+    "value": "£4,500",
+    "label": "3 × £1,500 essentials (example)",
+    "c": "green"
+   }
+  },
+  {
+   "say": "It sounds a lot. But you don't need it this month. You just need the next twenty pounds.",
+   "tag": "[warm]",
+   "card": {
+    "kind": "big",
+    "text": "Just the next £20",
+    "c": "green"
+   }
+  },
+  {
+   "say": "And here's the best part. Once it's there, a broken boiler is just a bad day. Not a debt.",
+   "tag": "[upbeat]",
+   "card": {
+    "kind": "versus",
+    "a": [
+     "Without a fund",
+     "Debt at 24%"
+    ],
+    "b": [
+     "With a fund",
+     "A bad day"
+    ]
+   }
+  },
+  {
+   "say": "So, how much are you starting with this week? Drop the number in the comments.",
+   "tag": "",
+   "card": {
+    "kind": "question",
+    "text": "How much this week?",
+    "options": [
+     "£10",
+     "£20",
+     "£50"
+    ]
+   }
+  }
+ ]
+}

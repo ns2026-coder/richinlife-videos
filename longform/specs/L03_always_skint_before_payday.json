@@ -1,0 +1,150 @@
+{
+ "slug": "L03_always_skint_before_payday",
+ "title": "Why you're always skint before payday (and how to fix it)",
+ "disclaimer": "General education only. Illustrative figures. Not financial advice.",
+ "beats": [
+  {
+   "say": "Payday hits. You feel rich. Two weeks later, you're checking your balance before buying a meal deal.",
+   "tag": "[playful]",
+   "card": {
+    "kind": "big",
+    "text": "Rich on payday. Skint by week 3.",
+    "c": "red"
+   }
+  },
+  {
+   "say": "If that's you, it's not just bad luck. It's usually three things.",
+   "tag": "[curious]",
+   "card": {
+    "kind": "title",
+    "text": "3 reasons",
+    "sub": "you're skint before payday"
+   }
+  },
+  {
+   "say": "Be honest. How many days before payday do you run out? Tell me in the comments.",
+   "tag": "",
+   "card": {
+    "kind": "question",
+    "text": "When do you run out?",
+    "options": [
+     "Week 3",
+     "Week 4",
+     "Never"
+    ]
+   }
+  },
+  {
+   "say": "Reason one. You spend your pay as one big pot. Payday feels like a balance, not a budget.",
+   "tag": "",
+   "card": {
+    "kind": "big",
+    "text": "1. One big pot",
+    "sub": "A balance isn't a budget",
+    "c": "yellow"
+   }
+  },
+  {
+   "say": "The fix. Split it on payday. Bills, savings, and a weekly spending amount.",
+   "tag": "[confident]",
+   "card": {
+    "kind": "list",
+    "title": "Split it on payday",
+    "items": [
+     "Bills",
+     "Savings",
+     "Weekly spending money"
+    ]
+   }
+  },
+  {
+   "say": "Say you have eight hundred pounds to spend after bills and savings. That's about one eighty four a week, every week.",
+   "tag": "",
+   "card": {
+    "kind": "number",
+    "value": "£184",
+    "label": "£800 × 12 ÷ 52 weeks",
+    "c": "green"
+   }
+  },
+  {
+   "say": "Reason two. Small leaks. Five pounds here, ten there. It doesn't feel like spending, but it adds up fast.",
+   "tag": "",
+   "card": {
+    "kind": "big",
+    "text": "2. Small leaks",
+    "c": "yellow"
+   }
+  },
+  {
+   "say": "Five pounds a day is over eighteen hundred pounds a year.",
+   "tag": "[surprised]",
+   "card": {
+    "kind": "number",
+    "value": "£1,825",
+    "label": "£5 a day × 365",
+    "c": "red"
+   }
+  },
+  {
+   "say": "The fix. Check your bank app once a week. Ten minutes. Find the leaks and plug the biggest one.",
+   "tag": "",
+   "card": {
+    "kind": "big",
+    "text": "Check your app weekly",
+    "sub": "10 minutes. Fix the biggest leak.",
+    "c": "green"
+   }
+  },
+  {
+   "say": "Reason three. Payday treats. The takeaway, the night out, the thing in your basket since last month. All in week one.",
+   "tag": "",
+   "card": {
+    "kind": "big",
+    "text": "3. The payday splurge",
+    "c": "yellow"
+   }
+  },
+  {
+   "say": "The fix. Spread the treats out. One in week one, one in week three. You still get them, you just don't run dry.",
+   "tag": "[upbeat]",
+   "card": {
+    "kind": "versus",
+    "a": [
+     "All in week 1",
+     "Skint by week 3"
+    ],
+    "b": [
+     "Spread out",
+     "Fine all month"
+    ]
+   }
+  },
+  {
+   "say": "Split the pot. Plug the leaks. Spread the treats. Do that for two paydays and see the difference.",
+   "tag": "[warm]",
+   "card": {
+    "kind": "list",
+    "title": "The fix",
+    "items": [
+     "Split the pot",
+     "Plug the leaks",
+     "Spread the treats"
+    ]
+   }
+  },
+  {
+   "say": "Which one's costing you most? Tell me in the comments.",
+   "tag": "",
+   "card": {
+    "kind": "question",
+    "text": "Which one is you?",
+    "options": [
+     "Big pot",
+     "Leaks",
+     "Splurge"
+    ]
+   }
+  }
+ ]
+}

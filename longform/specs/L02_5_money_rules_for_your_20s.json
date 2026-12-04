@@ -1,0 +1,147 @@
+{
+ "slug": "L02_5_money_rules_for_your_20s",
+ "title": "5 money rules for your 20s (UK)",
+ "disclaimer": "General education only. Illustrative figures. Capital at risk when investing. Not financial advice.",
+ "beats": [
+  {
+   "say": "Your twenties are where money habits get set. Good ones, and bad ones.",
+   "tag": "[intrigued]",
+   "card": {
+    "kind": "big",
+    "text": "Your 20s set your money habits",
+    "c": "yellow"
+   }
+  },
+  {
+   "say": "Here are five money rules I wish someone had told me at twenty.",
+   "tag": "[excited]",
+   "card": {
+    "kind": "title",
+    "text": "5 money rules",
+    "sub": "for your 20s"
+   }
+  },
+  {
+   "say": "Which one are you worst at? Watch, then tell me in the comments.",
+   "tag": "",
+   "card": {
+    "kind": "question",
+    "text": "Which one are you worst at?",
+    "options": [
+     "Saving",
+     "Spending",
+     "Debt"
+    ]
+   }
+  },
+  {
+   "say": "Rule one. Pay yourself first. Savings come out on payday, not from whatever's left.",
+   "tag": "",
+   "card": {
+    "kind": "big",
+    "text": "1. Pay yourself first",
+    "sub": "Save on payday, not at month end",
+    "c": "green"
+   }
+  },
+  {
+   "say": "Because whatever's left at the end of the month is usually nothing.",
+   "tag": "[dry]",
+   "card": {
+    "kind": "number",
+    "value": "£0",
+    "label": "what's usually left",
+    "c": "red"
+   }
+  },
+  {
+   "say": "Rule two. Never let a pay rise become a lifestyle rise. Save half of every rise before you get used to it.",
+   "tag": "",
+   "card": {
+    "kind": "big",
+    "text": "2. Save half of every rise",
+    "c": "green"
+   }
+  },
+  {
+   "say": "Rule three. Treat high interest debt like an emergency. A card at twenty four percent will beat almost any savings rate.",
+   "tag": "[serious]",
+   "card": {
+    "kind": "versus",
+    "a": [
+     "Card interest",
+     "24%"
+    ],
+    "b": [
+     "Typical savings",
+     "much less"
+    ]
+   }
+  },
+  {
+   "say": "Rule four. Start investing early, even small. Time does more of the work than the amount does.",
+   "tag": "",
+   "card": {
+    "kind": "big",
+    "text": "4. Start early, even small",
+    "sub": "Investments can fall as well as rise",
+    "c": "yellow"
+   }
+  },
+  {
+   "say": "A hundred pounds a month for thirty years is thirty six thousand paid in. At an illustrative seven percent a year, it could be around a hundred and twenty two thousand. Not guaranteed.",
+   "tag": "",
+   "card": {
+    "kind": "versus",
+    "a": [
+     "Paid in",
+     "£36,000"
+    ],
+    "b": [
+     "Could grow to",
+     "£122,000"
+    ]
+   }
+  },
+  {
+   "say": "Rule five. Spend big on what you love, and cut hard on what you don't. Budgets aren't about saying no to everything.",
+   "tag": "[warm]",
+   "card": {
+    "kind": "big",
+    "text": "5. Spend on purpose",
+    "sub": "Big on what you love, cut the rest",
+    "c": "green"
+   }
+  },
+  {
+   "say": "So, quick recap. Pay yourself first. Save half your rises. Kill expensive debt. Start investing early. And spend on purpose.",
+   "tag": "[upbeat]",
+   "card": {
+    "kind": "list",
+    "title": "Recap",
+    "items": [
+     "Pay yourself first",
+     "Save half your rises",
+     "Kill expensive debt",
+     "Start investing early",
+     "Spend on purpose"
+    ]
+   }
+  },
+  {
+   "say": "Which rule are you starting today? Tell me in the comments.",
+   "tag": "",
+   "card": {
+    "kind": "question",
+    "text": "Which rule first?",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5"
+    ]
+   }
+  }
+ ]
+}
