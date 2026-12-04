@@ -129,8 +129,11 @@ def draw_card(d, card, t, dur):
             al = ease((t - 0.5 - i * 0.3) / 0.3)
             if al <= 0.01:
                 continue
-            x = W / 2 + (i - (len(card["options"]) - 1) / 2) * 460
-            d.rounded_rectangle([x - 200, 560, x + 200, 680], radius=24, fill=COL["card"])
+            n_opt = len(card["options"])
+            gap = min(460, 1700 / n_opt)
+            half = min(200, gap / 2 - 20)
+            x = W / 2 + (i - (n_opt - 1) / 2) * gap
+            d.rounded_rectangle([x - half, 560, x + half, 680], radius=24, fill=COL["card"])
             d.text((x, 620), o, font=mid, fill=COL["white"], anchor="mm")
         if t > 1.2:
             d.text((W / 2, 760), "Tell me in the comments", font=font("DejaVuSans.ttf", 40), fill=COL["muted"], anchor="mm")

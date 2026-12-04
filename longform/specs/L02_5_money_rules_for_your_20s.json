@@ -4,7 +4,7 @@
  "disclaimer": "General education only. Illustrative figures. Capital at risk when investing. Not financial advice.",
  "beats": [
   {
-   "say": "Your twenties are where money habits get set. Good ones, and bad ones.",
+   "say": "Your twenties are where money habits get set. Good ones, and bad ones. And the ones you build now can follow you for decades.",
    "tag": "[intrigued]",
    "card": {
     "kind": "big",
@@ -13,7 +13,7 @@
    }
   },
   {
-   "say": "Here are five money rules I wish someone had told me at twenty.",
+   "say": "So here are five money rules I wish someone had told me at twenty.",
    "tag": "[excited]",
    "card": {
     "kind": "title",
@@ -22,7 +22,7 @@
    }
   },
   {
-   "say": "Which one are you worst at? Watch, then tell me in the comments.",
+   "say": "Which one are you worst at? Watch to the end, then tell me in the comments.",
    "tag": "",
    "card": {
     "kind": "question",
@@ -55,12 +55,37 @@
    }
   },
   {
+   "say": "Set up a standing order for the day after payday. Start with whatever you can, even ten percent, and let it happen without you thinking about it.",
+   "tag": "[warm]",
+   "card": {
+    "kind": "big",
+    "text": "Automate it",
+    "sub": "Standing order the day after payday",
+    "c": "green"
+   }
+  },
+  {
    "say": "Rule two. Never let a pay rise become a lifestyle rise. Save half of every rise before you get used to it.",
    "tag": "",
    "card": {
     "kind": "big",
     "text": "2. Save half of every rise",
     "c": "green"
+   }
+  },
+  {
+   "say": "Say your take home pay goes up by a hundred pounds a month. Keep fifty, save fifty. That's six hundred pounds a year you never even missed.",
+   "tag": "[upbeat]",
+   "card": {
+    "kind": "versus",
+    "a": [
+     "Rise per month",
+     "£100"
+    ],
+    "b": [
+     "Saved per year",
+     "£600"
+    ]
    }
   },
   {
@@ -79,8 +104,28 @@
    }
   },
   {
-   "say": "Rule four. Start investing early, even small. Time does more of the work than the amount does.",
+   "say": "A thousand pounds left on a card at twenty four percent a year could cost around two hundred and forty pounds in a year if you don't pay it down.",
    "tag": "",
+   "card": {
+    "kind": "number",
+    "value": "£240",
+    "label": "a year on £1,000 at 24% (illustrative)",
+    "c": "red"
+   }
+  },
+  {
+   "say": "If debt is getting on top of you, MoneyHelper has free, impartial help.",
+   "tag": "[warm]",
+   "card": {
+    "kind": "big",
+    "text": "Struggling with debt?",
+    "sub": "Free, impartial help: MoneyHelper",
+    "c": "white"
+   }
+  },
+  {
+   "say": "Rule four. Start investing early, even small. Time does more of the work than the amount does.",
+   "tag": "[curious]",
    "card": {
     "kind": "big",
     "text": "4. Start early, even small",
@@ -89,7 +134,7 @@
    }
   },
   {
-   "say": "A hundred pounds a month for thirty years is thirty six thousand paid in. At an illustrative seven percent a year, it could be around a hundred and twenty two thousand. Not guaranteed.",
+   "say": "A hundred pounds a month for thirty years is thirty six thousand paid in. At an illustrative seven percent a year, it could be around a hundred and twenty two thousand.",
    "tag": "",
    "card": {
     "kind": "versus",
@@ -104,6 +149,16 @@
    }
   },
   {
+   "say": "Not guaranteed. Your capital is at risk, and you could get back less than you put in.",
+   "tag": "[dramatic pause]",
+   "card": {
+    "kind": "big",
+    "text": "Capital at risk",
+    "sub": "Illustrative figures, not guaranteed",
+    "c": "red"
+   }
+  },
+  {
    "say": "Rule five. Spend big on what you love, and cut hard on what you don't. Budgets aren't about saying no to everything.",
    "tag": "[warm]",
    "card": {
@@ -111,6 +166,21 @@
     "text": "5. Spend on purpose",
     "sub": "Big on what you love, cut the rest",
     "c": "green"
+   }
+  },
+  {
+   "say": "Love going out with friends? Keep it. Never use that gym membership? Cut it, and feel nothing.",
+   "tag": "[excited]",
+   "card": {
+    "kind": "versus",
+    "a": [
+     "Cut",
+     "Unused"
+    ],
+    "b": [
+     "Keep",
+     "Loved"
+    ]
    }
   },
   {
