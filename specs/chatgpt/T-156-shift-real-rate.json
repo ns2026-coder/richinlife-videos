@@ -1,0 +1,61 @@
+{
+  "id": "T-156-shift-real-rate",
+  "title": "£156 for the shift. What did it pay for your time?",
+  "format": "Money number",
+  "caption": "One shift, two rates. Here’s how travel changes the comparison. Illustrative. #UKMoney #ShiftWork #RichInLife",
+  "frame": "square",
+  "footer": "Illustrative. After travel, before tax.",
+  "scenes": [
+    {
+      "type": "punch",
+      "text": "£156\nFOR ONE SHIFT.",
+      "seconds": 1.9
+    },
+    {
+      "type": "paper",
+      "lines": [
+        "12 paid hours.",
+        "£13 an hour."
+      ],
+      "seconds": 2.55
+    },
+    {
+      "type": "paper",
+      "lines": [
+        "£8 to get there",
+        "and back."
+      ],
+      "seconds": 2.55
+    },
+    {
+      "type": "paper",
+      "lines": [
+        "That leaves £148.",
+        "Add one hour travelling."
+      ],
+      "seconds": 2.55
+    },
+    {
+      "type": "punch",
+      "text": "£11.38\nPER HOUR AWAY.",
+      "seconds": 2.35
+    },
+    {
+      "type": "paper",
+      "lines": [
+        "Not your payslip rate.",
+        "A way to compare offers."
+      ],
+      "seconds": 2.55
+    },
+    {
+      "type": "clock",
+      "text": "How long is your commute?",
+      "seconds": 2.2
+    },
+    {
+      "type": "outro",
+      "seconds": 2.2
+    }
+  ]
+}

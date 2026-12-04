@@ -1,0 +1,60 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "PAID EVERY\n4 WEEKS?",
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "That's not",
+    "12 paydays a year."
+   ],
+   "seconds": 2.2
+  },
+  {
+   "type": "punch",
+   "text": "IT'S\n13.",
+   "seconds": 1.6
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "52 weeks ÷ 4",
+    "= 13 paydays."
+   ],
+   "seconds": 2.4
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "One month",
+    "you get paid twice."
+   ],
+   "seconds": 2.2
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Plan for it.",
+    "Don't just spend it."
+   ],
+   "seconds": 2.3
+  },
+  {
+   "type": "picture",
+   "pic": "stairs",
+   "text": "PLAN THE\nEXTRA ONE",
+   "seconds": 2.2
+  },
+  {
+   "type": "clock",
+   "text": "Weekly, 4-weekly or monthly?",
+   "seconds": 2.3
+  }
+ ]
+}

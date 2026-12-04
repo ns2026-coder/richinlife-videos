@@ -1,0 +1,66 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "paper",
+   "lines": [
+    "Can't face the gym?"
+   ],
+   "seconds": 1.7
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Put your trainers on."
+   ],
+   "seconds": 1.7
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Can't face the book?"
+   ],
+   "seconds": 1.7
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Read one page."
+   ],
+   "seconds": 1.5
+  },
+  {
+   "type": "punch",
+   "text": "DO THE\n2-MINUTE\nVERSION.",
+   "seconds": 1.9
+  },
+  {
+   "type": "picture",
+   "pic": "stairs",
+   "text": "START\nTINY",
+   "seconds": 2.3
+  },
+  {
+   "type": "toggles",
+   "off": "Perfect",
+   "on": "Done",
+   "seconds": 2.0
+  },
+  {
+   "type": "picture",
+   "pic": "road",
+   "text": "JUST\nSTART",
+   "seconds": 2.3
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "What's your",
+    "2-minute version?"
+   ],
+   "seconds": 2.2
+  }
+ ]
+}

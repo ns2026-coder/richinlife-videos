@@ -1,0 +1,48 @@
+{
+  "id": "H-a-refund-is-not-a-bonus",
+  "title": "A refund isn’t a bonus",
+  "format": "Highlighter",
+  "caption": "A refund puts the money back. #MoneyHabits #RichInLife",
+  "frame": "full",
+  "footer": "General education. Not financial advice.",
+  "scenes": [
+    {
+      "type": "paper",
+      "lines": [
+        "You returned it.",
+        "The £40 came back."
+      ],
+      "seconds": 3.25
+    },
+    {
+      "type": "punch",
+      "text": "THAT’S NOT\nA BONUS.",
+      "seconds": 2.7
+    },
+    {
+      "type": "paper",
+      "lines": [
+        "Put it back where",
+        "it came from."
+      ],
+      "seconds": 3.25
+    },
+    {
+      "type": "paper",
+      "lines": [
+        "Then decide whether",
+        "you’d spend it again."
+      ],
+      "seconds": 3.25
+    },
+    {
+      "type": "clock",
+      "text": "Would you buy it again?",
+      "seconds": 2.65
+    },
+    {
+      "type": "outro",
+      "seconds": 2.2
+    }
+  ]
+}

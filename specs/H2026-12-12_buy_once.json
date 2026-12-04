@@ -1,0 +1,49 @@
+{
+ "scenes": [
+  {
+   "type": "paper",
+   "lines": [
+    "Bought cheap.",
+    "Broke in a month."
+   ],
+   "seconds": 3.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Bought it again."
+   ],
+   "seconds": 2.4
+  },
+  {
+   "type": "punch",
+   "text": "BUY\nONCE.",
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Cheap isn't the price.",
+    "It's the cost."
+   ],
+   "seconds": 3.2
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Stop paying twice",
+    "for the same crap."
+   ],
+   "seconds": 3.0
+  },
+  {
+   "type": "clock",
+   "text": "What do you keep rebuying?",
+   "seconds": 2.2
+  },
+  {
+   "type": "outro",
+   "seconds": 2.6
+  }
+ ]
+}

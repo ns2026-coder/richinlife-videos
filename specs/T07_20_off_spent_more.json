@@ -1,0 +1,59 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "£20 OFF.\nYOU SAVED?",
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "You came in",
+    "for a £22 item."
+   ],
+   "seconds": 2.2
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Spend £50,",
+    "get £20 off."
+   ],
+   "seconds": 2.2
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "So you paid £30."
+   ],
+   "seconds": 1.9
+  },
+  {
+   "type": "punch",
+   "text": "£8 MORE\nTHAN PLANNED.",
+   "seconds": 2.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "A discount isn't saving",
+    "if you spend more."
+   ],
+   "seconds": 2.5
+  },
+  {
+   "type": "picture",
+   "pic": "road",
+   "text": "WALK\nAWAY",
+   "seconds": 2.1
+  },
+  {
+   "type": "clock",
+   "text": "Ever fallen for this one?",
+   "seconds": 2.2
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "paper",
+   "lines": [
+    "They see the result."
+   ],
+   "seconds": 1.7
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "They never see"
+   ],
+   "seconds": 1.4
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "the 5am alarms."
+   ],
+   "seconds": 1.6
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "The nights in."
+   ],
+   "seconds": 1.5
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "The boring reps."
+   ],
+   "seconds": 1.5
+  },
+  {
+   "type": "punch",
+   "text": "DO THE\nUNSEEN\nWORK.",
+   "seconds": 1.9
+  },
+  {
+   "type": "picture",
+   "pic": "stairs",
+   "text": "REP BY\nREP",
+   "seconds": 2.3
+  },
+  {
+   "type": "picture",
+   "pic": "summit",
+   "text": "THEN THEY\nSEE IT",
+   "seconds": 2.3
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "What are you",
+    "building quietly?"
+   ],
+   "seconds": 2.2
+  }
+ ]
+}

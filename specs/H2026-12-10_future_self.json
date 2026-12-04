@@ -1,0 +1,50 @@
+{
+ "scenes": [
+  {
+   "type": "paper",
+   "lines": [
+    "Your future self",
+    "isn't a stranger."
+   ],
+   "seconds": 3.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "It's you.",
+    "Just later."
+   ],
+   "seconds": 2.6
+  },
+  {
+   "type": "punch",
+   "text": "STOP\nROBBING\nTHEM.",
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Every pound you blow",
+    "is theirs too."
+   ],
+   "seconds": 3.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Look after them.",
+    "Nobody else bloody will."
+   ],
+   "seconds": 3.2
+  },
+  {
+   "type": "clock",
+   "text": "What do they need?",
+   "seconds": 2.0
+  },
+  {
+   "type": "outro",
+   "seconds": 2.6
+  }
+ ]
+}

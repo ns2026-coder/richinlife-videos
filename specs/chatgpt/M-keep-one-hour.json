@@ -1,0 +1,68 @@
+{
+  "id": "M-keep-one-hour",
+  "title": "Keep one hour for your own work",
+  "format": "Motivation",
+  "caption": "Protect one hour for something you chose. #Discipline #Habits #RichInLife",
+  "frame": "square",
+  "footer": "",
+  "scenes": [
+    {
+      "type": "paper",
+      "lines": [
+        "Everyone gets your time.",
+        "Work. Messages. Errands."
+      ],
+      "seconds": 2.75
+    },
+    {
+      "type": "punch",
+      "text": "KEEP ONE HOUR.",
+      "seconds": 1.9
+    },
+    {
+      "type": "paper",
+      "lines": [
+        "Book it on purpose.",
+        "Treat it as taken."
+      ],
+      "seconds": 2.55
+    },
+    {
+      "type": "picture",
+      "art": "clock",
+      "text": "YOUR TURN.",
+      "seconds": 2.25
+    },
+    {
+      "type": "paper",
+      "lines": [
+        "Write. Build. Learn.",
+        "Pick one thing."
+      ],
+      "seconds": 2.55
+    },
+    {
+      "type": "toggles",
+      "off": "Spare time",
+      "on": "Booked time",
+      "seconds": 2.35
+    },
+    {
+      "type": "paper",
+      "lines": [
+        "Someone will fill it",
+        "if you don’t."
+      ],
+      "seconds": 2.55
+    },
+    {
+      "type": "clock",
+      "text": "What gets your hour?",
+      "seconds": 2.2
+    },
+    {
+      "type": "outro",
+      "seconds": 2.2
+    }
+  ]
+}

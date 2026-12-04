@@ -1,0 +1,60 @@
+{
+  "id": "M-rest-before-resentment",
+  "title": "Rest before you resent it",
+  "format": "Motivation",
+  "caption": "Rest belongs in the plan, not at the end of it. #Mindset #Rest #RichInLife",
+  "frame": "square",
+  "footer": "",
+  "scenes": [
+    {
+      "type": "paper",
+      "lines": [
+        "You like the work.",
+        "Today you hate it."
+      ],
+      "seconds": 2.65
+    },
+    {
+      "type": "paper",
+      "lines": [
+        "Look at the week.",
+        "When did you finish?"
+      ],
+      "seconds": 2.65
+    },
+    {
+      "type": "punch",
+      "text": "REST BELONGS\nIN THE PLAN.",
+      "seconds": 2.2
+    },
+    {
+      "type": "picture",
+      "art": "moon",
+      "text": "CLOSE THE DAY.",
+      "seconds": 2.25
+    },
+    {
+      "type": "paper",
+      "lines": [
+        "Pick a finish time.",
+        "Leave a note for tomorrow."
+      ],
+      "seconds": 2.55
+    },
+    {
+      "type": "toggles",
+      "off": "One more",
+      "on": "Done today",
+      "seconds": 2.25
+    },
+    {
+      "type": "clock",
+      "text": "What time are you done?",
+      "seconds": 2.2
+    },
+    {
+      "type": "outro",
+      "seconds": 2.2
+    }
+  ]
+}

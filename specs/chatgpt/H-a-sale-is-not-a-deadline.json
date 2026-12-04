@@ -1,0 +1,48 @@
+{
+  "id": "H-a-sale-is-not-a-deadline",
+  "title": "A sale isn’t a deadline",
+  "format": "Highlighter",
+  "caption": "A countdown isn’t a reason to buy. #MoneyHabits #RichInLife",
+  "frame": "full",
+  "footer": "General education. Not financial advice.",
+  "scenes": [
+    {
+      "type": "paper",
+      "lines": [
+        "The sale ends tonight.",
+        "You noticed it today."
+      ],
+      "seconds": 3.3
+    },
+    {
+      "type": "punch",
+      "text": "THAT’S THEIR\nDEADLINE.",
+      "seconds": 2.7
+    },
+    {
+      "type": "paper",
+      "lines": [
+        "Close the tab.",
+        "Put it on a list."
+      ],
+      "seconds": 3.25
+    },
+    {
+      "type": "paper",
+      "lines": [
+        "Read the list tomorrow.",
+        "See what still matters."
+      ],
+      "seconds": 3.25
+    },
+    {
+      "type": "clock",
+      "text": "Would you want it tomorrow?",
+      "seconds": 2.65
+    },
+    {
+      "type": "outro",
+      "seconds": 2.2
+    }
+  ]
+}

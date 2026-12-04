@@ -1,0 +1,53 @@
+{
+  "id": "T-cost-per-wear",
+  "title": "£60 vs £120. Which one costs less per wear?",
+  "format": "Money number",
+  "caption": "The cheaper tag isn’t always the cheaper use. Hypothetical examples. #MoneyHabits #UKMoney #RichInLife",
+  "frame": "square",
+  "footer": "Illustrative only. Compare like for like.",
+  "scenes": [
+    {
+      "type": "punch",
+      "text": "£60 VS £120.\nLESS PER\nWEAR?",
+      "seconds": 2.0
+    },
+    {
+      "type": "paper",
+      "lines": [
+        "£60. Worn 3 times.",
+        "£20 each time."
+      ],
+      "seconds": 2.55
+    },
+    {
+      "type": "paper",
+      "lines": [
+        "£120. Worn 12 times.",
+        "£10 each time."
+      ],
+      "seconds": 2.55
+    },
+    {
+      "type": "punch",
+      "text": "COUNT THE WEARS.",
+      "seconds": 2.2
+    },
+    {
+      "type": "paper",
+      "lines": [
+        "Use your real habits,",
+        "not your best guess."
+      ],
+      "seconds": 2.55
+    },
+    {
+      "type": "clock",
+      "text": "How often would you use it?",
+      "seconds": 2.2
+    },
+    {
+      "type": "outro",
+      "seconds": 2.2
+    }
+  ]
+}
