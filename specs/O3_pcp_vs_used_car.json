@@ -1,0 +1,102 @@
+{
+ "disclaimer": "Illustrative example. Not financial advice.",
+ "music": 0.12,
+ "music_file": "highlighter_bed.mp3",
+ "sign_lines": [
+  "Follow for",
+  "a lesson every day."
+ ],
+ "test_batch": "test batch 5 Dec",
+ "format": "opposite choice (voiced, Oliver)",
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "SAME £7,000.\nSAME £300\nA MONTH.",
+   "say": "Same seven grand. Same three hundred a month."
+  },
+  {
+   "type": "paper",
+   "say": "Four years later, where did it go?",
+   "lines": [
+    "Four years later,",
+    "where did it go?"
+   ]
+  },
+  {
+   "type": "paper",
+   "say": "Driver A keeps the seven thousand in the bank, and drives a new car on PCP at three hundred a month.",
+   "lines": [
+    "A: new car on PCP.",
+    "£300 a month.",
+    "£7,000 stays saved."
+   ]
+  },
+  {
+   "type": "paper",
+   "say": "Driver B spends the seven thousand on a used car, and saves three hundred a month.",
+   "lines": [
+    "B: £7,000 used car.",
+    "Saves £300 a month."
+   ]
+  },
+  {
+   "type": "paper",
+   "say": "Driver A has paid fourteen thousand four hundred pounds, still has the seven thousand, and returns the car after four years. No car.",
+   "lines": [
+    "A: paid £14,400.",
+    "Still has £7,000.",
+    "Car goes back."
+   ]
+  },
+  {
+   "type": "paper",
+   "say": "Driver B has fourteen thousand four hundred saved, plus a car that's four years older and worth less than it was.",
+   "lines": [
+    "B: £14,400 saved.",
+    "Plus an older car."
+   ]
+  },
+  {
+   "type": "paper",
+   "say": "These figures leave out any deposit, mileage or end-of-deal charges.",
+   "lines": [
+    "£300 x 48 = £14,400.",
+    "No deposit, mileage",
+    "or end fees counted."
+   ]
+  },
+  {
+   "type": "punch",
+   "text": "KNOW WHAT\nYOU OWN\nAT THE END.",
+   "say": "PCP isn't always wrong. You drive a newer car. Just know what you'll own at the end."
+  },
+  {
+   "type": "clock",
+   "text": "New or used?",
+   "say": "Which would you pick?"
+  }
+ ],
+ "post": {
+  "title": "Same £7,000, same £300 a month: PCP vs used #shorts",
+  "tiktok_title": "Same £7,000. Same £300 a month. PCP vs a used car after 4 years.",
+  "caption": "Same budget, opposite choice. Illustrative example: £300 x 48 months = £14,400, ignores deposit, mileage and end fees. Not financial advice.\nNew or used?\n#carfinance #ukmoney #moneytips #personalfinanceuk #richinlife",
+  "tags": [
+   "car finance",
+   "pcp explained",
+   "uk money",
+   "money tips"
+  ],
+  "slot": "2026-12-18T18:00 Europe/London, TikTok + YouTube Short"
+ },
+ "cuts": [
+  0.0,
+  3.56,
+  6.28,
+  12.92,
+  18.45,
+  27.28,
+  34.4,
+  38.68,
+  44.68
+ ]
+}

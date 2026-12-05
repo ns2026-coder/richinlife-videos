@@ -1,0 +1,103 @@
+{
+ "disclaimer": "Illustrative example. Not financial advice.",
+ "music": 0.12,
+ "music_file": "highlighter_bed.mp3",
+ "sign_lines": [
+  "Follow for",
+  "a lesson every day."
+ ],
+ "test_batch": "test batch 5 Dec",
+ "format": "opposite choice (voiced, Oliver)",
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "BOILER BROKE.\nCASH OR\nCREDIT?",
+   "say": "Boiler broke. Cash or credit?"
+  },
+  {
+   "type": "paper",
+   "say": "One pays cash. One puts it on a card.",
+   "lines": [
+    "One pays cash.",
+    "One uses a card."
+   ]
+  },
+  {
+   "type": "paper",
+   "say": "And a year earlier, they both got the same thousand pound bonus.",
+   "lines": [
+    "A year earlier:",
+    "same £1,000 bonus."
+   ]
+  },
+  {
+   "type": "paper",
+   "say": "The first spent it on a weekend away and a new phone.",
+   "lines": [
+    "One: weekend away",
+    "and a new phone."
+   ]
+  },
+  {
+   "type": "paper",
+   "say": "The second put it in an easy-access saver.",
+   "lines": [
+    "Two: easy-access",
+    "savings account."
+   ]
+  },
+  {
+   "type": "toggles",
+   "off": "Card",
+   "on": "Cash",
+   "say": "Then the boiler goes. One reaches for the credit card. The other pays cash."
+  },
+  {
+   "type": "punch",
+   "text": "THE WEEKEND\nWAS GREAT.",
+   "say": "The weekend was great."
+  },
+  {
+   "type": "paper",
+   "say": "The interest wasn't.",
+   "lines": [
+    "The interest",
+    "wasn't."
+   ]
+  },
+  {
+   "type": "punch",
+   "text": "SAME MONEY.\nOPPOSITE\nLESSON.",
+   "say": "Same money. Opposite lesson."
+  },
+  {
+   "type": "clock",
+   "text": "Cash or card?",
+   "say": "Could you pay a surprise bill in cash today?"
+  }
+ ],
+ "post": {
+  "title": "Boiler broke. Cash or credit? #shorts",
+  "tiktok_title": "Boiler broke. Cash or credit? Same bonus, opposite lesson.",
+  "caption": "Same £1,000 bonus, two choices, one broken boiler. Illustrative example. Not financial advice.\nCould you pay a surprise bill in cash?\n#moneytips #ukmoney #emergencyfund #personalfinanceuk #richinlife",
+  "tags": [
+   "emergency fund",
+   "uk money",
+   "personal finance uk",
+   "money tips"
+  ],
+  "slot": "2026-12-16T18:00 Europe/London, TikTok + YouTube Short"
+ },
+ "cuts": [
+  0.0,
+  2.12,
+  4.84,
+  8.79,
+  11.91,
+  14.88,
+  19.47,
+  21.07,
+  22.52,
+  24.73
+ ]
+}

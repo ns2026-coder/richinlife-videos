@@ -1,0 +1,90 @@
+{
+ "disclaimer": "Illustrative example. Not financial advice.",
+ "music": 0.12,
+ "music_file": "highlighter_bed.mp3",
+ "sign_lines": [
+  "Follow for",
+  "a lesson every day."
+ ],
+ "test_batch": "test batch 5 Dec",
+ "format": "opposite choice (voiced, Oliver)",
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "SAME SALARY.\n£12,000\nSET ASIDE.",
+   "say": "Same salary. Twelve thousand pounds set aside."
+  },
+  {
+   "type": "paper",
+   "say": "Ten years later, one has twelve grand put away, and one has a nicer car.",
+   "lines": [
+    "10 years later:",
+    "£12,000 saved",
+    "vs a nicer car."
+   ]
+  },
+  {
+   "type": "paper",
+   "say": "Jay and Sam both earn thirty thousand pounds.",
+   "lines": [
+    "Jay and Sam.",
+    "Same £30k salary."
+   ]
+  },
+  {
+   "type": "toggles",
+   "off": "Upgrade",
+   "on": "Save £100",
+   "say": "They get the same pay rise. Jay upgrades the car. Sam puts an extra hundred pounds a month into an ISA."
+  },
+  {
+   "type": "paper",
+   "say": "A hundred a month for ten years is twelve thousand pounds put away.",
+   "lines": [
+    "£100 x 120 months",
+    "= £12,000."
+   ]
+  },
+  {
+   "type": "paper",
+   "say": "If it grew at five percent a year, it would be about fifteen and a half thousand. Returns are never guaranteed.",
+   "lines": [
+    "At 5% a year:",
+    "about £15,500.",
+    "Not guaranteed."
+   ]
+  },
+  {
+   "type": "punch",
+   "text": "ONE CHOICE.\nMADE ONCE.",
+   "say": "Same start. One choice, made once."
+  },
+  {
+   "type": "clock",
+   "text": "Jay or Sam?",
+   "say": "Jay or Sam. Which one are you?"
+  }
+ ],
+ "post": {
+  "title": "Same salary. One saved £12,000 #shorts",
+  "tiktok_title": "Same salary. One saved £12,000. One choice made the difference.",
+  "caption": "Same pay, same pay rise, one different choice. Illustrative example: £100 a month for 10 years. Not financial advice.\nJay or Sam?\n#moneytips #ukmoney #personalfinanceuk #saving #richinlife",
+  "tags": [
+   "money tips",
+   "uk money",
+   "personal finance uk",
+   "saving money"
+  ],
+  "slot": "2026-12-14T18:00 Europe/London, TikTok + YouTube Short"
+ },
+ "cuts": [
+  0.0,
+  4.02,
+  8.92,
+  12.1,
+  19.24,
+  23.32,
+  30.2,
+  33.53
+ ]
+}

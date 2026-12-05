@@ -1,0 +1,58 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.16,
+ "sign_lines": [
+  "Follow for more.",
+  "Now move."
+ ],
+ "test_batch": "test batch 5 Dec",
+ "format": "short hype (voiced, Dan)",
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "GET UP.",
+   "say": "Get up."
+  },
+  {
+   "type": "paper",
+   "say": "They said you'd quit.",
+   "lines": [
+    "They said",
+    "you'd quit."
+   ]
+  },
+  {
+   "type": "paper",
+   "say": "They're waiting for it.",
+   "lines": [
+    "They're waiting",
+    "for it."
+   ]
+  },
+  {
+   "type": "picture",
+   "pic": "wide",
+   "text": "DON'T GIVE THEM\nTHE STORY.",
+   "say": "Don't you dare give them the fucking story."
+  }
+ ],
+ "post": {
+  "title": "Get up. Don't give them the story #shorts",
+  "tiktok_title": "Get up. They're waiting for you to quit.",
+  "caption": "Get up. Don't give them the story.\nWho's waiting for you to quit?\n#motivation #discipline #mindset #getup #richinlife",
+  "tags": [
+   "motivation",
+   "discipline",
+   "mindset",
+   "self improvement"
+  ],
+  "slot": "2026-12-15T18:00 Europe/London, TikTok + YouTube Short"
+ },
+ "cuts": [
+  0.0,
+  1.16,
+  2.97,
+  4.52
+ ]
+}

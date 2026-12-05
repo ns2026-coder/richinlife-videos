@@ -1,0 +1,63 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.16,
+ "sign_lines": [
+  "Follow for more.",
+  "Now move."
+ ],
+ "test_batch": "test batch 5 Dec",
+ "format": "short hype (voiced, Dan)",
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "START\nTODAY.",
+   "say": "Start today."
+  },
+  {
+   "type": "paper",
+   "say": "Nobody's coming.",
+   "lines": [
+    "Nobody's coming."
+   ]
+  },
+  {
+   "type": "paper",
+   "say": "No perfect Monday.",
+   "lines": [
+    "No perfect",
+    "Monday."
+   ]
+  },
+  {
+   "type": "picture",
+   "pic": "stairs",
+   "text": "IT'S YOU.",
+   "say": "It's you."
+  },
+  {
+   "type": "punch",
+   "text": "SO MOVE.",
+   "say": "So fucking move."
+  }
+ ],
+ "post": {
+  "title": "Start today. Nobody's coming #shorts",
+  "tiktok_title": "Start today. There's no perfect Monday.",
+  "caption": "Start today. No perfect Monday.\nWhat are you starting?\n#motivation #discipline #mindset #starttoday #richinlife",
+  "tags": [
+   "motivation",
+   "discipline",
+   "start today",
+   "self improvement"
+  ],
+  "slot": "2026-12-17T18:00 Europe/London, TikTok + YouTube Short"
+ },
+ "cuts": [
+  0.0,
+  1.48,
+  3.03,
+  4.57,
+  5.48
+ ]
+}

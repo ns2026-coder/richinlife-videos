@@ -1,0 +1,56 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.16,
+ "sign_lines": [
+  "Follow for more.",
+  "Now move."
+ ],
+ "test_batch": "test batch 5 Dec",
+ "format": "short hype (voiced, Dan)",
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "GIVE IT\n90 DAYS.",
+   "say": "Give it ninety days."
+  },
+  {
+   "type": "picture",
+   "pic": "road",
+   "text": "HEAD DOWN.",
+   "say": "Head down."
+  },
+  {
+   "type": "paper",
+   "say": "No excuses, no announcements.",
+   "lines": [
+    "No excuses.",
+    "No announcements."
+   ]
+  },
+  {
+   "type": "picture",
+   "pic": "summit",
+   "text": "LET THEM\nASK.",
+   "say": "Then let them ask what the hell happened."
+  }
+ ],
+ "post": {
+  "title": "Give it 90 days #shorts",
+  "tiktok_title": "Give it 90 days. No excuses. No announcements.",
+  "caption": "90 days. Head down. Then let them ask.\nWhat would you do with 90 days?\n#motivation #discipline #90days #mindset #richinlife",
+  "tags": [
+   "motivation",
+   "discipline",
+   "90 day challenge",
+   "mindset"
+  ],
+  "slot": "2026-12-19T18:00 Europe/London, TikTok + YouTube Short"
+ },
+ "cuts": [
+  0.0,
+  2.07,
+  2.92,
+  5.44
+ ]
+}
