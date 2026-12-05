@@ -36,7 +36,7 @@
   },
   {
    "say": "Reason one. You spend your pay as one big pot. Payday feels like a balance, not a budget.",
-   "tag": "",
+   "tag": "[dramatic pause]",
    "card": {
     "kind": "big",
     "text": "1. One big pot",
@@ -46,7 +46,7 @@
   },
   {
    "say": "The fix. Split it on payday. Bills, savings, and a weekly spending amount.",
-   "tag": "[confident]",
+   "tag": "",
    "card": {
     "kind": "list",
     "title": "Split it on payday",
@@ -63,7 +63,17 @@
    "card": {
     "kind": "number",
     "value": "£184",
-    "label": "£800 × 12 ÷ 52 weeks",
+    "label": "Illustrative: £800 × 12 ÷ 52 weeks",
+    "c": "green"
+   }
+  },
+  {
+   "say": "And when this week's money is gone, it's gone. No dipping into the bills pot, no borrowing from next week. That one rule changes everything.",
+   "tag": "[excited]",
+   "card": {
+    "kind": "big",
+    "text": "Gone means gone",
+    "sub": "No dipping into the bills pot",
     "c": "green"
    }
   },
@@ -82,7 +92,16 @@
    "card": {
     "kind": "number",
     "value": "£1,825",
-    "label": "£5 a day × 365",
+    "label": "Illustrative: £5 a day × 365",
+    "c": "red"
+   }
+  },
+  {
+   "say": "That's a holiday, or a solid cash buffer, gone on coffees and snacks you can't even remember buying.",
+   "tag": "",
+   "card": {
+    "kind": "big",
+    "text": "Gone on things you can't remember",
     "c": "red"
    }
   },
@@ -98,7 +117,7 @@
   },
   {
    "say": "Reason three. Payday treats. The takeaway, the night out, the thing in your basket since last month. All in week one.",
-   "tag": "",
+   "tag": "[dramatic pause]",
    "card": {
     "kind": "big",
     "text": "3. The payday splurge",
@@ -106,23 +125,43 @@
    }
   },
   {
+   "say": "Why does it happen? Because payday feels like a reward, so you reward yourself. And then you do it again the next day.",
+   "tag": "[curious]",
+   "card": {
+    "kind": "big",
+    "text": "Payday feels like a reward",
+    "sub": "So you keep rewarding yourself",
+    "c": "white"
+   }
+  },
+  {
    "say": "The fix. Spread the treats out. One in week one, one in week three. You still get them, you just don't run dry.",
-   "tag": "[upbeat]",
+   "tag": "",
    "card": {
     "kind": "versus",
     "a": [
      "All in week 1",
-     "Skint by week 3"
+     "Skint"
     ],
     "b": [
      "Spread out",
-     "Fine all month"
+     "Sorted"
     ]
    }
   },
   {
+   "say": "Bonus tip. If your bills leave before you're even paid, ask if you can move the payment dates to just after payday. A lot of companies will let you.",
+   "tag": "[excited]",
+   "card": {
+    "kind": "big",
+    "text": "Bonus: line up your bill dates",
+    "sub": "Bills just after payday, not before",
+    "c": "yellow"
+   }
+  },
+  {
    "say": "Split the pot. Plug the leaks. Spread the treats. Do that for two paydays and see the difference.",
-   "tag": "[warm]",
+   "tag": "",
    "card": {
     "kind": "list",
     "title": "The fix",
@@ -131,6 +170,15 @@
      "Plug the leaks",
      "Spread the treats"
     ]
+   }
+  },
+  {
+   "say": "You don't need a bigger salary to stop being skint. You need a plan for the money you already get.",
+   "tag": "[warm]",
+   "card": {
+    "kind": "big",
+    "text": "Not more money. A plan.",
+    "c": "green"
    }
   },
   {
