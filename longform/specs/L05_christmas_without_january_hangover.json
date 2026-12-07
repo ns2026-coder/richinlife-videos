@@ -1,0 +1,203 @@
+{
+ "slug": "L05_christmas_without_january_hangover",
+ "title": "How to do Christmas without a January money hangover (UK)",
+ "disclaimer": "General education only. Illustrative figures. Not financial advice. Free debt help: MoneyHelper.",
+ "beats": [
+  {
+   "say": "You've got less than three weeks until Christmas. And if you're not careful, January is going to hurt.",
+   "tag": "[dramatic pause]",
+   "card": {
+    "kind": "big",
+    "text": "Will January hurt this year?",
+    "c": "red"
+   }
+  },
+  {
+   "say": "So here's how to enjoy Christmas, and still start the new year with money in your account.",
+   "tag": "[curious]",
+   "card": {
+    "kind": "title",
+    "text": "Christmas without the January hangover",
+    "sub": "A simple UK money plan"
+   }
+  },
+  {
+   "say": "Quick one first. Do you set a Christmas budget, or do you just wing it? Tell me in the comments.",
+   "tag": "",
+   "card": {
+    "kind": "question",
+    "text": "Do you set a Christmas budget?",
+    "options": [
+     "Yes",
+     "I wing it"
+    ]
+   }
+  },
+  {
+   "say": "Step one. Pick one number. The total you can spend without borrowing. In our example, five hundred pounds.",
+   "tag": "[upbeat]",
+   "card": {
+    "kind": "number",
+    "value": "£500",
+    "label": "Illustrative: your total, no borrowing",
+    "c": "green"
+   }
+  },
+  {
+   "say": "Step two. Split it into three pots. Three hundred for gifts, a hundred and fifty for food, and fifty for going out.",
+   "tag": "",
+   "card": {
+    "kind": "list",
+    "title": "Illustrative pots",
+    "items": [
+     "Gifts: £300",
+     "Food: £150",
+     "Going out: £50"
+    ]
+   }
+  },
+  {
+   "say": "Now write your gift list. Six people at fifty pounds each is exactly three hundred. When a pot's empty, you stop.",
+   "tag": "[excited]",
+   "card": {
+    "kind": "number",
+    "value": "6 × £50",
+    "label": "Illustrative: £300 gift pot",
+    "c": "yellow"
+   }
+  },
+  {
+   "say": "Here's why it matters. Put five hundred pounds on a card at twenty four percent, and pay twenty five pounds a month.",
+   "tag": "[curious]",
+   "card": {
+    "kind": "big",
+    "text": "£500 on a credit card",
+    "sub": "Illustrative: 24% APR, £25 a month",
+    "c": "white"
+   }
+  },
+  {
+   "say": "It takes twenty six months to clear. More than two years. And you pay about a hundred and forty five pounds in interest.",
+   "tag": "[dramatic pause]",
+   "card": {
+    "kind": "number",
+    "value": "~£145",
+    "label": "Illustrative interest: 26 months to clear",
+    "c": "red"
+   }
+  },
+  {
+   "say": "Buy now, pay later counts too. It's still borrowing, and it all lands in January at once.",
+   "tag": "",
+   "card": {
+    "kind": "big",
+    "text": "Buy now, pay later = debt",
+    "sub": "It all lands in January",
+    "c": "red"
+   }
+  },
+  {
+   "say": "Step three. Protect January first. Lots of people get paid early in December. If that's you, the next payday could be six weeks away.",
+   "tag": "[warm]",
+   "card": {
+    "kind": "versus",
+    "a": [
+     "Paid early",
+     "18 Dec"
+    ],
+    "b": [
+     "Next payday",
+     "29 Jan"
+    ]
+   }
+  },
+  {
+   "say": "So before you spend a penny on presents, put rent, bills and travel for January to one side. That money isn't Christmas money.",
+   "tag": "",
+   "card": {
+    "kind": "list",
+    "title": "Ring-fence first",
+    "items": [
+     "Rent or mortgage",
+     "Bills",
+     "Travel to work"
+    ]
+   }
+  },
+  {
+   "say": "A few easy wins. Do a Secret Santa with family or friends. Set a price cap. And keep your receipts.",
+   "tag": "[upbeat]",
+   "card": {
+    "kind": "list",
+    "title": "Easy wins",
+    "items": [
+     "Secret Santa",
+     "A price cap per person",
+     "Keep every receipt"
+    ]
+   }
+  },
+  {
+   "say": "Move your Christmas money into a separate pot, so you can see exactly what's left.",
+   "tag": "",
+   "card": {
+    "kind": "big",
+    "text": "Separate pot, clear limit",
+    "sub": "See what's left at a glance",
+    "c": "green"
+   }
+  },
+  {
+   "say": "And here's the best bit. Save ten pounds a week from January, and you'll have five hundred and twenty pounds by next Christmas.",
+   "tag": "[excited]",
+   "card": {
+    "kind": "number",
+    "value": "£520",
+    "label": "Illustrative: £10 a week × 52 weeks",
+    "c": "green"
+   }
+  },
+  {
+   "say": "Remember, the people who love you want you, not a bigger present you'll be paying for in March.",
+   "tag": "[warm]",
+   "card": {
+    "kind": "big",
+    "text": "They want you, not debt",
+    "c": "white"
+   }
+  },
+  {
+   "say": "And if money's already tight, get free, impartial help. MoneyHelper can point you to free debt advice.",
+   "tag": "",
+   "card": {
+    "kind": "big",
+    "text": "Struggling? Get free help",
+    "sub": "MoneyHelper: free debt advice",
+    "c": "white"
+   }
+  },
+  {
+   "say": "One number. Three pots. January protected. That's how you win Christmas.",
+   "tag": "",
+   "card": {
+    "kind": "big",
+    "text": "One number. Three pots.",
+    "sub": "January protected",
+    "c": "green"
+   }
+  },
+  {
+   "say": "So what's your Christmas budget this year? And which pot is hardest to stick to? Tell me in the comments.",
+   "tag": "",
+   "card": {
+    "kind": "question",
+    "text": "Which pot is hardest?",
+    "options": [
+     "Gifts",
+     "Food",
+     "Going out"
+    ]
+   }
+  }
+ ]
+}
