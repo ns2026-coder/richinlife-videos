@@ -1,0 +1,62 @@
+{
+ "frame": "square",
+ "scenes": [
+  {
+   "type": "punch",
+   "theme": "shop",
+   "say": "Twenty pounds off. Did you save?",
+   "text": "£20 OFF. YOU SAVED?"
+  },
+  {
+   "type": "paper",
+   "theme": "shop",
+   "say": "You came in for a twenty two pound item.",
+   "lines": [
+    "You came in",
+    "for a £22 item."
+   ]
+  },
+  {
+   "type": "paper",
+   "theme": "pay",
+   "say": "Spend fifty, get twenty off. So you paid thirty.",
+   "lines": [
+    "Spend £50, get £20 off.",
+    "So you paid £30."
+   ]
+  },
+  {
+   "type": "punch",
+   "theme": "calc",
+   "say": "That's eight pounds more than you planned.",
+   "text": "£8 MORE THAN PLANNED."
+  },
+  {
+   "type": "paper",
+   "theme": "cash",
+   "say": "A discount isn't saving if you spend more.",
+   "lines": [
+    "A discount isn't saving",
+    "if you spend more."
+   ]
+  },
+  {
+   "type": "clock",
+   "theme": "think",
+   "say": "Ever fallen for this one?",
+   "text": "Ever fallen for this one?"
+  }
+ ],
+ "voice": "giAoKpl5weRTCJK7uB9b",
+ "signoff": "lesson",
+ "slot": "2026-12-13T12:00",
+ "note": "7 Dec 2026: voiced footage remake of the silent version booked for this slot",
+ "cuts": [
+  0.0,
+  2.55,
+  5.09,
+  9.1,
+  10.73,
+  14.7
+ ]
+}

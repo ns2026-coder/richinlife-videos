@@ -6,7 +6,9 @@
   {
    "type": "punch",
    "text": "LIVE ONE\nMONTH\nAHEAD.",
-   "seconds": 1.8
+   "seconds": 1.8,
+   "theme": "plan",
+   "say": "Live one month ahead."
   },
   {
    "type": "paper",
@@ -14,7 +16,9 @@
     "This month's pay",
     "covers next month."
    ],
-   "seconds": 2.0
+   "seconds": 2.0,
+   "theme": "cash",
+   "say": "This month's pay covers next month."
   },
   {
    "type": "paper",
@@ -22,7 +26,9 @@
     "No more",
     "payday panic."
    ],
-   "seconds": 2.0
+   "seconds": 2.0,
+   "theme": "bills",
+   "say": "No more payday panic."
   },
   {
    "type": "paper",
@@ -30,17 +36,23 @@
     "Build it slowly:",
     "a bit each month."
    ],
-   "seconds": 2.0
+   "seconds": 2.0,
+   "theme": "cash",
+   "say": "Build it slowly. A bit each month."
   },
   {
    "type": "punch",
    "text": "BREATHE.",
-   "seconds": 1.8
+   "seconds": 1.8,
+   "theme": "think",
+   "say": "And breathe."
   },
   {
    "type": "clock",
    "text": "How far ahead are you?",
-   "seconds": 2.1
+   "seconds": 2.1,
+   "theme": "plan",
+   "say": "How far ahead are you?"
   }
  ],
  "post": {
@@ -52,5 +64,15 @@
    "personal finance uk",
    "saving money"
   ]
- }
+ },
+ "voice": "giAoKpl5weRTCJK7uB9b",
+ "signoff": "lesson",
+ "cuts": [
+  0.0,
+  1.8,
+  3.93,
+  6.02,
+  8.74,
+  10.41
+ ]
 }

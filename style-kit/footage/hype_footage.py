@@ -27,7 +27,30 @@ THEMES = {
     "road": "roadsil roadfog roadsunset mtnsnow mtnmist".split(),
     "city": "nighttraffic citynight melb".split(),
 }
+# clips.tsv: name, mp4 url, photographer, source page, theme. New clips only need a row there.
+for _l in open(os.path.join(HERE, "clips.tsv")):
+    _r = _l.rstrip("\n").split("\t")
+    if len(_r) >= 5 and _r[0] not in {c for cs in THEMES.values() for c in cs}:
+        THEMES.setdefault(_r[4], []).append(_r[0])
 THEME_OF = {c: t for t, cs in THEMES.items() for c in cs}
+LEDGER = os.path.join(HERE, "used_clips.json")  # clip -> videos it appeared in, so each video gets fresh footage
+
+
+def ledger():
+    try:
+        return json.load(open(LEDGER))
+    except Exception:
+        return {}
+
+
+def pick(theme, used_here, rnd, led, fallback=("gym", "run", "sport")):
+    """Least-used clip of a theme (then of the fallback themes) not yet used in this video."""
+    for th in [theme, *fallback]:
+        pool = [c for c in THEMES.get(th, []) if c not in used_here]
+        if pool:
+            low = min(len(led.get(c, [])) for c in pool)
+            return rnd.choice([c for c in pool if len(led.get(c, [])) == low])
+    return rnd.choice([c for cs in THEMES.values() for c in cs if c not in used_here])
 
 # main shot per line (+ sign-off). The second shot in each line comes from the same theme.
 SHOTS = {
@@ -53,14 +76,14 @@ KEYWORDS = [
 def auto_shots(spec, key):
     """Pick a main clip per line from its words (theme), rotating so no clip repeats in a video."""
     rnd = random.Random(key + "-auto")
+    led = ledger()
     used, out = set(), []
     for i, sc in enumerate(spec["scenes"]):
         words = " ".join([sc.get("text", ""), " ".join(sc.get("lines", [])), sc.get("say", ""), sc.get("off", ""), sc.get("on", "")]).lower()
-        theme = "time" if sc["type"] == "clock" else next((t for t, kw in KEYWORDS if any(k in words.split() or k in words for k in kw.split())), "gym" if i % 2 == 0 else "run")
+        theme = sc.get("theme") or ("time" if sc["type"] == "clock" else None) or next((t for t, kw in KEYWORDS if any(k in words.split() or k in words for k in kw.split())), "gym" if i % 2 == 0 else "run")
         if sc["type"] == "punch" and theme in ("city", "road", "time"): theme = "gym"
-        pool = [c for c in THEMES[theme] if c not in used] or [c for t in ("gym", "run") for c in THEMES[t] if c not in used]
-        c = rnd.choice(pool); used.add(c); out.append(c)
-    so = rnd.choice([c for c in THEMES["gym"] + THEMES["run"] if c not in used])
+        c = pick(theme, used, rnd, led); used.add(c); out.append(c)
+    so = pick("sport" if spec.get("signoff") == "lesson" else "gym", used, rnd, led)
     return out + ["|", so]
 
 
@@ -131,7 +154,14 @@ def captions(scene, dur, out, idx):
     f = font(size)
     lines = []
     for ln in raw:
-        lines += wrap(ln.upper().split(), f, 960)
+        ws = ln.upper().split()
+        best = wrap(ws, f, 960)
+        if len(best) > 1 and min(len(l) for l in best) < 2:  # no lonely last word
+            for w in range(920, 500, -40):
+                alt = wrap(ws, f, w)
+                if min(len(l) for l in alt) >= 2:
+                    best = alt; break
+        lines += best
     while max(ImageDraw.Draw(Image.new("RGB", (1, 1))).textlength(" ".join(l), font=f) for l in lines) > 1000:
         size -= 10; f = font(size)
     words = [w for l in lines for w in l]
@@ -186,8 +216,11 @@ def main():
     spec = json.load(open(spec_path))
     os.makedirs(out, exist_ok=True)
     rnd = random.Random(key)
+    led = ledger()
+    lesson = spec.get("signoff") == "lesson"
+    SIG = 3.16 if lesson else SIGNOFF_LEN
     D = probe(old_video)
-    cuts = [float(c) for c in spec["cuts"]][:len(spec["scenes"])] + [D - SIGNOFF_LEN, D]
+    cuts = [float(c) for c in spec["cuts"]][:len(spec["scenes"])] + [D - SIG, D]
     mains = SHOTS.get(key) or auto_shots(spec, key)
     assert mains[-2] == "|" and len(mains) - 2 == len(spec["scenes"]), (len(mains), len(spec["scenes"]))
     mains = mains[:-2] + [mains[-1]]
@@ -212,10 +245,9 @@ def main():
         t0, t1 = cuts[i], cuts[i + 1]
         dur = t1 - t0
         A = mains[i]
-        pool = [c for c in THEMES[THEME_OF[A]] if c not in used] or [c for c in THEMES[THEME_OF[A]] if c != A]
-        B = rnd.choice(pool); used.add(B)
+        B = pick(sc.get("theme") or THEME_OF[A], used, rnd, led); used.add(B)
         if sc["type"] == "signoff":
-            C = rnd.choice([c for c in THEMES["gym"] + THEMES["run"] if c not in (A, B)]); used.add(C)
+            C = pick("run", used, rnd, led); used.add(C)
             seq = [A, B, C, A, B, C]
             n = max(3, round(dur / 0.45))
         else:
@@ -232,7 +264,7 @@ def main():
             if j > 0: sfx.append(("whoosh", bounds[j] - 0.12))
         if sc["type"] == "signoff":
             p1 = f"{out}/so_a.png"; text_png(p1, [("FOLLOW FOR MORE.", "white")], 130)
-            p2 = f"{out}/so_b.png"; text_png(p2, [("FOLLOW FOR MORE.", "white"), ("NOW MOVE.", "yellowbox")], 130)
+            p2 = f"{out}/so_b.png"; text_png(p2, [("FOLLOW FOR MORE.", "white"), ("LESSONS EVERY DAY." if lesson else "NOW MOVE.", "yellowbox")], 120 if lesson else 130)
             overlays += [(p1, t0, t0 + dur * 0.45), (p2, t0 + dur * 0.45, t1 + 1)]
             sfx += [("hit", t0), ("boom", t0 + dur * 0.45)]
         else:
@@ -275,6 +307,10 @@ def main():
     used_clips = sorted({c for c in used})
     with open(f"{out}/credits.txt", "w") as fh:
         fh.write("Footage: Pexels - " + ", ".join(sorted({meta[c][2] for c in used_clips})) + "\n")
+    led = ledger()
+    for c in used:
+        if key not in led.setdefault(c, []): led[c].append(key)
+    json.dump(led, open(LEDGER, "w"), indent=0, sort_keys=True)
     print(final, round(probe(final), 1), "shots", len(seg_files), "sfx", len(sfx))
 
 

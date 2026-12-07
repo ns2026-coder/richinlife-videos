@@ -1,0 +1,63 @@
+{
+ "frame": "square",
+ "scenes": [
+  {
+   "type": "paper",
+   "theme": "wake",
+   "say": "Alarm goes off. Five more minutes.",
+   "lines": [
+    "Alarm goes off.",
+    "\"Five more minutes.\""
+   ]
+  },
+  {
+   "type": "paper",
+   "theme": "gym",
+   "say": "Gym time. Tomorrow, maybe.",
+   "lines": [
+    "Gym time.",
+    "\"Tomorrow, maybe.\""
+   ]
+  },
+  {
+   "type": "punch",
+   "theme": "gym",
+   "say": "Stop negotiating with yourself.",
+   "text": "STOP NEGOTIATING WITH YOURSELF."
+  },
+  {
+   "type": "paper",
+   "theme": "sport",
+   "say": "Decide once. Then just do it.",
+   "lines": [
+    "Decide once.",
+    "Then just do it."
+   ]
+  },
+  {
+   "type": "toggles",
+   "theme": "run",
+   "say": "Not maybe. Done.",
+   "off": "Maybe",
+   "on": "Done"
+  },
+  {
+   "type": "clock",
+   "theme": "think",
+   "say": "What do you argue yourself out of?",
+   "text": "What do you argue yourself out of?"
+  }
+ ],
+ "voice": "DvhK1yIWv9GpUpAD6dsU",
+ "signoff": "hype",
+ "slot": "2026-12-09T10:00",
+ "note": "7 Dec 2026: voiced footage remake of the silent version booked for this slot",
+ "cuts": [
+  0.0,
+  2.7,
+  5.13,
+  7.52,
+  10.2,
+  11.3
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "frame": "square",
+ "scenes": [
+  {
+   "type": "punch",
+   "theme": "cash",
+   "say": "How long does it take to save a thousand pounds?",
+   "text": "HOW LONG TO SAVE £1,000?"
+  },
+  {
+   "type": "paper",
+   "theme": "cash",
+   "say": "Twenty pounds a week? Fifty weeks.",
+   "lines": [
+    "£20 a week:",
+    "50 weeks."
+   ]
+  },
+  {
+   "type": "paper",
+   "theme": "calc",
+   "say": "Fifty a week? Just twenty weeks.",
+   "lines": [
+    "£50 a week:",
+    "20 weeks."
+   ]
+  },
+  {
+   "type": "punch",
+   "theme": "plan",
+   "say": "Pick your pace.",
+   "text": "PICK YOUR PACE."
+  },
+  {
+   "type": "paper",
+   "theme": "pay",
+   "say": "Move it on payday, before you can spend it.",
+   "lines": [
+    "Move it on payday,",
+    "before you can spend it."
+   ]
+  },
+  {
+   "type": "clock",
+   "theme": "think",
+   "say": "Twenty or fifty a week?",
+   "text": "£20 or £50 a week?"
+  }
+ ],
+ "voice": "giAoKpl5weRTCJK7uB9b",
+ "signoff": "lesson",
+ "slot": "2026-12-08T12:00",
+ "note": "7 Dec 2026: voiced footage remake of the silent version booked for this slot",
+ "cuts": [
+  0.0,
+  3.17,
+  5.52,
+  8.02,
+  9.21,
+  12.13
+ ]
+}

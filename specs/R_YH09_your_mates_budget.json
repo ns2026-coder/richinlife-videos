@@ -1,0 +1,64 @@
+{
+ "frame": "square",
+ "scenes": [
+  {
+   "type": "paper",
+   "theme": "social",
+   "say": "Your mates earn more?",
+   "lines": [
+    "Your mates earn more?"
+   ]
+  },
+  {
+   "type": "paper",
+   "theme": "social",
+   "say": "Then their nights out aren't your budget.",
+   "lines": [
+    "Then their nights out",
+    "aren't your budget."
+   ]
+  },
+  {
+   "type": "punch",
+   "theme": "think",
+   "say": "Say no sometimes.",
+   "text": "SAY NO SOMETIMES."
+  },
+  {
+   "type": "paper",
+   "theme": "social",
+   "say": "Real mates won't care.",
+   "lines": [
+    "Real mates",
+    "won't care."
+   ]
+  },
+  {
+   "type": "paper",
+   "theme": "city",
+   "say": "The fake ones can piss off.",
+   "lines": [
+    "The fake ones",
+    "can do one."
+   ]
+  },
+  {
+   "type": "clock",
+   "theme": "think",
+   "say": "Ever said yes and regretted it?",
+   "text": "Ever said yes and regretted it?"
+  }
+ ],
+ "voice": "DvhK1yIWv9GpUpAD6dsU",
+ "signoff": "hype",
+ "slot": "2026-12-12T21:00",
+ "note": "7 Dec 2026: voiced footage remake of the silent version booked for this slot",
+ "cuts": [
+  0.0,
+  1.49,
+  3.87,
+  5.77,
+  7.49,
+  9.65
+ ]
+}

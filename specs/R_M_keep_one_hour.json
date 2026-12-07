@@ -1,0 +1,63 @@
+{
+ "frame": "square",
+ "scenes": [
+  {
+   "type": "paper",
+   "theme": "phone",
+   "say": "Everyone gets your time. Work. Messages. Errands.",
+   "lines": [
+    "Everyone gets your time.",
+    "Work. Messages. Errands."
+   ]
+  },
+  {
+   "type": "punch",
+   "theme": "time",
+   "say": "Keep one hour.",
+   "text": "KEEP ONE HOUR."
+  },
+  {
+   "type": "paper",
+   "theme": "plan",
+   "say": "Book it on purpose. Treat it as taken.",
+   "lines": [
+    "Book it on purpose.",
+    "Treat it as taken."
+   ]
+  },
+  {
+   "type": "paper",
+   "theme": "work",
+   "say": "Write. Build. Learn. Pick one thing.",
+   "lines": [
+    "Write. Build. Learn.",
+    "Pick one thing."
+   ]
+  },
+  {
+   "type": "toggles",
+   "theme": "work",
+   "say": "Not spare time. Booked time.",
+   "off": "Spare time",
+   "on": "Booked time"
+  },
+  {
+   "type": "clock",
+   "theme": "think",
+   "say": "What gets your hour?",
+   "text": "What gets your hour?"
+  }
+ ],
+ "voice": "DvhK1yIWv9GpUpAD6dsU",
+ "signoff": "hype",
+ "slot": "2026-12-11T10:00",
+ "note": "7 Dec 2026: voiced footage remake of the silent version booked for this slot",
+ "cuts": [
+  0.0,
+  4.57,
+  6.12,
+  9.15,
+  12.77,
+  15.54
+ ]
+}

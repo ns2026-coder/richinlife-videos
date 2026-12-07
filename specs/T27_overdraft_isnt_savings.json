@@ -6,7 +6,9 @@
   {
    "type": "punch",
    "text": "OVERDRAFT\nISN'T\nYOUR MONEY.",
-   "seconds": 1.8
+   "seconds": 1.8,
+   "theme": "bills",
+   "say": "Your overdraft isn't your money."
   },
   {
    "type": "paper",
@@ -14,7 +16,9 @@
     "It's borrowing.",
     "Often at high interest."
    ],
-   "seconds": 2.0
+   "seconds": 2.0,
+   "theme": "pay",
+   "say": "It's borrowing, often at a high interest rate."
   },
   {
    "type": "paper",
@@ -22,13 +26,17 @@
     "Check the rate",
     "in your bank app."
    ],
-   "seconds": 2.0
+   "seconds": 2.0,
+   "theme": "pay",
+   "say": "Check the rate in your bank app."
   },
   {
    "type": "toggles",
    "off": "Living in it",
    "on": "Clearing it",
-   "seconds": 2.0
+   "seconds": 2.0,
+   "theme": "calc",
+   "say": "Stop living in it. Start clearing it."
   },
   {
    "type": "paper",
@@ -36,12 +44,16 @@
     "Small, regular payments",
     "chip it down."
    ],
-   "seconds": 2.0
+   "seconds": 2.0,
+   "theme": "cash",
+   "say": "Small, regular payments chip it down."
   },
   {
    "type": "clock",
    "text": "Do you know your overdraft rate?",
-   "seconds": 2.1
+   "seconds": 2.1,
+   "theme": "think",
+   "say": "Do you know your overdraft rate?"
   }
  ],
  "post": {
@@ -53,5 +65,15 @@
    "personal finance uk",
    "saving money"
   ]
- }
+ },
+ "voice": "giAoKpl5weRTCJK7uB9b",
+ "signoff": "lesson",
+ "cuts": [
+  0.0,
+  2.34,
+  5.22,
+  7.33,
+  9.81,
+  12.94
+ ]
 }

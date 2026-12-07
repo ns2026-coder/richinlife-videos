@@ -1,0 +1,65 @@
+{
+ "frame": "square",
+ "scenes": [
+  {
+   "type": "paper",
+   "theme": "car",
+   "say": "Their new car. Their holiday.",
+   "lines": [
+    "Their new car.",
+    "Their holiday."
+   ]
+  },
+  {
+   "type": "paper",
+   "theme": "bills",
+   "say": "Their finance deal you can't see.",
+   "lines": [
+    "Their finance deal",
+    "you can't see."
+   ]
+  },
+  {
+   "type": "punch",
+   "theme": "think",
+   "say": "Stop comparing.",
+   "text": "STOP COMPARING."
+  },
+  {
+   "type": "paper",
+   "theme": "phone",
+   "say": "You see their highlights. Not their bank statement.",
+   "lines": [
+    "You see their highlights.",
+    "Not their statement."
+   ]
+  },
+  {
+   "type": "paper",
+   "theme": "run",
+   "say": "Run your own bloody race.",
+   "lines": [
+    "Run your own",
+    "race."
+   ]
+  },
+  {
+   "type": "clock",
+   "theme": "think",
+   "say": "Who do you compare yourself to?",
+   "text": "Who do you compare to?"
+  }
+ ],
+ "voice": "DvhK1yIWv9GpUpAD6dsU",
+ "signoff": "hype",
+ "slot": "2026-12-11T21:00",
+ "note": "7 Dec 2026: voiced footage remake of the silent version booked for this slot",
+ "cuts": [
+  0.0,
+  2.96,
+  4.22,
+  5.27,
+  10.12,
+  12.07
+ ]
+}

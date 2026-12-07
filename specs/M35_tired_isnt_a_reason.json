@@ -8,12 +8,16 @@
    "lines": [
     "Tired?"
    ],
-   "seconds": 2.0
+   "seconds": 2.0,
+   "theme": "wake",
+   "say": "Tired?"
   },
   {
    "type": "punch",
    "text": "DO IT\nTIRED.",
-   "seconds": 1.8
+   "seconds": 1.8,
+   "theme": "gym",
+   "say": "Do it tired."
   },
   {
    "type": "paper",
@@ -21,19 +25,25 @@
     "Tired people",
     "still build things."
    ],
-   "seconds": 2.0
+   "seconds": 2.0,
+   "theme": "work",
+   "say": "Tired people still build things."
   },
   {
    "type": "picture",
    "pic": "stairs",
    "text": "ONE MORE\nSTEP",
-   "seconds": 2.0
+   "seconds": 2.0,
+   "theme": "run",
+   "say": "One more step."
   },
   {
    "type": "toggles",
    "off": "Excuse",
    "on": "Effort",
-   "seconds": 2.0
+   "seconds": 2.0,
+   "theme": "gym",
+   "say": "Stop making excuses. Put the effort in."
   },
   {
    "type": "paper",
@@ -41,12 +51,16 @@
     "Rest after.",
     "Not instead."
    ],
-   "seconds": 2.0
+   "seconds": 2.0,
+   "theme": "think",
+   "say": "Rest after. Not instead."
   },
   {
    "type": "clock",
    "text": "Done it tired today?",
-   "seconds": 2.1
+   "seconds": 2.1,
+   "theme": "sport",
+   "say": "Did you do it tired today?"
   }
  ],
  "post": {
@@ -58,5 +72,16 @@
    "self improvement",
    "mindset"
   ]
- }
+ },
+ "voice": "DvhK1yIWv9GpUpAD6dsU",
+ "signoff": "hype",
+ "cuts": [
+  0.0,
+  0.82,
+  2.23,
+  4.6,
+  5.87,
+  8.77,
+  11.4
+ ]
 }

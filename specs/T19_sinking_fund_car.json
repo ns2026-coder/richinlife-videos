@@ -6,26 +6,34 @@
   {
    "type": "punch",
    "text": "CAR MOT\n+ SERVICE?",
-   "seconds": 1.8
+   "seconds": 1.8,
+   "theme": "car",
+   "say": "Car M O T and service?"
   },
   {
    "type": "paper",
    "lines": [
     "About £300 a year."
    ],
-   "seconds": 2.0
+   "seconds": 2.0,
+   "theme": "car",
+   "say": "That's about three hundred pounds a year."
   },
   {
    "type": "paper",
    "lines": [
     "Divide by 12."
    ],
-   "seconds": 2.0
+   "seconds": 2.0,
+   "theme": "calc",
+   "say": "Divide it by twelve."
   },
   {
    "type": "punch",
    "text": "£25 A\nMONTH.",
-   "seconds": 1.8
+   "seconds": 1.8,
+   "theme": "cash",
+   "say": "Twenty five pounds a month."
   },
   {
    "type": "paper",
@@ -33,12 +41,16 @@
     "No more",
     "surprise bills."
    ],
-   "seconds": 2.0
+   "seconds": 2.0,
+   "theme": "bills",
+   "say": "No more surprise bills."
   },
   {
    "type": "clock",
    "text": "What bill always catches you out?",
-   "seconds": 2.1
+   "seconds": 2.1,
+   "theme": "bills",
+   "say": "What bill always catches you out?"
   }
  ],
  "post": {
@@ -50,5 +62,15 @@
    "personal finance uk",
    "saving money"
   ]
- }
+ },
+ "voice": "giAoKpl5weRTCJK7uB9b",
+ "signoff": "lesson",
+ "cuts": [
+  0.0,
+  2.5,
+  4.55,
+  6.48,
+  8.43,
+  10.38
+ ]
 }

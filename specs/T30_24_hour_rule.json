@@ -8,19 +8,25 @@
    "lines": [
     "See it."
    ],
-   "seconds": 2.0
+   "seconds": 2.0,
+   "theme": "shop",
+   "say": "See it."
   },
   {
    "type": "paper",
    "lines": [
     "Want it."
    ],
-   "seconds": 2.0
+   "seconds": 2.0,
+   "theme": "pay",
+   "say": "Want it."
   },
   {
    "type": "punch",
    "text": "WAIT\n24 HOURS.",
-   "seconds": 1.8
+   "seconds": 1.8,
+   "theme": "time",
+   "say": "Wait twenty four hours."
   },
   {
    "type": "paper",
@@ -28,18 +34,24 @@
     "Still want it tomorrow?",
     "Then decide."
    ],
-   "seconds": 2.0
+   "seconds": 2.0,
+   "theme": "think",
+   "say": "Still want it tomorrow? Then decide."
   },
   {
    "type": "toggles",
    "off": "Impulse",
    "on": "Choice",
-   "seconds": 2.0
+   "seconds": 2.0,
+   "theme": "cash",
+   "say": "That's not an impulse. That's a choice."
   },
   {
    "type": "clock",
    "text": "What did the 24-hour rule save you?",
-   "seconds": 2.1
+   "seconds": 2.1,
+   "theme": "think",
+   "say": "What has the twenty four hour rule saved you?"
   }
  ],
  "post": {
@@ -51,5 +63,15 @@
    "personal finance uk",
    "saving money"
   ]
- }
+ },
+ "voice": "giAoKpl5weRTCJK7uB9b",
+ "signoff": "lesson",
+ "cuts": [
+  0.0,
+  0.83,
+  1.87,
+  3.27,
+  5.87,
+  8.55
+ ]
 }

@@ -6,7 +6,9 @@
   {
    "type": "punch",
    "text": "GIFT\nLIST\nRULE.",
-   "seconds": 1.8
+   "seconds": 1.8,
+   "theme": "gifts",
+   "say": "The gift list rule."
   },
   {
    "type": "paper",
@@ -14,7 +16,9 @@
     "Names first.",
     "Then a price."
    ],
-   "seconds": 2.0
+   "seconds": 2.0,
+   "theme": "plan",
+   "say": "Names first. Then a price for each."
   },
   {
    "type": "paper",
@@ -22,12 +26,16 @@
     "Total it up",
     "before you shop."
    ],
-   "seconds": 2.0
+   "seconds": 2.0,
+   "theme": "calc",
+   "say": "Total it up before you shop."
   },
   {
    "type": "punch",
    "text": "OVER?\nCUT IT.",
-   "seconds": 1.8
+   "seconds": 1.8,
+   "theme": "gifts",
+   "say": "Over budget? Cut it."
   },
   {
    "type": "paper",
@@ -35,12 +43,16 @@
     "No list,",
     "no shopping."
    ],
-   "seconds": 2.0
+   "seconds": 2.0,
+   "theme": "shop",
+   "say": "No list, no shopping."
   },
   {
    "type": "clock",
    "text": "Got your list?",
-   "seconds": 2.1
+   "seconds": 2.1,
+   "theme": "plan",
+   "say": "Got your list yet?"
   }
  ],
  "post": {
@@ -52,5 +64,15 @@
    "personal finance uk",
    "saving money"
   ]
- }
+ },
+ "voice": "giAoKpl5weRTCJK7uB9b",
+ "signoff": "lesson",
+ "cuts": [
+  0.0,
+  1.49,
+  4.2,
+  6.11,
+  7.83,
+  9.84
+ ]
 }

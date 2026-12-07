@@ -9,12 +9,16 @@
     "Nobody claps",
     "at 6am."
    ],
-   "seconds": 2.0
+   "seconds": 2.0,
+   "theme": "wake",
+   "say": "Nobody claps at six in the morning."
   },
   {
    "type": "punch",
    "text": "DO IT\nANYWAY.",
-   "seconds": 1.8
+   "seconds": 1.8,
+   "theme": "gym",
+   "say": "Do it anyway."
   },
   {
    "type": "paper",
@@ -22,19 +26,25 @@
     "Quiet work.",
     "Loud results."
    ],
-   "seconds": 2.0
+   "seconds": 2.0,
+   "theme": "work",
+   "say": "Quiet work. Loud results."
   },
   {
    "type": "picture",
    "pic": "stairs",
    "text": "KEEP\nCLIMBING",
-   "seconds": 2.0
+   "seconds": 2.0,
+   "theme": "sport",
+   "say": "Keep climbing."
   },
   {
    "type": "toggles",
    "off": "Applause",
    "on": "Progress",
-   "seconds": 2.0
+   "seconds": 2.0,
+   "theme": "gym",
+   "say": "Forget the applause. Chase the progress."
   },
   {
    "type": "paper",
@@ -42,12 +52,16 @@
     "They'll notice",
     "when it's done."
    ],
-   "seconds": 2.0
+   "seconds": 2.0,
+   "theme": "city",
+   "say": "They'll notice when it's done."
   },
   {
    "type": "clock",
    "text": "What are you building?",
-   "seconds": 2.1
+   "seconds": 2.1,
+   "theme": "work",
+   "say": "What are you building?"
   }
  ],
  "post": {
@@ -59,5 +73,16 @@
    "self improvement",
    "mindset"
   ]
- }
+ },
+ "voice": "DvhK1yIWv9GpUpAD6dsU",
+ "signoff": "hype",
+ "cuts": [
+  0.0,
+  2.71,
+  4.18,
+  6.14,
+  6.59,
+  9.14,
+  11.96
+ ]
 }

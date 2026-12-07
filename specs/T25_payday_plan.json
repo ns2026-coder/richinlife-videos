@@ -6,7 +6,9 @@
   {
    "type": "punch",
    "text": "PAYDAY\nPLAN.",
-   "seconds": 1.8
+   "seconds": 1.8,
+   "theme": "cash",
+   "say": "Your payday plan."
   },
   {
    "type": "paper",
@@ -14,7 +16,9 @@
     "Day 1:",
     "bills, savings, pots."
    ],
-   "seconds": 2.0
+   "seconds": 2.0,
+   "theme": "bills",
+   "say": "Day one: bills, savings, pots."
   },
   {
    "type": "paper",
@@ -22,23 +26,31 @@
     "What's left",
     "is for spending."
    ],
-   "seconds": 2.0
+   "seconds": 2.0,
+   "theme": "pay",
+   "say": "What's left is for spending."
   },
   {
    "type": "toggles",
    "off": "Guessing",
    "on": "Planning",
-   "seconds": 2.0
+   "seconds": 2.0,
+   "theme": "plan",
+   "say": "Stop guessing. Start planning."
   },
   {
    "type": "punch",
    "text": "10 MINUTES.\nDONE.",
-   "seconds": 1.8
+   "seconds": 1.8,
+   "theme": "time",
+   "say": "Ten minutes. Done."
   },
   {
    "type": "clock",
    "text": "Got a payday plan?",
-   "seconds": 2.1
+   "seconds": 2.1,
+   "theme": "think",
+   "say": "Have you got a payday plan?"
   }
  ],
  "post": {
@@ -50,5 +62,15 @@
    "personal finance uk",
    "saving money"
   ]
- }
+ },
+ "voice": "giAoKpl5weRTCJK7uB9b",
+ "signoff": "lesson",
+ "cuts": [
+  0.0,
+  1.54,
+  3.86,
+  6.55,
+  8.28,
+  9.94
+ ]
 }

@@ -6,7 +6,9 @@
   {
    "type": "punch",
    "text": "SELF-EMPLOYED?\nSIDE HUSTLE?",
-   "seconds": 1.8
+   "seconds": 1.8,
+   "theme": "work",
+   "say": "Self-employed? Got a side hustle?"
   },
   {
    "type": "paper",
@@ -14,7 +16,9 @@
     "Online tax return",
     "due 31 January."
    ],
-   "seconds": 2.0
+   "seconds": 2.0,
+   "theme": "bills",
+   "say": "Your online tax return is due on the thirty-first of January."
   },
   {
    "type": "paper",
@@ -22,24 +26,32 @@
     "Miss it:",
     "£100 fine straight away."
    ],
-   "seconds": 2.0
+   "seconds": 2.0,
+   "theme": "bills",
+   "say": "Miss it, and that's a hundred pound fine, straight away."
   },
   {
    "type": "punch",
    "text": "DON'T LEAVE\nIT TILL\nJANUARY.",
-   "seconds": 1.8
+   "seconds": 1.8,
+   "theme": "time",
+   "say": "So don't leave it till January."
   },
   {
    "type": "paper",
    "lines": [
     "Start it this week."
    ],
-   "seconds": 2.0
+   "seconds": 2.0,
+   "theme": "plan",
+   "say": "Start it this week."
   },
   {
    "type": "clock",
    "text": "Done yours yet?",
-   "seconds": 2.1
+   "seconds": 2.1,
+   "theme": "think",
+   "say": "Have you done yours yet?"
   }
  ],
  "post": {
@@ -51,5 +63,15 @@
    "personal finance uk",
    "saving money"
   ]
- }
+ },
+ "voice": "giAoKpl5weRTCJK7uB9b",
+ "signoff": "lesson",
+ "cuts": [
+  0.0,
+  2.18,
+  6.14,
+  9.47,
+  11.36,
+  12.74
+ ]
 }

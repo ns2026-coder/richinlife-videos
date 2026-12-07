@@ -1,0 +1,62 @@
+{
+ "frame": "square",
+ "scenes": [
+  {
+   "type": "paper",
+   "theme": "sport",
+   "say": "They see the result.",
+   "lines": [
+    "They see the result."
+   ]
+  },
+  {
+   "type": "paper",
+   "theme": "wake",
+   "say": "They never see the five a m alarms.",
+   "lines": [
+    "They never see",
+    "the 5am alarms."
+   ]
+  },
+  {
+   "type": "paper",
+   "theme": "gym",
+   "say": "The nights in. The boring reps.",
+   "lines": [
+    "The nights in.",
+    "The boring reps."
+   ]
+  },
+  {
+   "type": "punch",
+   "theme": "gym",
+   "say": "Do the unseen work.",
+   "text": "DO THE UNSEEN WORK."
+  },
+  {
+   "type": "picture",
+   "theme": "gym",
+   "say": "Rep by rep.",
+   "text": "REP BY REP",
+   "pic": "stairs"
+  },
+  {
+   "type": "clock",
+   "theme": "work",
+   "say": "What are you building quietly?",
+   "text": "What are you building quietly?"
+  }
+ ],
+ "voice": "DvhK1yIWv9GpUpAD6dsU",
+ "signoff": "hype",
+ "slot": "2026-12-12T10:00",
+ "note": "7 Dec 2026: voiced footage remake of the silent version booked for this slot",
+ "cuts": [
+  0.0,
+  1.73,
+  4.15,
+  6.67,
+  8.62,
+  9.84
+ ]
+}

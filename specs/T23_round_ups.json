@@ -8,7 +8,9 @@
    "lines": [
     "Coffee £2.60."
    ],
-   "seconds": 2.0
+   "seconds": 2.0,
+   "theme": "coffee",
+   "say": "Coffee, two pounds sixty."
   },
   {
    "type": "paper",
@@ -16,12 +18,16 @@
     "Round up to £3.",
     "40p saved."
    ],
-   "seconds": 2.0
+   "seconds": 2.0,
+   "theme": "pay",
+   "say": "Round it up to three. Forty pence saved."
   },
   {
    "type": "punch",
    "text": "ON EVERY\nCARD\nPAYMENT.",
-   "seconds": 1.8
+   "seconds": 1.8,
+   "theme": "pay",
+   "say": "On every card payment."
   },
   {
    "type": "paper",
@@ -29,12 +35,16 @@
     "Small change",
     "adds up quietly."
    ],
-   "seconds": 2.0
+   "seconds": 2.0,
+   "theme": "cash",
+   "say": "Small change adds up quietly."
   },
   {
    "type": "clock",
    "text": "Use round-ups?",
-   "seconds": 2.1
+   "seconds": 2.1,
+   "theme": "think",
+   "say": "Do you use round-ups?"
   }
  ],
  "post": {
@@ -46,5 +56,14 @@
    "personal finance uk",
    "saving money"
   ]
- }
+ },
+ "voice": "giAoKpl5weRTCJK7uB9b",
+ "signoff": "lesson",
+ "cuts": [
+  0.0,
+  2.12,
+  4.88,
+  6.8,
+  9.29
+ ]
 }

@@ -1,0 +1,63 @@
+{
+ "frame": "square",
+ "scenes": [
+  {
+   "type": "paper",
+   "theme": "think",
+   "say": "Every excuse has a price.",
+   "lines": [
+    "Every excuse",
+    "has a price."
+   ]
+  },
+  {
+   "type": "paper",
+   "theme": "time",
+   "say": "I'll start Monday? That costs you another week.",
+   "lines": [
+    "\"I'll start Monday.\"",
+    "Cost: another week."
+   ]
+  },
+  {
+   "type": "paper",
+   "theme": "wake",
+   "say": "I'm too tired? That costs you another year.",
+   "lines": [
+    "\"I'm too tired.\"",
+    "Cost: another year."
+   ]
+  },
+  {
+   "type": "punch",
+   "theme": "gym",
+   "say": "Stop paying for it.",
+   "text": "STOP PAYING FOR IT."
+  },
+  {
+   "type": "picture",
+   "theme": "run",
+   "say": "Start today.",
+   "text": "START TODAY",
+   "pic": "stairs"
+  },
+  {
+   "type": "clock",
+   "theme": "think",
+   "say": "What's your most expensive excuse?",
+   "text": "What's your most expensive excuse?"
+  }
+ ],
+ "voice": "DvhK1yIWv9GpUpAD6dsU",
+ "signoff": "hype",
+ "slot": "2026-12-08T10:00",
+ "note": "7 Dec 2026: voiced footage remake of the silent version booked for this slot",
+ "cuts": [
+  0.0,
+  2.29,
+  5.35,
+  8.47,
+  10.07,
+  11.83
+ ]
+}

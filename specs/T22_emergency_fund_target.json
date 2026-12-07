@@ -6,7 +6,9 @@
   {
    "type": "punch",
    "text": "EMERGENCY\nFUND?",
-   "seconds": 1.8
+   "seconds": 1.8,
+   "theme": "bills",
+   "say": "Emergency fund?"
   },
   {
    "type": "paper",
@@ -14,7 +16,9 @@
     "Step 1:",
     "£1,000."
    ],
-   "seconds": 2.0
+   "seconds": 2.0,
+   "theme": "cash",
+   "say": "Step one: a thousand pounds."
   },
   {
    "type": "paper",
@@ -22,7 +26,9 @@
     "Step 2:",
     "3 months of essentials."
    ],
-   "seconds": 2.0
+   "seconds": 2.0,
+   "theme": "plan",
+   "say": "Step two: three months of essentials."
   },
   {
    "type": "paper",
@@ -30,17 +36,23 @@
     "Essentials £1,200/month?",
     "Target £3,600."
    ],
-   "seconds": 2.0
+   "seconds": 2.0,
+   "theme": "calc",
+   "say": "Essentials of twelve hundred a month? Your target's three thousand six hundred."
   },
   {
    "type": "punch",
    "text": "START\nAT £1,000.",
-   "seconds": 1.8
+   "seconds": 1.8,
+   "theme": "cash",
+   "say": "Start at a thousand."
   },
   {
    "type": "clock",
    "text": "How far are you?",
-   "seconds": 2.1
+   "seconds": 2.1,
+   "theme": "think",
+   "say": "How far are you?"
   }
  ],
  "post": {
@@ -52,5 +64,15 @@
    "personal finance uk",
    "saving money"
   ]
- }
+ },
+ "voice": "giAoKpl5weRTCJK7uB9b",
+ "signoff": "lesson",
+ "cuts": [
+  0.0,
+  1.24,
+  3.52,
+  6.29,
+  10.76,
+  12.72
+ ]
 }

@@ -8,6 +8,7 @@ When a spec is used, move it to `specs/` and its video to `videos/` as usual, so
 How to render (run ONE at a time; parallel renders clash):
 - H: `python3 style-kit/highlighter/make.py specs/bank/H2026-12-14.json /tmp/H14` → `final_music.mp4`
 - M short / T lesson: `python3 style-kit/highlighter/voiced.py specs/bank/T13_christmas_3_pots.json - - /tmp/T13` → `final.mp4`
+- **Since 7 Dec every M short and T lesson is voiced over footage too** (Norman: no more silent, same-looking videos). For a bank spec without one, write `<name>.voice.txt`: one spoken line per scene, blank line between, audio tags like [confident]/[warm] for lessons and [firm]/[intense] for motivation, numbers in words, and add `"theme"` per scene plus `"signoff": "lesson"` on T specs. Voice: Owen `giAoKpl5weRTCJK7uB9b` for T, Dan for M (eleven_v4, once). Cuts: `python3 style-kit/footage/cuts_from_pauses.py specs/bank/<name>.json voice.mp3` (or word timings). Audio: `make_hype_audio.py voice.mp3 audio.m4a lesson|hype`. Render: `hype_footage.py spec audio.m4a out CLIPS_DIR <name>`.
 - Voiced hype (footage style since 7 Dec): generate Dan from `<name>.voice.txt` (eleven_v4, once), run `cuts_from_words.py`, then `python3 style-kit/footage/make_hype_audio.py voice.mp3 audio.m4a` and `python3 style-kit/footage/hype_footage.py spec audio.m4a out CLIPS_DIR M27v` (download the clips in style-kit/footage/clips.tsv first). Output `out/final.mp4` → `videos/<name>_footage.mp4`.
 
 Test renders on 4 Dec: T16, H2026-12-19 and M36 all rendered fine and frames were checked.

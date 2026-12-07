@@ -1,0 +1,11 @@
+[curious] Sixty or a hundred and twenty. Which costs less per wear?
+
+Sixty pounds, worn three times, is twenty pounds a wear.
+
+A hundred and twenty, worn twelve times, is ten a wear.
+
+[confident] Count the wears.
+
+[warm] Use your real habits, not your best guess.
+
+[curious] How often would you really use it?

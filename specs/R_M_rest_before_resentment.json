@@ -1,0 +1,63 @@
+{
+ "frame": "square",
+ "scenes": [
+  {
+   "type": "paper",
+   "theme": "work",
+   "say": "You like the work. Today you hate it.",
+   "lines": [
+    "You like the work.",
+    "Today you hate it."
+   ]
+  },
+  {
+   "type": "paper",
+   "theme": "time",
+   "say": "Look at the week. When did you actually finish?",
+   "lines": [
+    "Look at the week.",
+    "When did you finish?"
+   ]
+  },
+  {
+   "type": "punch",
+   "theme": "think",
+   "say": "Rest belongs in the plan.",
+   "text": "REST BELONGS IN THE PLAN."
+  },
+  {
+   "type": "paper",
+   "theme": "plan",
+   "say": "Pick a finish time. Leave a note for tomorrow.",
+   "lines": [
+    "Pick a finish time.",
+    "Leave a note for tomorrow."
+   ]
+  },
+  {
+   "type": "toggles",
+   "theme": "road",
+   "say": "Not one more. Done for today.",
+   "off": "One more",
+   "on": "Done today"
+  },
+  {
+   "type": "clock",
+   "theme": "time",
+   "say": "What time are you done?",
+   "text": "What time are you done?"
+  }
+ ],
+ "voice": "DvhK1yIWv9GpUpAD6dsU",
+ "signoff": "hype",
+ "slot": "2026-12-13T10:00",
+ "note": "7 Dec 2026: voiced footage remake of the silent version booked for this slot",
+ "cuts": [
+  0.0,
+  3.32,
+  6.35,
+  7.78,
+  11.65,
+  14.37
+ ]
+}

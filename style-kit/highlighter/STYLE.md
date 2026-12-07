@@ -38,6 +38,13 @@ Norman wants more motivational videos in this look, with pictures. On motivation
 - **Look = Norman's reference clip (23 Nov 2026):** set `"frame": "square"` (square paper panel in the middle, black above and below), quick 1.5-2.5 s cuts with a sideways whip blur between scenes (automatic), big serif text (96 px), `wide` silhouette (arms out) for the hero picture. Shorts run ~20 s with 8-10 scenes.
 - **Music = `hype_bed.mp3`** (default in voiced.py): original 140 BPM track made in code by `make_hype_bed.py` (trap drums, 808, dark synth stabs), 68 s, no licence issues. Norman found the old bed too calm for motivation. Use `"music": 0.9` for shorts, `0.12` under Dan's voice.
 
+## Every short is voiced over real footage (Norman, 7 Dec 2026)
+Norman: "the videos just had music no sound using the same frames as the other ones it needs to be different each time" and "You've got full reign design the videos make them captivating ... use the voices ... let's get this account more followers".
+- M shorts (motivation) and T lessons (money) are no longer silent text on paper. Each one gets a voice and is cut over real footage with `style-kit/footage/` (see its README): a spoken line per scene, a footage `theme` per scene, word-pop captions, SFX, progress bar.
+- Voices: Dan (`DvhK1yIWv9GpUpAD6dsU`) for motivation and hype; Owen (`giAoKpl5weRTCJK7uB9b`) for money lessons. Sign-offs: hype = "Follow for more. Now move."; lesson = "Follow for more. Lessons every day." (`style-kit/footage/signoff_lesson.mp3`).
+- Footage must differ every video: `used_clips.json` records which clips each video used, and the editor always picks the least-used clips. Top up `clips.tsv` with vidIQ B-roll searches as the library gets used up.
+- H (highlighter) at 18:00 stays text-only by design.
+
 ## Hype motivation, voiced (approved by Norman, 4 Dec 2026)
 **Update 7 Dec 2026: hype videos are now cut over real footage.** Norman: "use the connectors to make video that matches it well", "chop em how ever but make them entertaining to watch", "Keep them going". Make the voice as below, then render with `style-kit/footage/` (see its README): `make_hype_audio.py voice.mp3 audio.m4a`, then `hype_footage.py SPEC.json audio.m4a OUT CLIPS KEY`. Don't use voiced.py's paper look for hype any more. Captions end with "Footage: Pexels".
 Norman: "something more upbeat for the motivation videos … like get off your fucking arse and get to work". Test `specs/M21v_get_off_your_arse_voiced.json` approved ("that's better").

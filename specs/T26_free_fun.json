@@ -6,7 +6,9 @@
   {
    "type": "punch",
    "text": "FREE\nDECEMBER\nPLANS.",
-   "seconds": 1.8
+   "seconds": 1.8,
+   "theme": "city",
+   "say": "Free plans for December."
   },
   {
    "type": "paper",
@@ -14,7 +16,9 @@
     "Lights walk.",
     "Film night."
    ],
-   "seconds": 2.0
+   "seconds": 2.0,
+   "theme": "social",
+   "say": "A walk to see the lights. A film night."
   },
   {
    "type": "paper",
@@ -22,17 +26,23 @@
     "Board games.",
     "Park run."
    ],
-   "seconds": 2.0
+   "seconds": 2.0,
+   "theme": "social",
+   "say": "Board games. A park run."
   },
   {
    "type": "punch",
    "text": "FUN ISN'T\nA PRICE\nTAG.",
-   "seconds": 1.8
+   "seconds": 1.8,
+   "theme": "social",
+   "say": "Fun isn't a price tag."
   },
   {
    "type": "clock",
    "text": "Best free plan?",
-   "seconds": 2.1
+   "seconds": 2.1,
+   "theme": "think",
+   "say": "What's your best free plan?"
   }
  ],
  "post": {
@@ -44,5 +54,14 @@
    "personal finance uk",
    "saving money"
   ]
- }
+ },
+ "voice": "giAoKpl5weRTCJK7uB9b",
+ "signoff": "lesson",
+ "cuts": [
+  0.0,
+  2.03,
+  4.88,
+  7.2,
+  9.45
+ ]
 }

@@ -1,0 +1,61 @@
+{
+ "frame": "square",
+ "scenes": [
+  {
+   "type": "punch",
+   "theme": "pay",
+   "say": "Twenty four a month, or two twenty a year?",
+   "text": "£24 A MONTH OR £220 A YEAR?"
+  },
+  {
+   "type": "paper",
+   "theme": "calc",
+   "say": "Monthly for a year is two hundred and eighty eight.",
+   "lines": [
+    "Monthly for a year:",
+    "£24 × 12 = £288."
+   ]
+  },
+  {
+   "type": "paper",
+   "theme": "cash",
+   "say": "So yearly saves sixty eight pounds.",
+   "lines": [
+    "Yearly saves £68."
+   ]
+  },
+  {
+   "type": "punch",
+   "theme": "phone",
+   "say": "But only if you stay.",
+   "text": "BUT ONLY IF YOU STAY."
+  },
+  {
+   "type": "paper",
+   "theme": "calc",
+   "say": "Nine months to break even. Quit before then? Monthly wins.",
+   "lines": [
+    "9 months to break even.",
+    "Quit before then? Monthly wins."
+   ]
+  },
+  {
+   "type": "clock",
+   "theme": "think",
+   "say": "Monthly or yearly?",
+   "text": "Monthly or yearly?"
+  }
+ ],
+ "voice": "giAoKpl5weRTCJK7uB9b",
+ "signoff": "lesson",
+ "slot": "2026-12-09T15:00",
+ "note": "7 Dec 2026: voiced footage remake of the silent version booked for this slot",
+ "cuts": [
+  0.0,
+  3.64,
+  6.68,
+  9.29,
+  11.04,
+  14.82
+ ]
+}

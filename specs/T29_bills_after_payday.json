@@ -9,12 +9,16 @@
     "Bills going out",
     "before payday?"
    ],
-   "seconds": 2.0
+   "seconds": 2.0,
+   "theme": "bills",
+   "say": "Bills going out before payday?"
   },
   {
    "type": "punch",
    "text": "MOVE\nTHE DATE.",
-   "seconds": 1.8
+   "seconds": 1.8,
+   "theme": "plan",
+   "say": "Move the date."
   },
   {
    "type": "paper",
@@ -22,7 +26,9 @@
     "Many providers let you",
     "pick your payment date."
    ],
-   "seconds": 2.0
+   "seconds": 2.0,
+   "theme": "pay",
+   "say": "Many providers let you pick your payment date."
   },
   {
    "type": "paper",
@@ -30,18 +36,24 @@
     "Set them for",
     "the day after payday."
    ],
-   "seconds": 2.0
+   "seconds": 2.0,
+   "theme": "plan",
+   "say": "Set them for the day after payday."
   },
   {
    "type": "toggles",
    "off": "Overdrawn",
    "on": "On time",
-   "seconds": 2.0
+   "seconds": 2.0,
+   "theme": "cash",
+   "say": "No more overdrawn. Just on time."
   },
   {
    "type": "clock",
    "text": "When do your bills leave?",
-   "seconds": 2.1
+   "seconds": 2.1,
+   "theme": "bills",
+   "say": "When do your bills leave?"
   }
  ],
  "post": {
@@ -53,5 +65,15 @@
    "personal finance uk",
    "saving money"
   ]
- }
+ },
+ "voice": "giAoKpl5weRTCJK7uB9b",
+ "signoff": "lesson",
+ "cuts": [
+  0.0,
+  2.2,
+  3.32,
+  5.76,
+  7.88,
+  10.7
+ ]
 }

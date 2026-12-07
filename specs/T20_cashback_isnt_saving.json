@@ -6,7 +6,9 @@
   {
    "type": "punch",
    "text": "10%\nCASHBACK!",
-   "seconds": 1.8
+   "seconds": 1.8,
+   "theme": "pay",
+   "say": "Ten percent cashback!"
   },
   {
    "type": "paper",
@@ -14,12 +16,16 @@
     "Spend £100,",
     "get £10 back."
    ],
-   "seconds": 2.0
+   "seconds": 2.0,
+   "theme": "pay",
+   "say": "Spend a hundred pounds, get ten back."
   },
   {
    "type": "punch",
    "text": "YOU'RE STILL\n£90\nDOWN.",
-   "seconds": 1.8
+   "seconds": 1.8,
+   "theme": "cash",
+   "say": "You're still ninety pounds down."
   },
   {
    "type": "paper",
@@ -27,12 +33,16 @@
     "Only buy what you",
     "were buying anyway."
    ],
-   "seconds": 2.0
+   "seconds": 2.0,
+   "theme": "shop",
+   "say": "Only buy what you were buying anyway."
   },
   {
    "type": "clock",
    "text": "Fallen for this?",
-   "seconds": 2.1
+   "seconds": 2.1,
+   "theme": "think",
+   "say": "Ever fallen for this?"
   }
  ],
  "post": {
@@ -44,5 +54,14 @@
    "personal finance uk",
    "saving money"
   ]
- }
+ },
+ "voice": "giAoKpl5weRTCJK7uB9b",
+ "signoff": "lesson",
+ "cuts": [
+  0.0,
+  1.53,
+  3.89,
+  5.82,
+  8.95
+ ]
 }

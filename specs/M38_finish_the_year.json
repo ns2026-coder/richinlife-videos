@@ -6,7 +6,9 @@
   {
    "type": "punch",
    "text": "2 WEEKS\nLEFT.",
-   "seconds": 1.8
+   "seconds": 1.8,
+   "theme": "time",
+   "say": "Two weeks left."
   },
   {
    "type": "paper",
@@ -14,36 +16,48 @@
     "Most people",
     "have already quit."
    ],
-   "seconds": 2.0
+   "seconds": 2.0,
+   "theme": "city",
+   "say": "Most people have already quit."
   },
   {
    "type": "paper",
    "lines": [
     "Not you."
    ],
-   "seconds": 2.0
+   "seconds": 2.0,
+   "theme": "run",
+   "say": "Not you."
   },
   {
    "type": "picture",
    "pic": "road",
    "text": "FINISH\nSTRONG",
-   "seconds": 2.0
+   "seconds": 2.0,
+   "theme": "sport",
+   "say": "Finish strong."
   },
   {
    "type": "toggles",
    "off": "January",
    "on": "Now",
-   "seconds": 2.0
+   "seconds": 2.0,
+   "theme": "gym",
+   "say": "Stop waiting for January. Start now."
   },
   {
    "type": "punch",
    "text": "WHY\nWAIT?",
-   "seconds": 1.8
+   "seconds": 1.8,
+   "theme": "run",
+   "say": "Why wait?"
   },
   {
    "type": "clock",
    "text": "What will you finish?",
-   "seconds": 2.1
+   "seconds": 2.1,
+   "theme": "plan",
+   "say": "What will you finish this year?"
   }
  ],
  "post": {
@@ -55,5 +69,16 @@
    "self improvement",
    "mindset"
   ]
- }
+ },
+ "voice": "DvhK1yIWv9GpUpAD6dsU",
+ "signoff": "hype",
+ "cuts": [
+  0.0,
+  1.79,
+  3.73,
+  4.74,
+  6.05,
+  9.09,
+  10.45
+ ]
 }

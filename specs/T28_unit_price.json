@@ -9,12 +9,16 @@
     "Big pack",
     "looks cheaper."
    ],
-   "seconds": 2.0
+   "seconds": 2.0,
+   "theme": "shop",
+   "say": "The big pack looks cheaper."
   },
   {
    "type": "punch",
    "text": "CHECK THE\nUNIT PRICE.",
-   "seconds": 1.8
+   "seconds": 1.8,
+   "theme": "shop",
+   "say": "Check the unit price."
   },
   {
    "type": "paper",
@@ -22,7 +26,9 @@
     "Price per 100g",
     "is on the shelf label."
    ],
-   "seconds": 2.0
+   "seconds": 2.0,
+   "theme": "shop",
+   "say": "The price per hundred grams is on the shelf label."
   },
   {
    "type": "paper",
@@ -30,18 +36,24 @@
     "Illustrative:",
     "£2 for 500g = 40p/100g."
    ],
-   "seconds": 2.0
+   "seconds": 2.0,
+   "theme": "calc",
+   "say": "For example, two pounds for five hundred grams is forty pence per hundred."
   },
   {
    "type": "toggles",
    "off": "Pack price",
    "on": "Unit price",
-   "seconds": 2.0
+   "seconds": 2.0,
+   "theme": "shop",
+   "say": "Compare the unit price, not the pack price."
   },
   {
    "type": "clock",
    "text": "Do you check the shelf label?",
-   "seconds": 2.1
+   "seconds": 2.1,
+   "theme": "think",
+   "say": "Do you check the shelf label?"
   }
  ],
  "post": {
@@ -53,5 +65,15 @@
    "personal finance uk",
    "saving money"
   ]
- }
+ },
+ "voice": "giAoKpl5weRTCJK7uB9b",
+ "signoff": "lesson",
+ "cuts": [
+  0.0,
+  2.0,
+  3.61,
+  6.35,
+  11.27,
+  13.05
+ ]
 }

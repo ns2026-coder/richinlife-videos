@@ -17,3 +17,10 @@ Footage credits are in `videos/*_footage.credits.txt`. Clip list: `clips.tsv`.
 Run: `python3 hype_footage.py SPEC.json OLD.mp4 OUT_DIR CLIPS_DIR M22v` (download the clips from clips.tsv into CLIPS_DIR first).
 
 New hype video from a fresh voice: `python3 make_hype_audio.py voice.mp3 audio.m4a`, then `python3 hype_footage.py SPEC.json audio.m4a OUT CLIPS_DIR KEY`. Keys without a hand-picked shot list get shots picked automatically from the words on each line (`auto_shots`). Run with stdin from /dev/null when looping.
+
+## 7 Dec 2026: all shorts, every video different
+- `make_hype_audio.py voice.mp3 out.m4a lesson` gives Owen's lesson sign-off and a calmer bed; the default `hype` is Dan's.
+- Specs can set `"theme"` per scene (cash, pay, shop, calc, bills, coffee, car, gifts, plan, social, wake, gym, sport, run, road, think, work, city, time, phone, ...) and `"signoff": "lesson"`.
+- `clips.tsv` has a 5th column (theme); add a row and download the clip to use it. 160 clips on 7 Dec (116 added from 30 vidIQ searches).
+- `used_clips.json` is the ledger. Commit it with each batch so the next run keeps picking fresh footage.
+- Cuts for a new voice: scenes are lines separated by blank lines in `<spec>.voice.txt`; get word timings (creative_get_flow_run_status) or snap length-based estimates to pauses (see `/cuts` notes in BANK.md).

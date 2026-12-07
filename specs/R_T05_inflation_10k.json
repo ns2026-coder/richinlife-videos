@@ -1,0 +1,62 @@
+{
+ "frame": "square",
+ "scenes": [
+  {
+   "type": "punch",
+   "theme": "cash",
+   "say": "Ten thousand pounds in cash.",
+   "text": "£10,000 IN CASH."
+  },
+  {
+   "type": "paper",
+   "theme": "time",
+   "say": "Left for ten years, while prices rise three percent a year.",
+   "lines": [
+    "Left for 10 years.",
+    "Prices rise 3% a year."
+   ]
+  },
+  {
+   "type": "punch",
+   "theme": "shop",
+   "say": "It buys what seven thousand four hundred and forty one pounds buys today.",
+   "text": "IT BUYS WHAT £7,441 BUYS TODAY."
+  },
+  {
+   "type": "paper",
+   "theme": "cash",
+   "say": "The number stays the same. What it buys shrinks.",
+   "lines": [
+    "The number stays the same.",
+    "What it buys shrinks."
+   ]
+  },
+  {
+   "type": "paper",
+   "theme": "calc",
+   "say": "Illustrative figures, not financial advice.",
+   "lines": [
+    "Illustrative.",
+    "Not financial advice."
+   ]
+  },
+  {
+   "type": "clock",
+   "theme": "pay",
+   "say": "Is your savings rate above inflation?",
+   "text": "Is your savings rate above inflation?"
+  }
+ ],
+ "voice": "giAoKpl5weRTCJK7uB9b",
+ "signoff": "lesson",
+ "slot": "2026-12-09T12:00",
+ "note": "7 Dec 2026: voiced footage remake of the silent version booked for this slot",
+ "cuts": [
+  0.0,
+  2.45,
+  6.65,
+  11.33,
+  14.08,
+  17.92
+ ]
+}

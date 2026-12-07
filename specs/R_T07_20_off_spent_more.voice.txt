@@ -1,0 +1,11 @@
+[curious] Twenty pounds off. Did you save?
+
+You came in for a twenty two pound item.
+
+Spend fifty, get twenty off. So you paid thirty.
+
+[firm] That's eight pounds more than you planned.
+
+[warm] A discount isn't saving if you spend more.
+
+[curious] Ever fallen for this one?

@@ -1,0 +1,63 @@
+{
+ "frame": "square",
+ "scenes": [
+  {
+   "type": "paper",
+   "theme": "wake",
+   "say": "Slept through the alarm? Skipped the gym?",
+   "lines": [
+    "Slept through the alarm?",
+    "Skipped the gym?"
+   ]
+  },
+  {
+   "type": "punch",
+   "theme": "think",
+   "say": "A bad morning isn't a bad day.",
+   "text": "A BAD MORNING ISN'T A BAD DAY."
+  },
+  {
+   "type": "paper",
+   "theme": "time",
+   "say": "Don't wait for tomorrow.",
+   "lines": [
+    "Don't wait",
+    "for tomorrow."
+   ]
+  },
+  {
+   "type": "paper",
+   "theme": "gym",
+   "say": "Pick the next hour. Win that.",
+   "lines": [
+    "Pick the next hour.",
+    "Win that."
+   ]
+  },
+  {
+   "type": "toggles",
+   "theme": "run",
+   "say": "Don't write it off. Restart.",
+   "off": "Write off",
+   "on": "Restart"
+  },
+  {
+   "type": "clock",
+   "theme": "plan",
+   "say": "So what's your next hour?",
+   "text": "What's your next hour?"
+  }
+ ],
+ "voice": "DvhK1yIWv9GpUpAD6dsU",
+ "signoff": "hype",
+ "slot": "2026-12-08T15:00",
+ "note": "7 Dec 2026: voiced footage remake of the silent version booked for this slot",
+ "cuts": [
+  0.0,
+  2.66,
+  5.29,
+  6.9,
+  9.08,
+  11.45
+ ]
+}

@@ -6,14 +6,18 @@
   {
    "type": "punch",
    "text": "£3.50\nA DAY.",
-   "seconds": 1.8
+   "seconds": 1.8,
+   "theme": "coffee",
+   "say": "Three pounds fifty a day."
   },
   {
    "type": "paper",
    "lines": [
     "5 days a week."
    ],
-   "seconds": 2.0
+   "seconds": 2.0,
+   "theme": "coffee",
+   "say": "Five days a week."
   },
   {
    "type": "paper",
@@ -21,12 +25,16 @@
     "£17.50 a week",
     "= £910 a year."
    ],
-   "seconds": 2.0
+   "seconds": 2.0,
+   "theme": "cash",
+   "say": "That's seventeen fifty a week. Nine hundred and ten pounds a year."
   },
   {
    "type": "punch",
    "text": "NOT\n'JUST A\nCOFFEE'.",
-   "seconds": 1.8
+   "seconds": 1.8,
+   "theme": "coffee",
+   "say": "Not just a coffee, is it?"
   },
   {
    "type": "paper",
@@ -34,12 +42,16 @@
     "Keep it if you love it.",
     "Just know the number."
    ],
-   "seconds": 2.0
+   "seconds": 2.0,
+   "theme": "think",
+   "say": "Keep it if you love it. Just know the number."
   },
   {
    "type": "clock",
    "text": "What's your daily £3.50?",
-   "seconds": 2.1
+   "seconds": 2.1,
+   "theme": "pay",
+   "say": "What's your daily three fifty?"
   }
  ],
  "post": {
@@ -51,5 +63,15 @@
    "personal finance uk",
    "saving money"
   ]
- }
+ },
+ "voice": "giAoKpl5weRTCJK7uB9b",
+ "signoff": "lesson",
+ "cuts": [
+  0.0,
+  2.27,
+  3.24,
+  8.21,
+  8.81,
+  12.57
+ ]
 }

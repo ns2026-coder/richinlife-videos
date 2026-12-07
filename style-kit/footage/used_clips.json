@@ -1,0 +1,724 @@
+{
+"alarm": [
+"hype-batch-dec",
+"T30_24_hour_rule"
+],
+"alarmphone": [
+"hype-batch-dec",
+"R_M12_excuses_have_a_price"
+],
+"bag1": [
+"hype-batch-dec",
+"M38_finish_the_year",
+"M39_quiet_work"
+],
+"bag2": [
+"hype-batch-dec",
+"M35_tired_isnt_a_reason",
+"M44_hard_thing_first",
+"R_M12_excuses_have_a_price"
+],
+"barbell": [
+"hype-batch-dec",
+"M47_start_before_ready",
+"M45_consistent_not_perfect"
+],
+"bench": [
+"hype-batch-dec",
+"M37_your_circle",
+"T28_unit_price"
+],
+"bills5981349": [
+"T15_self_assessment",
+"T17_one_month_ahead",
+"T19_sinking_fund_car",
+"T25_payday_plan",
+"T29_bills_after_payday"
+],
+"bills6962837": [
+"T15_self_assessment",
+"T19_sinking_fund_car",
+"T22_emergency_fund_target",
+"T27_overdraft_isnt_savings",
+"T29_bills_after_payday"
+],
+"bills7247817": [
+"T15_self_assessment",
+"T19_sinking_fund_car",
+"T22_emergency_fund_target",
+"T27_overdraft_isnt_savings",
+"T29_bills_after_payday"
+],
+"bills7918631": [
+"T15_self_assessment",
+"T17_one_month_ahead",
+"T19_sinking_fund_car",
+"T25_payday_plan",
+"T29_bills_after_payday"
+],
+"calc6964001": [
+"T22_emergency_fund_target",
+"T27_overdraft_isnt_savings",
+"T28_unit_price"
+],
+"calc7247861": [
+"T19_sinking_fund_car",
+"T27_overdraft_isnt_savings",
+"T28_unit_price"
+],
+"calc7710753": [
+"T22_emergency_fund_target",
+"T24_gift_list_rule"
+],
+"calc8926982": [
+"T19_sinking_fund_car",
+"T24_gift_list_rule"
+],
+"car18104090": [
+"T19_sinking_fund_car"
+],
+"car8470297": [
+"T19_sinking_fund_car"
+],
+"car8987283": [
+"T19_sinking_fund_car"
+],
+"car8987408": [
+"T19_sinking_fund_car"
+],
+"cash34583663": [
+"T16_latte_maths",
+"T22_emergency_fund_target",
+"T23_round_ups"
+],
+"cash34719386": [
+"T16_latte_maths",
+"T19_sinking_fund_car",
+"T25_payday_plan"
+],
+"cash34839556": [
+"T19_sinking_fund_car",
+"T22_emergency_fund_target",
+"T23_round_ups",
+"T29_bills_after_payday"
+],
+"cash3943961": [
+"T17_one_month_ahead",
+"T22_emergency_fund_target",
+"T25_payday_plan"
+],
+"cash6266433": [
+"T17_one_month_ahead",
+"T22_emergency_fund_target",
+"T29_bills_after_payday",
+"T30_24_hour_rule"
+],
+"cash6326861": [
+"T17_one_month_ahead",
+"T20_cashback_isnt_saving",
+"T27_overdraft_isnt_savings"
+],
+"cash7924953": [
+"T17_one_month_ahead",
+"T20_cashback_isnt_saving",
+"T27_overdraft_isnt_savings",
+"T30_24_hour_rule"
+],
+"city10531835": [
+"M39_quiet_work"
+],
+"city27697943": [
+"M37_your_circle"
+],
+"city35972076": [
+"M38_finish_the_year"
+],
+"city40606875": [
+"M38_finish_the_year",
+"M39_quiet_work"
+],
+"citynight": [
+"hype-batch-dec"
+],
+"clock1": [
+"hype-batch-dec",
+"M38_finish_the_year"
+],
+"clock2": [
+"hype-batch-dec",
+"T25_payday_plan"
+],
+"coffee34800213": [
+"T16_latte_maths",
+"T23_round_ups"
+],
+"coffee37297575": [
+"T16_latte_maths"
+],
+"coffee3832273": [
+"T16_latte_maths",
+"T23_round_ups"
+],
+"coffee6343567": [
+"T16_latte_maths"
+],
+"construct": [
+"hype-batch-dec"
+],
+"construct2": [
+"hype-batch-dec",
+"M39_quiet_work"
+],
+"dumbbell": [
+"hype-batch-dec",
+"M46_discomfort_is_the_price",
+"T28_unit_price"
+],
+"gears": [
+"hype-batch-dec",
+"T15_self_assessment"
+],
+"gifts35052699": [
+"T24_gift_list_rule"
+],
+"gifts6025290": [
+"T24_gift_list_rule"
+],
+"gifts6099006": [
+"T24_gift_list_rule"
+],
+"gifts6099405": [
+"T24_gift_list_rule"
+],
+"gym1": [
+"hype-batch-dec",
+"M46_discomfort_is_the_price",
+"T30_24_hour_rule"
+],
+"gym35585674": [
+"M35_tired_isnt_a_reason",
+"M46_discomfort_is_the_price",
+"M39_quiet_work"
+],
+"gym35585687": [
+"T16_latte_maths",
+"M46_discomfort_is_the_price",
+"M45_consistent_not_perfect"
+],
+"gym38753018": [
+"T16_latte_maths",
+"M37_your_circle",
+"M45_consistent_not_perfect"
+],
+"gym4761416": [
+"M35_tired_isnt_a_reason",
+"M38_finish_the_year",
+"M44_hard_thing_first"
+],
+"gym4761432": [
+"M35_tired_isnt_a_reason",
+"M39_quiet_work",
+"T28_unit_price"
+],
+"gym7986102": [
+"M35_tired_isnt_a_reason",
+"M47_start_before_ready",
+"T26_free_fun",
+"R_M12_excuses_have_a_price"
+],
+"gym8469965": [
+"T15_self_assessment",
+"M46_discomfort_is_the_price",
+"M39_quiet_work"
+],
+"gym8691734": [
+"M35_tired_isnt_a_reason",
+"M46_discomfort_is_the_price",
+"M45_consistent_not_perfect"
+],
+"gymlow1": [
+"hype-batch-dec",
+"M47_start_before_ready",
+"T28_unit_price"
+],
+"gymlow2": [
+"hype-batch-dec",
+"M39_quiet_work",
+"M44_hard_thing_first"
+],
+"hurdle": [
+"hype-batch-dec",
+"M35_tired_isnt_a_reason",
+"M47_start_before_ready"
+],
+"laptop": [
+"hype-batch-dec"
+],
+"latework": [
+"hype-batch-dec",
+"M45_consistent_not_perfect"
+],
+"lift1": [
+"hype-batch-dec",
+"M38_finish_the_year",
+"T25_payday_plan"
+],
+"lift2": [
+"hype-batch-dec",
+"M47_start_before_ready",
+"M44_hard_thing_first"
+],
+"melb": [
+"hype-batch-dec"
+],
+"mtnmist": [
+"hype-batch-dec",
+"M45_consistent_not_perfect"
+],
+"mtnsnow": [
+"hype-batch-dec"
+],
+"nighttraffic": [
+"hype-batch-dec",
+"T26_free_fun"
+],
+"pay10224112": [
+"T23_round_ups"
+],
+"pay5794444": [
+"T20_cashback_isnt_saving",
+"T25_payday_plan"
+],
+"pay6214214": [
+"T20_cashback_isnt_saving",
+"T30_24_hour_rule"
+],
+"pay6342238": [
+"T25_payday_plan",
+"T27_overdraft_isnt_savings"
+],
+"pay6898096": [
+"T23_round_ups",
+"T27_overdraft_isnt_savings"
+],
+"pay6995004": [
+"T16_latte_maths",
+"T27_overdraft_isnt_savings"
+],
+"pay7567650": [
+"T16_latte_maths",
+"T29_bills_after_payday"
+],
+"pay7669652": [
+"T20_cashback_isnt_saving",
+"T29_bills_after_payday"
+],
+"pay7669659": [
+"T20_cashback_isnt_saving",
+"T27_overdraft_isnt_savings"
+],
+"pay7947488": [
+"T23_round_ups",
+"T30_24_hour_rule"
+],
+"pay8937985": [
+"T23_round_ups"
+],
+"phonehand": [
+"hype-batch-dec"
+],
+"phonehome": [
+"hype-batch-dec"
+],
+"phoneman": [
+"hype-batch-dec"
+],
+"phonesad": [
+"hype-batch-dec"
+],
+"plan33350918": [
+"T15_self_assessment",
+"T17_one_month_ahead",
+"T24_gift_list_rule",
+"T25_payday_plan",
+"T29_bills_after_payday"
+],
+"plan6414261": [
+"T17_one_month_ahead",
+"T22_emergency_fund_target",
+"M38_finish_the_year",
+"T24_gift_list_rule",
+"T29_bills_after_payday"
+],
+"plan6931515": [
+"T15_self_assessment",
+"T17_one_month_ahead",
+"T24_gift_list_rule",
+"T25_payday_plan",
+"M45_consistent_not_perfect",
+"T29_bills_after_payday"
+],
+"plan8519540": [
+"T17_one_month_ahead",
+"T22_emergency_fund_target",
+"M38_finish_the_year",
+"T24_gift_list_rule",
+"M45_consistent_not_perfect",
+"T29_bills_after_payday"
+],
+"pushup1": [
+"hype-batch-dec",
+"M38_finish_the_year",
+"R_M12_excuses_have_a_price"
+],
+"pushup2": [
+"hype-batch-dec",
+"M38_finish_the_year",
+"M39_quiet_work"
+],
+"pushup3": [
+"hype-batch-dec",
+"M37_your_circle",
+"R_M12_excuses_have_a_price"
+],
+"rainmarathon": [
+"hype-batch-dec",
+"M38_finish_the_year",
+"M44_hard_thing_first",
+"M45_consistent_not_perfect"
+],
+"rainrun": [
+"hype-batch-dec",
+"M37_your_circle",
+"M47_start_before_ready",
+"R_M12_excuses_have_a_price"
+],
+"road18669096": [
+"M44_hard_thing_first"
+],
+"road18761161": [
+"M46_discomfort_is_the_price"
+],
+"road27834537": [
+"M46_discomfort_is_the_price",
+"M45_consistent_not_perfect"
+],
+"road39498541": [
+"M44_hard_thing_first"
+],
+"roadfog": [
+"hype-batch-dec"
+],
+"roadsil": [
+"hype-batch-dec"
+],
+"roadsunset": [
+"hype-batch-dec"
+],
+"run12559272": [
+"T16_latte_maths",
+"M35_tired_isnt_a_reason",
+"M47_start_before_ready",
+"R_M12_excuses_have_a_price"
+],
+"run19523592": [
+"T17_one_month_ahead",
+"M46_discomfort_is_the_price",
+"M44_hard_thing_first"
+],
+"run8636817": [
+"T15_self_assessment",
+"M35_tired_isnt_a_reason",
+"M39_quiet_work"
+],
+"runbridge": [
+"hype-batch-dec",
+"M38_finish_the_year",
+"T24_gift_list_rule",
+"R_M12_excuses_have_a_price"
+],
+"runcity": [
+"hype-batch-dec",
+"M46_discomfort_is_the_price",
+"M38_finish_the_year"
+],
+"runroad": [
+"hype-batch-dec",
+"T20_cashback_isnt_saving",
+"M47_start_before_ready",
+"T30_24_hour_rule"
+],
+"shop4251604": [
+"T24_gift_list_rule",
+"T28_unit_price"
+],
+"shop4398957": [
+"T20_cashback_isnt_saving",
+"T28_unit_price"
+],
+"shop8799885": [
+"T20_cashback_isnt_saving",
+"T28_unit_price",
+"T30_24_hour_rule"
+],
+"shop9015595": [
+"T24_gift_list_rule",
+"T28_unit_price",
+"T30_24_hour_rule"
+],
+"skyconstruct": [
+"hype-batch-dec"
+],
+"social5847849": [
+"T26_free_fun"
+],
+"social6174617": [
+"M37_your_circle",
+"T26_free_fun"
+],
+"social6174622": [
+"M37_your_circle"
+],
+"social6531528": [
+"T26_free_fun"
+],
+"social8058010": [
+"T26_free_fun"
+],
+"social8757827": [
+"T26_free_fun"
+],
+"social8757834": [
+"M37_your_circle",
+"T26_free_fun"
+],
+"social8757849": [
+"M37_your_circle"
+],
+"sport20521082": [
+"T22_emergency_fund_target",
+"T24_gift_list_rule"
+],
+"sport31053507": [
+"T19_sinking_fund_car",
+"T26_free_fun"
+],
+"sport31053624": [
+"M35_tired_isnt_a_reason",
+"M39_quiet_work"
+],
+"sport32224781": [
+"T17_one_month_ahead",
+"M38_finish_the_year",
+"T30_24_hour_rule"
+],
+"sport32888656": [
+"T20_cashback_isnt_saving",
+"T23_round_ups"
+],
+"sport32892563": [
+"M37_your_circle",
+"T25_payday_plan"
+],
+"sport36294544": [
+"T16_latte_maths",
+"M44_hard_thing_first"
+],
+"sport36294576": [
+"M37_your_circle",
+"T27_overdraft_isnt_savings"
+],
+"sport4964842": [
+"T22_emergency_fund_target",
+"M44_hard_thing_first"
+],
+"sport5383064": [
+"M35_tired_isnt_a_reason",
+"T24_gift_list_rule"
+],
+"sport5916201": [
+"T15_self_assessment",
+"M47_start_before_ready"
+],
+"sport6077694": [
+"T15_self_assessment",
+"M47_start_before_ready",
+"T29_bills_after_payday"
+],
+"sport6084028": [
+"T16_latte_maths",
+"T28_unit_price",
+"T30_24_hour_rule"
+],
+"sport7591541": [
+"T17_one_month_ahead",
+"M38_finish_the_year"
+],
+"sport7591606": [
+"T20_cashback_isnt_saving",
+"T23_round_ups",
+"M45_consistent_not_perfect"
+],
+"sport8050146": [
+"T19_sinking_fund_car",
+"T25_payday_plan",
+"M45_consistent_not_perfect"
+],
+"sport8050160": [
+"M46_discomfort_is_the_price",
+"M39_quiet_work",
+"T29_bills_after_payday"
+],
+"sport8337058": [
+"M46_discomfort_is_the_price",
+"T28_unit_price"
+],
+"sport8337358": [
+"M46_discomfort_is_the_price",
+"T26_free_fun"
+],
+"sport8685964": [
+"M46_discomfort_is_the_price",
+"T27_overdraft_isnt_savings"
+],
+"sprintprep": [
+"hype-batch-dec",
+"M37_your_circle",
+"M38_finish_the_year",
+"T29_bills_after_payday"
+],
+"stairs1": [
+"hype-batch-dec",
+"T23_round_ups",
+"M47_start_before_ready"
+],
+"stairs2": [
+"hype-batch-dec",
+"M46_discomfort_is_the_price",
+"M44_hard_thing_first",
+"T28_unit_price"
+],
+"stairs3": [
+"hype-batch-dec",
+"M37_your_circle",
+"T26_free_fun",
+"T27_overdraft_isnt_savings"
+],
+"stairs4": [
+"hype-batch-dec",
+"T22_emergency_fund_target",
+"M38_finish_the_year",
+"M45_consistent_not_perfect"
+],
+"think6974141": [
+"T15_self_assessment",
+"M35_tired_isnt_a_reason",
+"M37_your_circle",
+"T25_payday_plan",
+"M44_hard_thing_first",
+"M45_consistent_not_perfect",
+"T30_24_hour_rule"
+],
+"think7196213": [
+"T16_latte_maths",
+"M35_tired_isnt_a_reason",
+"T23_round_ups",
+"M47_start_before_ready",
+"T27_overdraft_isnt_savings",
+"T28_unit_price",
+"T30_24_hour_rule"
+],
+"think7320074": [
+"T17_one_month_ahead",
+"M46_discomfort_is_the_price",
+"T23_round_ups",
+"M47_start_before_ready",
+"M44_hard_thing_first",
+"T30_24_hour_rule",
+"R_M12_excuses_have_a_price"
+],
+"think8555709": [
+"T16_latte_maths",
+"T20_cashback_isnt_saving",
+"T22_emergency_fund_target",
+"T25_payday_plan",
+"T26_free_fun",
+"T30_24_hour_rule",
+"R_M12_excuses_have_a_price"
+],
+"think8860241": [
+"T15_self_assessment",
+"T20_cashback_isnt_saving",
+"T22_emergency_fund_target",
+"M47_start_before_ready",
+"T27_overdraft_isnt_savings",
+"T28_unit_price",
+"R_M12_excuses_have_a_price"
+],
+"think9198031": [
+"T17_one_month_ahead",
+"M46_discomfort_is_the_price",
+"M37_your_circle",
+"M47_start_before_ready",
+"T26_free_fun",
+"M45_consistent_not_perfect",
+"R_M12_excuses_have_a_price"
+],
+"tracknight": [
+"hype-batch-dec",
+"T19_sinking_fund_car",
+"T25_payday_plan",
+"M45_consistent_not_perfect"
+],
+"typing": [
+"hype-batch-dec"
+],
+"wake31470192": [
+"M39_quiet_work",
+"M44_hard_thing_first"
+],
+"wake3801360": [
+"M39_quiet_work",
+"M44_hard_thing_first"
+],
+"wake7236779": [
+"M35_tired_isnt_a_reason",
+"R_M12_excuses_have_a_price"
+],
+"wake9615652": [
+"M35_tired_isnt_a_reason",
+"R_M12_excuses_have_a_price"
+],
+"watch": [
+"hype-batch-dec",
+"R_M12_excuses_have_a_price"
+],
+"work5972652": [
+"T15_self_assessment"
+],
+"work5972923": [
+"M37_your_circle",
+"M39_quiet_work"
+],
+"work6549985": [
+"M35_tired_isnt_a_reason",
+"M45_consistent_not_perfect"
+],
+"work6789598": [
+"M47_start_before_ready"
+],
+"work6789604": [
+"M35_tired_isnt_a_reason",
+"M39_quiet_work"
+],
+"work8369274": [
+"M47_start_before_ready"
+],
+"work9617510": [
+"M37_your_circle",
+"M39_quiet_work"
+],
+"work9617515": [
+"T15_self_assessment"
+]
+}

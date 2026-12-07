@@ -1,0 +1,72 @@
+{
+ "frame": "square",
+ "scenes": [
+  {
+   "type": "punch",
+   "theme": "cash",
+   "say": "A hundred and fifty six pounds for one shift.",
+   "text": "£156 FOR ONE SHIFT."
+  },
+  {
+   "type": "paper",
+   "theme": "work",
+   "say": "Twelve paid hours at thirteen pounds an hour.",
+   "lines": [
+    "12 paid hours.",
+    "£13 an hour."
+   ]
+  },
+  {
+   "type": "paper",
+   "theme": "city",
+   "say": "Eight pounds to get there and back.",
+   "lines": [
+    "£8 to get there",
+    "and back."
+   ]
+  },
+  {
+   "type": "paper",
+   "theme": "calc",
+   "say": "That leaves one forty eight, and an hour of travelling.",
+   "lines": [
+    "That leaves £148.",
+    "Add one hour travelling."
+   ]
+  },
+  {
+   "type": "punch",
+   "theme": "calc",
+   "say": "That's eleven thirty eight per hour you're away.",
+   "text": "£11.38 PER HOUR AWAY."
+  },
+  {
+   "type": "paper",
+   "theme": "plan",
+   "say": "Not your payslip rate. Just a way to compare offers.",
+   "lines": [
+    "Not your payslip rate.",
+    "A way to compare offers."
+   ]
+  },
+  {
+   "type": "clock",
+   "theme": "city",
+   "say": "How long is your commute?",
+   "text": "How long is your commute?"
+  }
+ ],
+ "voice": "giAoKpl5weRTCJK7uB9b",
+ "signoff": "lesson",
+ "slot": "2026-12-10T12:00",
+ "note": "7 Dec 2026: voiced footage remake of the silent version booked for this slot",
+ "cuts": [
+  0.0,
+  3.43,
+  6.25,
+  8.03,
+  11.39,
+  15.83,
+  18.84
+ ]
+}

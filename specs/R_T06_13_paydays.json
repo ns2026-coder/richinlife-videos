@@ -1,0 +1,62 @@
+{
+ "frame": "square",
+ "scenes": [
+  {
+   "type": "punch",
+   "theme": "cash",
+   "say": "Paid every four weeks?",
+   "text": "PAID EVERY 4 WEEKS?"
+  },
+  {
+   "type": "paper",
+   "theme": "calc",
+   "say": "That's not twelve paydays a year.",
+   "lines": [
+    "That's not",
+    "12 paydays a year."
+   ]
+  },
+  {
+   "type": "punch",
+   "theme": "cash",
+   "say": "It's thirteen.",
+   "text": "IT'S 13."
+  },
+  {
+   "type": "paper",
+   "theme": "calc",
+   "say": "Fifty two weeks divided by four is thirteen.",
+   "lines": [
+    "52 weeks ÷ 4",
+    "= 13 paydays."
+   ]
+  },
+  {
+   "type": "paper",
+   "theme": "plan",
+   "say": "So plan for the extra one. Don't just spend it.",
+   "lines": [
+    "Plan for the extra one.",
+    "Don't just spend it."
+   ]
+  },
+  {
+   "type": "clock",
+   "theme": "think",
+   "say": "Are you weekly, four weekly or monthly?",
+   "text": "Weekly, 4-weekly or monthly?"
+  }
+ ],
+ "voice": "giAoKpl5weRTCJK7uB9b",
+ "signoff": "lesson",
+ "slot": "2026-12-12T12:00",
+ "note": "7 Dec 2026: voiced footage remake of the silent version booked for this slot",
+ "cuts": [
+  0.0,
+  2.13,
+  4.31,
+  5.41,
+  8.72,
+  11.87
+ ]
+}

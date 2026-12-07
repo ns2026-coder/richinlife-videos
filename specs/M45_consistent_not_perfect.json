@@ -9,7 +9,9 @@
     "Perfect for",
     "3 days."
    ],
-   "seconds": 2.0
+   "seconds": 2.0,
+   "theme": "gym",
+   "say": "Perfect for three days."
   },
   {
    "type": "paper",
@@ -17,24 +19,32 @@
     "Then nothing",
     "for 3 weeks."
    ],
-   "seconds": 2.0
+   "seconds": 2.0,
+   "theme": "think",
+   "say": "Then nothing for three weeks."
   },
   {
    "type": "punch",
    "text": "BE\nCONSISTENT.",
-   "seconds": 1.8
+   "seconds": 1.8,
+   "theme": "sport",
+   "say": "Be consistent."
   },
   {
    "type": "picture",
    "pic": "road",
    "text": "KEEP\nGOING",
-   "seconds": 2.0
+   "seconds": 2.0,
+   "theme": "road",
+   "say": "Keep going."
   },
   {
    "type": "toggles",
    "off": "Perfect",
    "on": "Consistent",
-   "seconds": 2.0
+   "seconds": 2.0,
+   "theme": "run",
+   "say": "Forget perfect. Be consistent."
   },
   {
    "type": "paper",
@@ -42,12 +52,16 @@
     "Average every day",
     "beats perfect once."
    ],
-   "seconds": 2.0
+   "seconds": 2.0,
+   "theme": "work",
+   "say": "Average every day beats perfect once."
   },
   {
    "type": "clock",
    "text": "What do you do every day?",
-   "seconds": 2.1
+   "seconds": 2.1,
+   "theme": "plan",
+   "say": "What do you do every day?"
   }
  ],
  "post": {
@@ -59,5 +73,16 @@
    "self improvement",
    "mindset"
   ]
- }
+ },
+ "voice": "DvhK1yIWv9GpUpAD6dsU",
+ "signoff": "hype",
+ "cuts": [
+  0.0,
+  1.94,
+  4.35,
+  5.8,
+  6.97,
+  9.88,
+  12.15
+ ]
 }

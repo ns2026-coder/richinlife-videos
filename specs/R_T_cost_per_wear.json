@@ -1,0 +1,62 @@
+{
+ "frame": "square",
+ "scenes": [
+  {
+   "type": "punch",
+   "theme": "shop",
+   "say": "Sixty or a hundred and twenty. Which costs less per wear?",
+   "text": "£60 VS £120. LESS PER WEAR?"
+  },
+  {
+   "type": "paper",
+   "theme": "calc",
+   "say": "Sixty pounds, worn three times, is twenty pounds a wear.",
+   "lines": [
+    "£60. Worn 3 times.",
+    "£20 each time."
+   ]
+  },
+  {
+   "type": "paper",
+   "theme": "calc",
+   "say": "A hundred and twenty, worn twelve times, is ten a wear.",
+   "lines": [
+    "£120. Worn 12 times.",
+    "£10 each time."
+   ]
+  },
+  {
+   "type": "punch",
+   "theme": "shop",
+   "say": "Count the wears.",
+   "text": "COUNT THE WEARS."
+  },
+  {
+   "type": "paper",
+   "theme": "think",
+   "say": "Use your real habits, not your best guess.",
+   "lines": [
+    "Use your real habits,",
+    "not your best guess."
+   ]
+  },
+  {
+   "type": "clock",
+   "theme": "shop",
+   "say": "How often would you really use it?",
+   "text": "How often would you use it?"
+  }
+ ],
+ "voice": "giAoKpl5weRTCJK7uB9b",
+ "signoff": "lesson",
+ "slot": "2026-12-11T12:00",
+ "note": "7 Dec 2026: voiced footage remake of the silent version booked for this slot",
+ "cuts": [
+  0.0,
+  3.22,
+  7.67,
+  11.83,
+  12.86,
+  17.11
+ ]
+}
