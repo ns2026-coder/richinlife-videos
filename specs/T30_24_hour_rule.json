@@ -1,0 +1,55 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "paper",
+   "lines": [
+    "See it."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Want it."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "punch",
+   "text": "WAIT\n24 HOURS.",
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Still want it tomorrow?",
+    "Then decide."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "toggles",
+   "off": "Impulse",
+   "on": "Choice",
+   "seconds": 2.0
+  },
+  {
+   "type": "clock",
+   "text": "What did the 24-hour rule save you?",
+   "seconds": 2.1
+  }
+ ],
+ "post": {
+  "title": "The 24-hour rule before you buy #shorts",
+  "caption": "Wait a day before buying anything you didn't plan. Not financial advice.\n#moneytips #ukmoney #personalfinanceuk #savingmoney #richinlife",
+  "tags": [
+   "money tips",
+   "uk money",
+   "personal finance uk",
+   "saving money"
+  ]
+ }
+}

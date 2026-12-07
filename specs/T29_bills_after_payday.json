@@ -1,0 +1,57 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "paper",
+   "lines": [
+    "Bills going out",
+    "before payday?"
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "punch",
+   "text": "MOVE\nTHE DATE.",
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Many providers let you",
+    "pick your payment date."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Set them for",
+    "the day after payday."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "toggles",
+   "off": "Overdrawn",
+   "on": "On time",
+   "seconds": 2.0
+  },
+  {
+   "type": "clock",
+   "text": "When do your bills leave?",
+   "seconds": 2.1
+  }
+ ],
+ "post": {
+  "title": "Move your bills to after payday #shorts",
+  "caption": "Many providers let you choose the payment date. Ask yours. Not financial advice.\n#moneytips #ukmoney #personalfinanceuk #savingmoney #richinlife",
+  "tags": [
+   "money tips",
+   "uk money",
+   "personal finance uk",
+   "saving money"
+  ]
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "OVERDRAFT\nISN'T\nYOUR MONEY.",
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "It's borrowing.",
+    "Often at high interest."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Check the rate",
+    "in your bank app."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "toggles",
+   "off": "Living in it",
+   "on": "Clearing it",
+   "seconds": 2.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Small, regular payments",
+    "chip it down."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "clock",
+   "text": "Do you know your overdraft rate?",
+   "seconds": 2.1
+  }
+ ],
+ "post": {
+  "title": "Your overdraft isn't your money #shorts",
+  "caption": "An overdraft is borrowing. Check the rate in your app. Not financial advice. Free help: MoneyHelper.\n#moneytips #ukmoney #personalfinanceuk #savingmoney #richinlife",
+  "tags": [
+   "money tips",
+   "uk money",
+   "personal finance uk",
+   "saving money"
+  ]
+ }
+}

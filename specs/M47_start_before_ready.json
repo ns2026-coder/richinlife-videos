@@ -1,0 +1,60 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "paper",
+   "lines": [
+    "Waiting until",
+    "you feel ready?"
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "punch",
+   "text": "YOU\nWON'T.",
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Ready comes",
+    "after you start."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "picture",
+   "pic": "arms",
+   "text": "JUST\nBEGIN",
+   "seconds": 2.0
+  },
+  {
+   "type": "toggles",
+   "off": "Ready",
+   "on": "Started",
+   "seconds": 2.0
+  },
+  {
+   "type": "punch",
+   "text": "GO\nNOW.",
+   "seconds": 1.8
+  },
+  {
+   "type": "clock",
+   "text": "What have you put off?",
+   "seconds": 2.1
+  }
+ ],
+ "post": {
+  "title": "Start before you're ready #shorts",
+  "caption": "Ready comes after you start. What have you put off? 👇\n#motivation #discipline #selfimprovement #mindset #richinlife",
+  "tags": [
+   "motivation",
+   "discipline",
+   "self improvement",
+   "mindset"
+  ]
+ }
+}

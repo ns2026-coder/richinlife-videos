@@ -1,0 +1,63 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "paper",
+   "lines": [
+    "Perfect for",
+    "3 days."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Then nothing",
+    "for 3 weeks."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "punch",
+   "text": "BE\nCONSISTENT.",
+   "seconds": 1.8
+  },
+  {
+   "type": "picture",
+   "pic": "road",
+   "text": "KEEP\nGOING",
+   "seconds": 2.0
+  },
+  {
+   "type": "toggles",
+   "off": "Perfect",
+   "on": "Consistent",
+   "seconds": 2.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Average every day",
+    "beats perfect once."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "clock",
+   "text": "What do you do every day?",
+   "seconds": 2.1
+  }
+ ],
+ "post": {
+  "title": "Consistent beats perfect #shorts",
+  "caption": "Average every day beats perfect once. 👇\n#motivation #discipline #selfimprovement #mindset #richinlife",
+  "tags": [
+   "motivation",
+   "discipline",
+   "self improvement",
+   "mindset"
+  ]
+ }
+}

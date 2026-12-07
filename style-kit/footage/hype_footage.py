@@ -40,6 +40,30 @@ SHOTS = {
 }
 
 
+KEYWORDS = [
+    ("phone", "phone scroll screen scrolling instagram tiktok"),
+    ("time", "clock alarm o'clock morning"),
+    ("work", "work job boss skill learn build building shift side plan laptop business"),
+    ("road", "nobody alone road walk path silence quiet coming"),
+    ("city", "rent bills money landlord city robbed bank"),
+    ("run", "run step steps move go up climb stairs chase start"),
+]
+
+
+def auto_shots(spec, key):
+    """Pick a main clip per line from its words (theme), rotating so no clip repeats in a video."""
+    rnd = random.Random(key + "-auto")
+    used, out = set(), []
+    for i, sc in enumerate(spec["scenes"]):
+        words = " ".join([sc.get("text", ""), " ".join(sc.get("lines", [])), sc.get("say", ""), sc.get("off", ""), sc.get("on", "")]).lower()
+        theme = "time" if sc["type"] == "clock" else next((t for t, kw in KEYWORDS if any(k in words.split() or k in words for k in kw.split())), "gym" if i % 2 == 0 else "run")
+        if sc["type"] == "punch" and theme in ("city", "road", "time"): theme = "gym"
+        pool = [c for c in THEMES[theme] if c not in used] or [c for t in ("gym", "run") for c in THEMES[t] if c not in used]
+        c = rnd.choice(pool); used.add(c); out.append(c)
+    so = rnd.choice([c for c in THEMES["gym"] + THEMES["run"] if c not in used])
+    return out + ["|", so]
+
+
 def sh(cmd):
     subprocess.run(cmd, check=True)
 
@@ -164,7 +188,7 @@ def main():
     rnd = random.Random(key)
     D = probe(old_video)
     cuts = [float(c) for c in spec["cuts"]][:len(spec["scenes"])] + [D - SIGNOFF_LEN, D]
-    mains = SHOTS[key]
+    mains = SHOTS.get(key) or auto_shots(spec, key)
     assert mains[-2] == "|" and len(mains) - 2 == len(spec["scenes"]), (len(mains), len(spec["scenes"]))
     mains = mains[:-2] + [mains[-1]]
     used = set(mains)

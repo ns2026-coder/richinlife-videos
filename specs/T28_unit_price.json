@@ -1,0 +1,57 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "paper",
+   "lines": [
+    "Big pack",
+    "looks cheaper."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "punch",
+   "text": "CHECK THE\nUNIT PRICE.",
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Price per 100g",
+    "is on the shelf label."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Illustrative:",
+    "£2 for 500g = 40p/100g."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "toggles",
+   "off": "Pack price",
+   "on": "Unit price",
+   "seconds": 2.0
+  },
+  {
+   "type": "clock",
+   "text": "Do you check the shelf label?",
+   "seconds": 2.1
+  }
+ ],
+ "post": {
+  "title": "Check the unit price #shorts",
+  "caption": "The price per 100g is on the shelf label. Illustrative. Not financial advice.\n#moneytips #ukmoney #personalfinanceuk #savingmoney #richinlife",
+  "tags": [
+   "money tips",
+   "uk money",
+   "personal finance uk",
+   "saving money"
+  ]
+ }
+}

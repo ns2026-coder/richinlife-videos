@@ -8,7 +8,7 @@ When a spec is used, move it to `specs/` and its video to `videos/` as usual, so
 How to render (run ONE at a time; parallel renders clash):
 - H: `python3 style-kit/highlighter/make.py specs/bank/H2026-12-14.json /tmp/H14` → `final_music.mp4`
 - M short / T lesson: `python3 style-kit/highlighter/voiced.py specs/bank/T13_christmas_3_pots.json - - /tmp/T13` → `final.mp4`
-- Voiced hype: generate Dan from `<name>.voice.txt` (eleven_v4, once), run `cuts_from_words.py`, then `voiced.py spec voice.mp3 style-kit/highlighter/signoff_hype.mp3 out`.
+- Voiced hype (footage style since 7 Dec): generate Dan from `<name>.voice.txt` (eleven_v4, once), run `cuts_from_words.py`, then `python3 style-kit/footage/make_hype_audio.py voice.mp3 audio.m4a` and `python3 style-kit/footage/hype_footage.py spec audio.m4a out CLIPS_DIR M27v` (download the clips in style-kit/footage/clips.tsv first). Output `out/final.mp4` → `videos/<name>_footage.mp4`.
 
 Test renders on 4 Dec: T16, H2026-12-19 and M36 all rendered fine and frames were checked.
 
@@ -49,3 +49,6 @@ Test renders on 4 Dec: T16, H2026-12-19 and M36 all rendered fine and frames wer
 | `T24_gift_list_rule` | T money lesson (voiced.py short) | Write the gift list before you shop #shorts |
 | `T25_payday_plan` | T money lesson (voiced.py short) | A 10-minute payday plan #shorts |
 | `T26_free_fun` | T money lesson (voiced.py short) | Free things to do in December #shorts |
+
+
+**7 Dec 2026:** 8 more specs added (M44-M47, T27-T30). Used on 7 Dec to fill 14-21 Dec: T15-T17, T19, T20, T22-T30, M35, M37-M39, M44-M47, H2026-12-18, H2026-12-19, M27v, M33v.

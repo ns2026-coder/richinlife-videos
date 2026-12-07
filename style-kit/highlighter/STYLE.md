@@ -39,6 +39,7 @@ Norman wants more motivational videos in this look, with pictures. On motivation
 - **Music = `hype_bed.mp3`** (default in voiced.py): original 140 BPM track made in code by `make_hype_bed.py` (trap drums, 808, dark synth stabs), 68 s, no licence issues. Norman found the old bed too calm for motivation. Use `"music": 0.9` for shorts, `0.12` under Dan's voice.
 
 ## Hype motivation, voiced (approved by Norman, 4 Dec 2026)
+**Update 7 Dec 2026: hype videos are now cut over real footage.** Norman: "use the connectors to make video that matches it well", "chop em how ever but make them entertaining to watch", "Keep them going". Make the voice as below, then render with `style-kit/footage/` (see its README): `make_hype_audio.py voice.mp3 audio.m4a`, then `hype_footage.py SPEC.json audio.m4a OUT CLIPS KEY`. Don't use voiced.py's paper look for hype any more. Captions end with "Footage: Pexels".
 Norman: "something more upbeat for the motivation videos … like get off your fucking arse and get to work". Test `specs/M21v_get_off_your_arse_voiced.json` approved ("that's better").
 - Voice: Dan (`DvhK1yIWv9GpUpAD6dsU`) on `eleven_v4` with tags like `[intense, shouting]`, `[angry]`, `[firm]`. Short, hard lines that talk straight at the viewer.
 - Swearing is allowed in the voice on punchlines (about 2-3 per video). Never in the caption, title, hashtags or thumbnail, and never aimed at a person or group.

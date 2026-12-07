@@ -15,3 +15,5 @@ Norman (4 Dec): "use the connectors to make video that matches it well". On 7 De
 Footage credits are in `videos/*_footage.credits.txt`. Clip list: `clips.tsv`.
 
 Run: `python3 hype_footage.py SPEC.json OLD.mp4 OUT_DIR CLIPS_DIR M22v` (download the clips from clips.tsv into CLIPS_DIR first).
+
+New hype video from a fresh voice: `python3 make_hype_audio.py voice.mp3 audio.m4a`, then `python3 hype_footage.py SPEC.json audio.m4a OUT CLIPS_DIR KEY`. Keys without a hand-picked shot list get shots picked automatically from the words on each line (`auto_shots`). Run with stdin from /dev/null when looping.

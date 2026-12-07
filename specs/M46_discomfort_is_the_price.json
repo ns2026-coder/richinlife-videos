@@ -1,0 +1,62 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "paper",
+   "lines": [
+    "Want the result?"
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "punch",
+   "text": "PAY THE\nPRICE.",
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "The price is",
+    "feeling uncomfortable."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "picture",
+   "pic": "summit",
+   "text": "EARN\nIT",
+   "seconds": 2.0
+  },
+  {
+   "type": "toggles",
+   "off": "Easy",
+   "on": "Worth it",
+   "seconds": 2.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Uncomfortable now.",
+    "Proud later."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "clock",
+   "text": "What are you avoiding?",
+   "seconds": 2.1
+  }
+ ],
+ "post": {
+  "title": "Discomfort is the price #shorts",
+  "caption": "Uncomfortable now, proud later. What are you avoiding? 👇\n#motivation #discipline #selfimprovement #mindset #richinlife",
+  "tags": [
+   "motivation",
+   "discipline",
+   "self improvement",
+   "mindset"
+  ]
+ }
+}

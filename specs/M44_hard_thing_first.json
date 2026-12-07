@@ -1,0 +1,55 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "DO THE\nHARD THING\nFIRST.",
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Before the phone.",
+    "Before the excuses."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "picture",
+   "pic": "stairs",
+   "text": "GET IT\nDONE",
+   "seconds": 2.0
+  },
+  {
+   "type": "toggles",
+   "off": "Later",
+   "on": "First",
+   "seconds": 2.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "The rest of the day",
+    "gets easy."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "clock",
+   "text": "What's your hard thing today?",
+   "seconds": 2.1
+  }
+ ],
+ "post": {
+  "title": "Do the hard thing first #shorts",
+  "caption": "Hard thing first. The rest of the day gets easy. 👇\n#motivation #discipline #selfimprovement #mindset #richinlife",
+  "tags": [
+   "motivation",
+   "discipline",
+   "self improvement",
+   "mindset"
+  ]
+ }
+}
