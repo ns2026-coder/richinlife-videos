@@ -5,3 +5,4 @@
 - 2026-12-05: L03 Why you're always skint before payday (and how to fix it), 2:04, YouTube + TikTok 6 Dec 19:00, about 1,883 credits (voice; sign-off reused). Script extended from 1,231 to 1,883 voice characters to reach 2+ minutes.
 - 2026-12-06: L04 Snowball vs avalanche: the fastest way to clear debt (UK), 2:08, YouTube + TikTok 7 Dec 19:00, 2,092 credits (voice; sign-off reused). New script (all specs used); versus cards shortened after frame check.
 - 2026-12-07: L05 How to do Christmas without a January money hangover (UK), 2:06, YouTube + TikTok 8 Dec 19:00, 2,011 credits (voice; sign-off reused). New script (all specs used); credit-card example switched from versus to a single red number card after frame check.
+- 2026-12-08: L06 Start at 25 or 35? Why time beats money (compound growth UK), 2:14, YouTube + TikTok 9 Dec 19:00, 2,102 credits (voice; sign-off reused). New script (all specs used); disclaimer and versus values shortened after frame check.
