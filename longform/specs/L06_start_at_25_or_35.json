@@ -1,0 +1,201 @@
+{
+ "slug": "L06_start_at_25_or_35",
+ "title": "Start at 25 or 35? Why time beats money (UK)",
+ "disclaimer": "General education only. Illustrative, 5% a year, not guaranteed. Capital at risk. Not financial advice.",
+ "beats": [
+  {
+   "say": "You could start just ten years before your mate, and end up with sixty eight thousand pounds more. Here's how.",
+   "tag": "[curious]",
+   "card": {
+    "kind": "big",
+    "text": "Start 10 years earlier. £68k more?",
+    "sub": "Illustrative",
+    "c": "yellow"
+   }
+  },
+  {
+   "say": "It's not a trick. It's time. And once you see it, you'll never look at ten years the same way again.",
+   "tag": "[dramatic pause]",
+   "card": {
+    "kind": "title",
+    "text": "Why time beats money",
+    "sub": "Starting at 25 vs 35"
+   }
+  },
+  {
+   "say": "Quick question first. How old were you when you started saving for the long term? Or haven't you started yet? Tell me in the comments.",
+   "tag": "",
+   "card": {
+    "kind": "question",
+    "text": "When did you start?",
+    "options": [
+     "Under 25",
+     "25 to 35",
+     "Not yet"
+    ]
+   }
+  },
+  {
+   "say": "Meet Sam and Alex. Both put away one hundred pounds a month. Same amount. Same growth.",
+   "tag": "[upbeat]",
+   "card": {
+    "kind": "versus",
+    "a": [
+     "Sam",
+     "£100/mo"
+    ],
+    "b": [
+     "Alex",
+     "£100/mo"
+    ]
+   }
+  },
+  {
+   "say": "The only difference? Sam starts at twenty five. Alex waits until thirty five. Both stop at sixty five.",
+   "tag": "",
+   "card": {
+    "kind": "versus",
+    "a": [
+     "Sam starts",
+     "Age 25"
+    ],
+    "b": [
+     "Alex starts",
+     "Age 35"
+    ]
+   }
+  },
+  {
+   "say": "Now let's say their money grows five percent a year. That's just an example. Investments can fall as well as rise, so your capital is at risk.",
+   "tag": "[warm]",
+   "card": {
+    "kind": "big",
+    "text": "5% a year: an example",
+    "sub": "Not guaranteed. Capital at risk.",
+    "c": "white"
+   }
+  },
+  {
+   "say": "Alex pays in thirty six thousand pounds over thirty years, and ends up with about eighty four thousand.",
+   "tag": "",
+   "card": {
+    "kind": "number",
+    "value": "~£84,000",
+    "label": "Illustrative: Alex, 30 years",
+    "c": "yellow"
+   }
+  },
+  {
+   "say": "Sam pays in forty eight thousand over forty years. Only twelve thousand more. And ends up with about a hundred and fifty two thousand.",
+   "tag": "[excited]",
+   "card": {
+    "kind": "number",
+    "value": "~£152,000",
+    "label": "Illustrative: Sam, 40 years",
+    "c": "green"
+   }
+  },
+  {
+   "say": "Twelve thousand pounds extra in. Sixty eight thousand extra out. That gap is what ten extra years of growth can do.",
+   "tag": "[dramatic pause]",
+   "card": {
+    "kind": "versus",
+    "a": [
+     "Extra paid in",
+     "£12k"
+    ],
+    "b": [
+     "Extra at 65",
+     "£68k"
+    ]
+   }
+  },
+  {
+   "say": "Here's why. In the early years, your growth is tiny. But later, your growth starts earning growth of its own. That's compounding.",
+   "tag": "[curious]",
+   "card": {
+    "kind": "list",
+    "title": "How compounding works",
+    "items": [
+     "You pay in",
+     "It grows",
+     "The growth grows too"
+    ]
+   }
+  },
+  {
+   "say": "At five percent a year, money roughly doubles every fourteen years. Sam gets almost three of those doubles. Alex gets about two.",
+   "tag": "",
+   "card": {
+    "kind": "number",
+    "value": "~14 years",
+    "label": "Illustrative: to double at 5% a year",
+    "c": "green"
+   }
+  },
+  {
+   "say": "And if Alex wants to catch up? He'd need to put in about a hundred and eighty two pounds a month instead of a hundred. Almost double.",
+   "tag": "[upbeat]",
+   "card": {
+    "kind": "number",
+    "value": "~£182",
+    "label": "Illustrative: a month for Alex to catch up",
+    "c": "red"
+   }
+  },
+  {
+   "say": "So what if you're thirty five, or forty five, right now? Don't panic. The best time to start was ten years ago. The second best time is today.",
+   "tag": "[warm]",
+   "card": {
+    "kind": "big",
+    "text": "The second best time is today",
+    "c": "green"
+   }
+  },
+  {
+   "say": "Three things to do this week. Clear any expensive debt first. Build a small emergency fund. Then start with whatever you can, even twenty five pounds.",
+   "tag": "",
+   "card": {
+    "kind": "list",
+    "title": "This week",
+    "items": [
+     "Clear expensive debt",
+     "Build an emergency fund",
+     "Start small, start now"
+    ]
+   }
+  },
+  {
+   "say": "And if you're unsure what fits you, the free MoneyHelper website explains your options in plain English.",
+   "tag": "",
+   "card": {
+    "kind": "big",
+    "text": "Free guidance: MoneyHelper",
+    "sub": "Plain-English options",
+    "c": "white"
+   }
+  },
+  {
+   "say": "Time is the one thing you can't buy more of. Use it.",
+   "tag": "[dramatic pause]",
+   "card": {
+    "kind": "big",
+    "text": "Time beats money",
+    "c": "yellow"
+   }
+  },
+  {
+   "say": "So be honest. If you could tell your younger self one money thing, what would it be? Tell me in the comments.",
+   "tag": "",
+   "card": {
+    "kind": "question",
+    "text": "What would you tell your younger self?",
+    "options": [
+     "Start earlier",
+     "Avoid debt",
+     "Something else"
+    ]
+   }
+  }
+ ]
+}
