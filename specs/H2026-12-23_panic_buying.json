@@ -1,0 +1,19 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {"type": "paper", "lines": ["23rd of December."], "seconds": 2.0},
+  {"type": "paper", "lines": ["Panic mode: on."], "seconds": 2.0},
+  {"type": "punch", "text": "STOP\nGRABBING.", "seconds": 1.8},
+  {"type": "paper", "lines": ["Two days to go.", "Your budget still counts."], "seconds": 2.4},
+  {"type": "paper", "lines": ["Buy off the list.", "Not off the shelf by the till."], "seconds": 2.6},
+  {"type": "clock", "text": "What's still on your list?", "seconds": 2.2},
+  {"type": "outro", "seconds": 2.6}
+ ],
+ "post": {
+  "title": "Panic buying isn't gift buying #shorts",
+  "caption": "Two days to go. Your budget still counts.\nWhat's still on your list?\nNot financial advice.\n#moneytips #ukmoney #christmasmoney #richinlife",
+  "tags": ["money tips", "uk money", "christmas budget", "money habits"]
+ }
+}
