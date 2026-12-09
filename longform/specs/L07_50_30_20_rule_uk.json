@@ -1,0 +1,198 @@
+{
+ "slug": "L07_50_30_20_rule_uk",
+ "title": "The 50/30/20 budget rule: does it work in the UK?",
+ "disclaimer": "General education only. Example figures are illustrative. Not financial advice.",
+ "beats": [
+  {
+   "say": "If you take home two thousand pounds a month, there's a simple rule that tells you exactly where every pound should go. Fifty, thirty, twenty.",
+   "tag": "[curious]",
+   "card": {
+    "kind": "big",
+    "text": "50 / 30 / 20",
+    "sub": "Where every pound goes",
+    "c": "yellow"
+   }
+  },
+  {
+   "say": "But does it actually work in the UK, with rent and bills the way they are? Let's find out.",
+   "tag": "[dramatic pause]",
+   "card": {
+    "kind": "title",
+    "text": "The 50/30/20 rule",
+    "sub": "Does it work in the UK?"
+   }
+  },
+  {
+   "say": "Quick question first. Do you have a budget right now, or do you just hope it works out? Tell me in the comments.",
+   "tag": "",
+   "card": {
+    "kind": "question",
+    "text": "Do you have a budget?",
+    "options": [
+     "Yes, a plan",
+     "Kind of",
+     "I just hope"
+    ]
+   }
+  },
+  {
+   "say": "Here's the rule. Fifty percent of your take home pay goes on needs. Thirty percent on wants. And twenty percent on savings, or paying off debt.",
+   "tag": "[upbeat]",
+   "card": {
+    "kind": "list",
+    "title": "The rule",
+    "items": [
+     "50% needs",
+     "30% wants",
+     "20% savings or debt"
+    ]
+   }
+  },
+  {
+   "say": "Needs are the things you can't skip. Rent or mortgage, energy, council tax, food shopping, getting to work.",
+   "tag": "",
+   "card": {
+    "kind": "list",
+    "title": "Needs",
+    "items": [
+     "Rent or mortgage",
+     "Bills and council tax",
+     "Food and travel to work"
+    ]
+   }
+  },
+  {
+   "say": "Wants are everything else. Takeaways, nights out, streaming, that new jacket. Not bad. Just optional.",
+   "tag": "[warm]",
+   "card": {
+    "kind": "list",
+    "title": "Wants",
+    "items": [
+     "Takeaways",
+     "Nights out",
+     "Subscriptions"
+    ]
+   }
+  },
+  {
+   "say": "So on two thousand pounds a month, that's one thousand for needs, six hundred for wants, and four hundred for your future.",
+   "tag": "",
+   "card": {
+    "kind": "versus",
+    "a": [
+     "Needs",
+     "£1,000"
+    ],
+    "b": [
+     "Wants",
+     "£600"
+    ]
+   }
+  },
+  {
+   "say": "Four hundred a month is four thousand eight hundred pounds a year. That's an emergency fund, a cleared credit card, or a real start.",
+   "tag": "[excited]",
+   "card": {
+    "kind": "number",
+    "value": "£4,800",
+    "label": "Illustrative: £400 a month for a year",
+    "c": "green"
+   }
+  },
+  {
+   "say": "Now the honest bit. In a lot of the UK, rent alone can eat half your pay. So fifty percent for all your needs? For many people, that's just not real.",
+   "tag": "[dramatic pause]",
+   "card": {
+    "kind": "big",
+    "text": "Rent can eat half your pay",
+    "sub": "Illustrative",
+    "c": "red"
+   }
+  },
+  {
+   "say": "Say your rent is eight hundred, bills two fifty, food one fifty, and travel one hundred. That's thirteen hundred pounds. Sixty five percent.",
+   "tag": "",
+   "card": {
+    "kind": "number",
+    "value": "£1,300",
+    "label": "Illustrative: needs = 65% of £2,000",
+    "c": "red"
+   }
+  },
+  {
+   "say": "That's fine. The rule isn't a law. It's a starting point. Just bend it. Try sixty five, twenty, fifteen.",
+   "tag": "[upbeat]",
+   "card": {
+    "kind": "big",
+    "text": "Try 65 / 20 / 15",
+    "sub": "Bend the rule, don't break it",
+    "c": "yellow"
+   }
+  },
+  {
+   "say": "That's four hundred for wants, and three hundred for savings or debt. Still three thousand six hundred pounds a year towards your future.",
+   "tag": "",
+   "card": {
+    "kind": "number",
+    "value": "£3,600",
+    "label": "Illustrative: £300 a month for a year",
+    "c": "green"
+   }
+  },
+  {
+   "say": "And if even that feels impossible right now, start with ten percent. Two hundred a month is still two thousand four hundred a year. Then nudge it up with every pay rise.",
+   "tag": "[warm]",
+   "card": {
+    "kind": "number",
+    "value": "£2,400",
+    "label": "Illustrative: 10% of £2,000 for a year",
+    "c": "green"
+   }
+  },
+  {
+   "say": "The trick is the order. On payday, move your savings first, pay your needs second, and spend what's left on wants, guilt free.",
+   "tag": "[excited]",
+   "card": {
+    "kind": "list",
+    "title": "On payday",
+    "items": [
+     "Savings first",
+     "Needs second",
+     "Wants, guilt free"
+    ]
+   }
+  },
+  {
+   "say": "If debt is already taking most of your money, don't struggle alone. The free MoneyHelper website can point you to free debt advice.",
+   "tag": "",
+   "card": {
+    "kind": "big",
+    "text": "Struggling with debt? MoneyHelper",
+    "sub": "Free and confidential help",
+    "c": "white"
+   }
+  },
+  {
+   "say": "A budget doesn't take your money away. It tells your money where to go, before it disappears on its own.",
+   "tag": "[dramatic pause]",
+   "card": {
+    "kind": "big",
+    "text": "Tell your money where to go",
+    "c": "yellow"
+   }
+  },
+  {
+   "say": "So, what would your split look like? Fifty thirty twenty, sixty five twenty fifteen, or something else? Tell me in the comments.",
+   "tag": "",
+   "card": {
+    "kind": "question",
+    "text": "What's your split?",
+    "options": [
+     "50/30/20",
+     "65/20/15",
+     "Something else"
+    ]
+   }
+  }
+ ]
+}
