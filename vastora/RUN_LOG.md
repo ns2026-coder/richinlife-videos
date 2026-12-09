@@ -16,3 +16,8 @@
 - ElevenLabs credits used: 1,638 (about 39,000 left this cycle).
 - Skipped: nothing failed. Every scheduled video has a voiceover.
 - Note: the 2 Dec Tap Extender photo post failed on TikTok because the images were bigger than 1080p.
+
+## 9 Dec 2026 (fix, Norman: "fix it then don't wait on me")
+- Views check (Metricool, 1–8 Dec): photo carousels about 200–230 views each; 7 of the 8 video posts got 0 views (gamecase video on 6 Dec got 202).
+- Switched the 6 queued video posts to photo carousels made from frames of our own edits (autoAddMusic true): Wed 9 12:30 Balloons (bl3), Thu 10 12:30 Game Case (gc2), Thu 10 19:00 Charger (ch5), Fri 11 12:30 Football (fb4), Sat 12 12:30 Dispenser (ds4), Sun 13 19:00 Balloons (bl4). Same dates, captions and titles. Slides in vastora/carousels/. The 12 Dec 19:00 Game Case photo post was already a carousel.
+- PLAYBOOK.md: new "Format switch" section (carousels first, one test video a week at most, views check each run, Christmas wording from 14 Dec).
