@@ -1,0 +1,19 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {"type": "paper", "lines": ["24th of December."], "seconds": 2.0},
+  {"type": "paper", "lines": ["Still adding to the basket?"], "seconds": 2.0},
+  {"type": "punch", "text": "PUT THE\nCARD AWAY.", "seconds": 1.8},
+  {"type": "paper", "lines": ["Nobody remembers", "the gift you didn't buy."], "seconds": 2.6},
+  {"type": "paper", "lines": ["They remember", "who turned up."], "seconds": 2.4},
+  {"type": "clock", "text": "Who are you with tomorrow?", "seconds": 2.2},
+  {"type": "outro", "seconds": 2.6}
+ ],
+ "post": {
+  "title": "Christmas Eve: put the card away #shorts",
+  "caption": "Nobody remembers the gift you didn't buy. They remember who turned up.\nWho are you with tomorrow?\nNot financial advice.\n#moneytips #ukmoney #christmasmoney #richinlife",
+  "tags": ["money tips", "uk money", "christmas budget", "money habits"]
+ }
+}
