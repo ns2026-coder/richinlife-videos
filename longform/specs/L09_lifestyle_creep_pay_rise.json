@@ -1,0 +1,190 @@
+{
+ "slug": "L09_lifestyle_creep_pay_rise",
+ "title": "Lifestyle creep: why your pay rise disappears (UK)",
+ "disclaimer": "General education only. Example figures are illustrative. Not financial advice.",
+ "beats": [
+  {
+   "say": "You got a pay rise last year. So why don't you feel any richer?",
+   "tag": "[curious]",
+   "card": {
+    "kind": "big",
+    "text": "Pay rise... but still skint?",
+    "c": "yellow"
+   }
+  },
+  {
+   "say": "It's not bad luck. It has a name. Lifestyle creep. And today I'll show you how to beat it.",
+   "tag": "[dramatic pause]",
+   "card": {
+    "kind": "title",
+    "text": "Lifestyle creep",
+    "sub": "Why your pay rise disappears"
+   }
+  },
+  {
+   "say": "Quick question first. Last time you earned more, where did the extra go? Saved it, spent it, or no idea? Tell me in the comments.",
+   "tag": "",
+   "card": {
+    "kind": "question",
+    "text": "Your last pay rise went...",
+    "options": [
+     "Saved",
+     "Spent",
+     "No idea"
+    ]
+   }
+  },
+  {
+   "say": "Here's how it happens. Your pay goes up, and quietly, so does everything else. A nicer phone. More takeaways. One more subscription. None of it feels big.",
+   "tag": "",
+   "card": {
+    "kind": "list",
+    "title": "How it creeps in",
+    "items": [
+     "A nicer phone",
+     "More takeaways",
+     "One more subscription"
+    ]
+   }
+  },
+  {
+   "say": "Then a year later, you're spending every penny of the new money, and you feel exactly as stretched as before.",
+   "tag": "[warm]",
+   "card": {
+    "kind": "big",
+    "text": "New pay. Same stretch.",
+    "c": "red"
+   }
+  },
+  {
+   "say": "So here's the rule. Save half of every pay rise, before you ever see it.",
+   "tag": "[excited]",
+   "card": {
+    "kind": "big",
+    "text": "Save half of every rise",
+    "sub": "Before you see it",
+    "c": "green"
+   }
+  },
+  {
+   "say": "Let's do the maths. Say a pay rise adds one hundred and twenty pounds a month to your take home. Half goes to savings. That's sixty pounds a month, or seven hundred and twenty pounds a year.",
+   "tag": "",
+   "card": {
+    "kind": "versus",
+    "a": [
+     "You enjoy",
+     "£60/mo"
+    ],
+    "b": [
+     "You save",
+     "£60/mo"
+    ]
+   }
+  },
+  {
+   "say": "And you still get sixty pounds a month more to enjoy. You're not missing out. You're just not spending it all.",
+   "tag": "[upbeat]",
+   "card": {
+    "kind": "number",
+    "value": "£60",
+    "label": "Illustrative: extra to enjoy each month",
+    "c": "green"
+   }
+  },
+  {
+   "say": "Now do it every year. Say you get a rise like that five years running, and save half each time. Your savings go sixty, then one twenty, one eighty, two forty, three hundred a month.",
+   "tag": "",
+   "card": {
+    "kind": "list",
+    "title": "Illustrative: save half, five years",
+    "items": [
+     "Year 1: £60/mo",
+     "Year 2: £120/mo",
+     "Year 3: £180/mo",
+     "Year 4: £240/mo",
+     "Year 5: £300/mo"
+    ]
+   }
+  },
+  {
+   "say": "Add it up, and that's ten thousand eight hundred pounds put away over five years. Before any interest.",
+   "tag": "[dramatic pause]",
+   "card": {
+    "kind": "number",
+    "value": "£10,800",
+    "label": "Illustrative: saved over 5 years, no interest",
+    "c": "green"
+   }
+  },
+  {
+   "say": "Spend every rise instead, and that number is zero. Same job. Same pay. Completely different life.",
+   "tag": "",
+   "card": {
+    "kind": "versus",
+    "a": [
+     "Spend it all",
+     "£0"
+    ],
+    "b": [
+     "Save half",
+     "£10,800"
+    ]
+   }
+  },
+  {
+   "say": "Making it automatic takes five minutes. One, work out your new take home. Two, halve the difference. Three, raise your standing order on payday.",
+   "tag": "[upbeat]",
+   "card": {
+    "kind": "list",
+    "title": "Set it up in 5 minutes",
+    "items": [
+     "Find your new take home",
+     "Halve the difference",
+     "Raise your standing order"
+    ]
+   }
+  },
+  {
+   "say": "And if you're still paying off debt, put that half towards the debt first. If debt feels out of control, the free MoneyHelper website can point you to free, confidential advice.",
+   "tag": "",
+   "card": {
+    "kind": "big",
+    "text": "Struggling with debt? MoneyHelper",
+    "sub": "Free and confidential help",
+    "c": "white"
+   }
+  },
+  {
+   "say": "Upgrade your life slowly. Treat yourself, on purpose, not by accident.",
+   "tag": "[warm]",
+   "card": {
+    "kind": "big",
+    "text": "Upgrade slowly. On purpose.",
+    "c": "yellow"
+   }
+  },
+  {
+   "say": "Remember this. Being rich isn't about what you earn. It's about the gap between what you earn and what you spend.",
+   "tag": "[dramatic pause]",
+   "card": {
+    "kind": "big",
+    "text": "Wealth is the gap",
+    "sub": "Between what you earn and what you spend",
+    "c": "green"
+   }
+  },
+  {
+   "say": "So, what's the one thing that creeps up when you earn more? Food, your car, or shopping? Tell me in the comments.",
+   "tag": "",
+   "card": {
+    "kind": "question",
+    "text": "What creeps up first?",
+    "options": [
+     "Food",
+     "The car",
+     "Shopping"
+    ]
+   }
+  }
+ ]
+}
