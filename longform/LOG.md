@@ -8,3 +8,4 @@
 - 2026-12-08: L06 Start at 25 or 35? Why time beats money (compound growth UK), 2:14, YouTube + TikTok 9 Dec 19:00, 2,102 credits (voice; sign-off reused). New script (all specs used); disclaimer and versus values shortened after frame check.
 - 2026-12-09: L07 The 50/30/20 budget rule: does it work in the UK?, 2:27, YouTube + TikTok 10 Dec 19:00, 2,266 credits (voice; sign-off reused). New script (all specs used); payday list double numbering removed after frame check.
 - 2026-12-10: L08 Sinking funds: stop yearly bills catching you out (UK), 2:24, YouTube + TikTok 11 Dec 19:00, 2,289 credits (voice; sign-off reused). New script (all specs used); last question cut to three options after test-render frame check.
+- 2026-12-11: L09 Lifestyle creep: why your pay rise disappears (UK), 2:16, YouTube + TikTok 12 Dec 19:00, 1,016 credits (voice, 2,032 characters; sign-off reused). New script (all specs used); test render checked before voicing.
