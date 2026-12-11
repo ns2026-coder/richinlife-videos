@@ -1,0 +1,19 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {"type": "paper", "lines": ["25th of December."], "seconds": 2.0},
+  {"type": "paper", "lines": ["Put the phone down.", "Look around the room."], "seconds": 2.4},
+  {"type": "punch", "text": "THAT'S\nTHE WEALTH.", "seconds": 1.8},
+  {"type": "paper", "lines": ["Nobody at this table", "is checking the receipts."], "seconds": 2.6},
+  {"type": "paper", "lines": ["Rich in life", "starts with enough."], "seconds": 2.4},
+  {"type": "clock", "text": "Who are you grateful for?", "seconds": 2.2},
+  {"type": "outro", "seconds": 2.6}
+ ],
+ "post": {
+  "title": "Christmas Day: look around the room #shorts",
+  "caption": "Put the phone down. Look around the room. That's the wealth.\nWho are you grateful for today?\nNot financial advice.\n#christmas #moneymindset #ukmoney #richinlife",
+  "tags": ["christmas", "money mindset", "uk money", "gratitude"]
+ }
+}
