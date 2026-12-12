@@ -1,0 +1,188 @@
+{
+ "slug": "L10_subscription_audit",
+ "title": "The 10-minute subscription audit (UK)",
+ "disclaimer": "General education only. Example figures are illustrative. Not financial advice.",
+ "beats": [
+  {
+   "say": "You're probably paying for at least one subscription you forgot you even had. Let's find it.",
+   "tag": "[curious]",
+   "card": {
+    "kind": "big",
+    "text": "The subscription you forgot",
+    "c": "yellow"
+   }
+  },
+  {
+   "say": "Today, a ten minute subscription audit. It could free up hundreds of pounds a year, without giving up anything you actually use.",
+   "tag": "[excited]",
+   "card": {
+    "kind": "title",
+    "text": "Subscription audit",
+    "sub": "10 minutes to find forgotten money"
+   }
+  },
+  {
+   "say": "But first, be honest. How many subscriptions do you think you pay for right now? Under five, five to ten, or more than ten? Tell me in the comments.",
+   "tag": "",
+   "card": {
+    "kind": "question",
+    "text": "How many do you pay for?",
+    "options": [
+     "Under 5",
+     "5 to 10",
+     "More than 10"
+    ]
+   }
+  },
+  {
+   "say": "Here's why this matters. Subscriptions are designed to be forgotten. Small amounts. Taken automatically. Renewing quietly, month after month.",
+   "tag": "",
+   "card": {
+    "kind": "list",
+    "title": "Built to be forgotten",
+    "items": [
+     "Small amounts",
+     "Taken automatically",
+     "Renew quietly"
+    ]
+   }
+  },
+  {
+   "say": "Let's look at an example. Two streaming services, eleven and nine pounds. Music, twelve. A gym, thirty five. An app, five. Cloud storage, three.",
+   "tag": "[warm]",
+   "card": {
+    "kind": "list",
+    "title": "Illustrative: a typical month",
+    "items": [
+     "Streaming: £11 + £9",
+     "Music: £12",
+     "Gym: £35",
+     "An app: £5",
+     "Cloud storage: £3"
+    ]
+   }
+  },
+  {
+   "say": "Add it up. That's seventy five pounds a month. Or nine hundred pounds a year.",
+   "tag": "[dramatic pause]",
+   "card": {
+    "kind": "number",
+    "value": "£900",
+    "label": "Illustrative: £75 a month, every year",
+    "c": "red"
+   }
+  },
+  {
+   "say": "Now, here's the audit. Step one. Open your banking app and go back three months. Write down every payment that repeats.",
+   "tag": "[upbeat]",
+   "card": {
+    "kind": "big",
+    "text": "Step 1: Go back 3 months",
+    "sub": "List every repeat payment",
+    "c": "white"
+   }
+  },
+  {
+   "say": "Step two. Next to each one, ask a simple question. Did I use this in the last month? Not, might I use it one day. Did I actually use it?",
+   "tag": "",
+   "card": {
+    "kind": "big",
+    "text": "Step 2: Used it last month?",
+    "sub": "Yes or no. No maybes.",
+    "c": "yellow"
+   }
+  },
+  {
+   "say": "Step three. Anything that's a no gets cancelled today. Not next week. Today.",
+   "tag": "[dramatic pause]",
+   "card": {
+    "kind": "big",
+    "text": "Step 3: Cancel the no's today",
+    "c": "red"
+   }
+  },
+  {
+   "say": "In our example, say the gym hasn't been used since summer, and one streaming service just sits there. Cancel both. That's forty four pounds a month back.",
+   "tag": "",
+   "card": {
+    "kind": "versus",
+    "a": [
+     "Before",
+     "£75/mo"
+    ],
+    "b": [
+     "After",
+     "£31/mo"
+    ]
+   }
+  },
+  {
+   "say": "That's five hundred and twenty eight pounds a year. Over five years, two thousand six hundred and forty pounds. For ten minutes of work.",
+   "tag": "[excited]",
+   "card": {
+    "kind": "number",
+    "value": "£2,640",
+    "label": "Illustrative: saved over 5 years, no interest",
+    "c": "green"
+   }
+  },
+  {
+   "say": "Watch out for price rises too. A ten pound subscription that goes up to twelve costs you twenty four pounds more a year, and you might never notice.",
+   "tag": "",
+   "card": {
+    "kind": "versus",
+    "a": [
+     "Was",
+     "£10/mo"
+    ],
+    "b": [
+     "Now",
+     "£12/mo"
+    ]
+   }
+  },
+  {
+   "say": "And free trials. The moment you sign up, set a reminder for two days before it ends. Then decide on purpose.",
+   "tag": "[warm]",
+   "card": {
+    "kind": "big",
+    "text": "Free trial? Set a reminder",
+    "sub": "Two days before it ends",
+    "c": "white"
+   }
+  },
+  {
+   "say": "Last tip. Put the money you free up to work straight away. Raise your savings standing order by the same amount, so it doesn't just disappear.",
+   "tag": "[upbeat]",
+   "card": {
+    "kind": "big",
+    "text": "Move the savings straight away",
+    "sub": "Same amount, same day",
+    "c": "green"
+   }
+  },
+  {
+   "say": "Remember. It's not about cutting everything you enjoy. It's about only paying for what you actually use.",
+   "tag": "[dramatic pause]",
+   "card": {
+    "kind": "big",
+    "text": "Pay for what you use",
+    "sub": "Not what you forgot",
+    "c": "green"
+   }
+  },
+  {
+   "say": "So, which subscription are you cancelling first? Streaming, the gym, or an app you forgot about? Tell me in the comments.",
+   "tag": "",
+   "card": {
+    "kind": "question",
+    "text": "What are you cancelling first?",
+    "options": [
+     "Streaming",
+     "The gym",
+     "Old app"
+    ]
+   }
+  }
+ ]
+}
