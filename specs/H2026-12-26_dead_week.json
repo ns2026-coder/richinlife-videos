@@ -1,0 +1,20 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {"type": "paper", "lines": ["The week after Christmas."], "seconds": 2.2},
+  {"type": "paper", "lines": ["Nobody knows", "what day it is.", "Everyone switches off."], "seconds": 3.0},
+  {"type": "punch", "text": "USE IT.", "seconds": 1.6},
+  {"type": "paper", "lines": ["Plan January", "while they sleep it off."], "seconds": 2.4},
+  {"type": "toggles", "off": "Drifting", "on": "Planning", "seconds": 2.2},
+  {"type": "paper", "lines": ["Start the damn year", "before it starts."], "seconds": 2.4},
+  {"type": "clock", "text": "Your one goal for January?", "seconds": 2.2},
+  {"type": "outro", "seconds": 2.6}
+ ],
+ "post": {
+  "title": "Use the week nobody knows what day it is #shorts",
+  "caption": "The week after Christmas, everyone switches off. Plan January while they sleep it off.\nWhat's your one goal for January?\nNot financial advice.\n#newyeargoals #discipline #moneymindset #richinlife",
+  "tags": ["new year goals", "discipline", "money mindset", "self improvement"]
+ }
+}
