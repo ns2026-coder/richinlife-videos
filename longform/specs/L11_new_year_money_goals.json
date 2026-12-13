@@ -1,0 +1,170 @@
+{
+ "slug": "L11_new_year_money_goals",
+ "title": "Why your New Year money goals fail (UK)",
+ "disclaimer": "General education only. Example figures are illustrative. Not financial advice.",
+ "beats": [
+  {
+   "say": "Most New Year money goals are dead before February. You're not lazy. The goal was just built wrong.",
+   "tag": "[curious]",
+   "card": {
+    "kind": "big",
+    "text": "Why money goals die by February",
+    "c": "yellow"
+   }
+  },
+  {
+   "say": "Today, five fixes to make your twenty twenty seven money goal actually stick. And you can start before January even arrives.",
+   "tag": "[excited]",
+   "card": {
+    "kind": "title",
+    "text": "Make 2027 stick",
+    "sub": "5 fixes you can start this week"
+   }
+  },
+  {
+   "say": "But first, tell me. What's your money goal for next year? Save more, clear debt, or earn more? Drop it in the comments.",
+   "tag": "",
+   "card": {
+    "kind": "question",
+    "text": "Your 2027 money goal?",
+    "options": [
+     "Save more",
+     "Clear debt",
+     "Earn more"
+    ]
+   }
+  },
+  {
+   "say": "Here's why most goals fail. They're vague. They rely on motivation. And there's no plan for the bad weeks.",
+   "tag": "",
+   "card": {
+    "kind": "list",
+    "title": "Why goals fail",
+    "items": [
+     "Too vague",
+     "Run on motivation",
+     "No plan for bad weeks"
+    ]
+   }
+  },
+  {
+   "say": "Fix one. Make it a number and a date. Not, save more. Instead, save one thousand two hundred pounds by the end of December.",
+   "tag": "[upbeat]",
+   "card": {
+    "kind": "big",
+    "text": "Fix 1: A number and a date",
+    "sub": "Illustrative: £1,200 by 31 December",
+    "c": "white"
+   }
+  },
+  {
+   "say": "Now break it down. One thousand two hundred pounds over twelve months is one hundred pounds a month. That's about twenty three pounds a week. Suddenly it feels doable.",
+   "tag": "",
+   "card": {
+    "kind": "number",
+    "value": "£100",
+    "label": "Illustrative: £1,200 over 12 months",
+    "c": "green"
+   }
+  },
+  {
+   "say": "Fix two. Make it automatic. Set up a standing order for the day after payday, so the money moves before you can spend it. Discipline is easiest when you don't need it.",
+   "tag": "[warm]",
+   "card": {
+    "kind": "big",
+    "text": "Fix 2: Make it automatic",
+    "sub": "Standing order, day after payday",
+    "c": "green"
+   }
+  },
+  {
+   "say": "Fix three. Start small, then step up. If a hundred a month feels like too much, start at fifty, and add ten pounds every two months.",
+   "tag": "",
+   "card": {
+    "kind": "big",
+    "text": "Fix 3: Start small, step up",
+    "sub": "£50, then +£10 every 2 months",
+    "c": "yellow"
+   }
+  },
+  {
+   "say": "By December you're saving a hundred a month, and you've still put away nine hundred pounds. Not bad for a start that felt easy.",
+   "tag": "[excited]",
+   "card": {
+    "kind": "number",
+    "value": "£900",
+    "label": "Illustrative: £50 rising to £100 a month",
+    "c": "green"
+   }
+  },
+  {
+   "say": "Fix four. Plan for the bad week. At some point you'll miss a month. Everyone does. So the rule is simple. Never miss twice.",
+   "tag": "[dramatic pause]",
+   "card": {
+    "kind": "big",
+    "text": "Fix 4: Never miss twice",
+    "c": "red"
+   }
+  },
+  {
+   "say": "Fix five. Track it where you'll see it. A note on your phone. A chart on the fridge. Tick it off every payday. Progress you can see keeps you going.",
+   "tag": "[upbeat]",
+   "card": {
+    "kind": "list",
+    "title": "Fix 5: Make progress visible",
+    "items": [
+     "Note on your phone",
+     "Chart on the fridge",
+     "Tick it off every payday"
+    ]
+   }
+  },
+  {
+   "say": "Here's the honest bit. Motivation gets you started in January. Systems get you to December.",
+   "tag": "[warm]",
+   "card": {
+    "kind": "versus",
+    "a": [
+     "Motivation",
+     "January"
+    ],
+    "b": [
+     "Systems",
+     "December"
+    ]
+   }
+  },
+  {
+   "say": "So why start now, and not on the first of January? Because December is your test run. Set up the standing order this week, even for ten pounds. By New Year, it's already a habit.",
+   "tag": "",
+   "card": {
+    "kind": "big",
+    "text": "Start this week",
+    "sub": "Even £10. Test it before January.",
+    "c": "green"
+   }
+  },
+  {
+   "say": "Remember. You don't need a bigger goal. You need a better system.",
+   "tag": "[dramatic pause]",
+   "card": {
+    "kind": "big",
+    "text": "Better system, not bigger goal",
+    "c": "white"
+   }
+  },
+  {
+   "say": "So, which fix are you starting this week? A number and a date, the standing order, or never miss twice? Tell me in the comments.",
+   "tag": "",
+   "card": {
+    "kind": "question",
+    "text": "Which fix are you starting?",
+    "options": [
+     "Number",
+     "Automate",
+     "Never miss"
+    ]
+   }
+  }
+ ]
+}
