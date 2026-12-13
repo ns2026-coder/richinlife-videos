@@ -1,0 +1,20 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {"type": "paper", "lines": ["Last Sunday of the year."], "seconds": 2.2},
+  {"type": "paper", "lines": ["Everyone's waiting", "for January the 1st", "to change."], "seconds": 3.0},
+  {"type": "punch", "text": "WHY WAIT?", "seconds": 1.6},
+  {"type": "paper", "lines": ["Tomorrow is Monday.", "That's a start date."], "seconds": 2.4},
+  {"type": "toggles", "off": "1st January", "on": "Tomorrow", "seconds": 2.2},
+  {"type": "paper", "lines": ["Be four days ahead", "of everyone else."], "seconds": 2.4},
+  {"type": "clock", "text": "What starts tomorrow?", "seconds": 2.2},
+  {"type": "outro", "seconds": 2.6}
+ ],
+ "post": {
+  "title": "Don't wait for New Year. Start Monday #shorts",
+  "caption": "Everyone's waiting for 1 January to change. Tomorrow is Monday. That's a start date.\nWhat are you starting tomorrow?\nNot financial advice.\n#newyeargoals #discipline #mindset #richinlife",
+  "tags": ["new year goals", "discipline", "mindset", "self improvement"]
+ }
+}
