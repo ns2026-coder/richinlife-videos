@@ -21,3 +21,15 @@
 - Views check (Metricool, 1–8 Dec): photo carousels about 200–230 views each; 7 of the 8 video posts got 0 views (gamecase video on 6 Dec got 202).
 - Switched the 6 queued video posts to photo carousels made from frames of our own edits (autoAddMusic true): Wed 9 12:30 Balloons (bl3), Thu 10 12:30 Game Case (gc2), Thu 10 19:00 Charger (ch5), Fri 11 12:30 Football (fb4), Sat 12 12:30 Dispenser (ds4), Sun 13 19:00 Balloons (bl4). Same dates, captions and titles. Slides in vastora/carousels/. The 12 Dec 19:00 Game Case photo post was already a carousel.
 - PLAYBOOK.md: new "Format switch" section (carousels first, one test video a week at most, views check each run, Christmas wording from 14 Dec).
+
+## 13 Dec 2026 (weekly run, week of 14–20 Dec)
+- Views check (Metricool, 6–12 Dec): photo carousels 192–255 views each (12 Dec evening post at 60 so far); the four video posts on 7–8 Dec got 0 views. The 6 Dec Game Case video got 205. So the playbook's "carousels first" switch stays: 13 carousels plus 1 voiced test video this week, not 10 videos.
+- Active products with clips: Game Case, Charger, Football, Dispenser, Balloons. Octopus Plush is still DRAFT, so no Octopus. No Wine or Slingshot.
+- New edits (frames checked; extra blur added where the playbook bands missed text: charger ad2 0.18–0.28 "toxic boyfriend" caption, balloons ad4 0.62–0.73 "don't hurt" caption; balloons ad1 dropped because it shows a welt on someone's back): vastora_gamecase_6, gamecase_7, charger_6, charger_7, football_5, football_6, dispenser_5, dispenser_6, balloons_5, balloons_6 (.mp4).
+- Test video (new style: "Phone on 0%?" hook, shorter cuts, 13.9s): vastora_gamecase_6_voice.mp4, voiceover voiceovers/vastora_gc6.mp3 (Cedric M, eleven_v4, 1 take, flow MdnqElLIPqIjNTJgVnKb). If it gets more than 0 views by 18 Dec 19:00, widen video posts again.
+- Carousels (carousels/): gc7, ch6, fb5, ds5, bl5, ch7, fb6, ds6, bl6 (4 slides each), gc67, ch67, fb56, ds56 (5 slides, mixed frames from both edits). All 1080x1920, last slide is the "Order now at hellovastora.com" card. autoAddMusic true.
+- Scheduled on TikTok (14 posts): Mon 14 12:30 Game Case (gc7), 19:00 Charger (ch6) · Tue 15 12:30 Football (fb5), 19:00 Dispenser (ds5) · Wed 16 12:30 Balloons (bl5), 19:00 Game Case TEST VIDEO (gamecase_6_voice) · Thu 17 12:30 Charger (ch7), 19:00 Football (fb6) · Fri 18 12:30 Dispenser (ds6), 19:00 Balloons (bl6) · Sat 19 12:30 Game Case (gc67), 19:00 Charger (ch67) · Sun 20 12:30 Football (fb56), 19:00 Dispenser (ds56).
+- Rotation: no product on back-to-back days or twice in a day; Sun 13 19:00 is Balloons, so Mon 14 has none. Nothing booked for Mon 21 yet.
+- Christmas wording: no "in time for Christmas", "stocking filler" or "Secret Santa" in captions (overseas delivery).
+- ElevenLabs credits used: 97 (about 13,500 left this cycle).
+- Skipped: no failures. The other 9 new edits weren't voiced (only used for carousel frames), so no credits were spent on videos that won't post.
