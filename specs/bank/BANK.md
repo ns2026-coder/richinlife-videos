@@ -5,6 +5,21 @@ Written by Claude on 4 Dec (Norman: "Go for it"). The nightly **queue top-up** u
 Suggested use per day: 10:00 = M short, 12:00 = voiced hype (M2xv), 18:00 = H (dated), 15:00 and 21:00 (YouTube only) = T lessons.
 When a spec is used, move it to `specs/` and its video to `videos/` as usual, so it isn't used twice.
 
+**SERIES, 10:00 slot (Norman, 14 Dec 2026: "start a series in one of the slots something captivating"):** "From Nothing", a 10-part true story told by Dan in the code-drawn look (voiced.py, signoff_hype.mp3). Each part ends on a cliffhanger ("Part N tomorrow"). Use ONE part a day at 10:00, in order (S01, S02, ...), starting at the first empty 10:00 slot (22 Dec 2026), before any other M spec, on TikTok + YouTube. Never skip or reorder parts; if a part can't be made, leave the series paused and make the next one the following day. Use the spec's post block: tiktok_title, title, caption, and first_comment as the pinned first comment. Replaces M48v/M49v (same story).
+
+| Episode | Spec | Title |
+|---|---|---|
+| 1 | `S01_from_nothing` | From Nothing, Part 1: Landed at three #shorts |
+| 2 | `S02_from_nothing` | From Nothing, Part 2: Nothing #shorts |
+| 3 | `S03_from_nothing` | From Nothing, Part 3: Two jobs #shorts |
+| 4 | `S04_from_nothing` | From Nothing, Part 4: The number #shorts |
+| 5 | `S05_from_nothing` | From Nothing, Part 5: His dad's debt #shorts |
+| 6 | `S06_from_nothing` | From Nothing, Part 6: Zero #shorts |
+| 7 | `S07_from_nothing` | From Nothing, Part 7: Every door #shorts |
+| 8 | `S08_from_nothing` | From Nothing, Part 8: While he sleeps #shorts |
+| 9 | `S09_from_nothing` | From Nothing, Part 9: What it's for #shorts |
+| 10 | `S10_from_nothing` | From Nothing, Part 10: No name on it #shorts |
+
 **14 Dec 2026 (Norman):** motivation videos stay code-written: our own drawn visuals (voiced.py: paper, punch, picture, toggles, clock), no Pexels stock footage. Voice them with Dan, then render with `voiced.py spec voice.mp3 - out`.
 
 How to render (run ONE at a time; parallel renders clash):
@@ -55,5 +70,3 @@ Test renders on 4 Dec: T16, H2026-12-19 and M36 all rendered fine and frames wer
 
 
 **7 Dec 2026:** 8 more specs added (M44-M47, T27-T30). Used on 7 Dec to fill 14-21 Dec: T15-T17, T19, T20, T22-T30, M35, M37-M39, M44-M47, H2026-12-18, H2026-12-19, M27v, M33v.
-| `M48v_no_english` | voiced, CODE VISUALS ONLY (Dan voice + voiced.py, no stock footage; Norman 14 Dec) | Nobody handed you this #shorts |
-| `M49v_eldest` | voiced, CODE VISUALS ONLY (Dan voice + voiced.py, no stock footage; Norman 14 Dec) | Do it anyway, they're watching #shorts |

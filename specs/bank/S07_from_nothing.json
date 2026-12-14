@@ -1,0 +1,77 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.14,
+ "series": "From Nothing",
+ "episode": 7,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "PART 7",
+   "say": "Part seven. He started building.",
+   "seconds": 1.9
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "A shop. A trading bot.",
+    "A channel. An agency."
+   ],
+   "say": "A shop. A trading bot. A channel. An agency.",
+   "seconds": 3.4
+  },
+  {
+   "type": "picture",
+   "pic": "stairs",
+   "text": "DOOR AFTER\nDOOR",
+   "say": "He opened every door he could find.",
+   "seconds": 2.7
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Some failed.",
+    "Fast."
+   ],
+   "say": "Some failed. Fast.",
+   "seconds": 1.8
+  },
+  {
+   "type": "punch",
+   "text": "HE\nTRIED.",
+   "say": "His rule. If it works, it works. If not, I tried.",
+   "seconds": 3.4
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Tried. Learnt.",
+    "Carried on."
+   ],
+   "say": "Tried. Learnt. Carried on.",
+   "seconds": 1.8
+  },
+  {
+   "type": "clock",
+   "text": "Part 8 tomorrow.",
+   "say": "Then he worked out how to keep building while he slept. Part eight tomorrow.",
+   "seconds": 3.4
+  }
+ ],
+ "post": {
+  "title": "From Nothing, Part 7: Every door #shorts",
+  "tiktok_title": "From Nothing, Part 7: Every door",
+  "caption": "From Nothing, Part 7. A true story. How many doors have you opened?\n#motivation #truestory #discipline #mindset #richinlife",
+  "first_comment": "How many doors have you opened?",
+  "tags": [
+   "motivation",
+   "true story",
+   "discipline",
+   "mindset"
+  ]
+ },
+ "sign_lines": [
+  "Follow for more.",
+  "Now move."
+ ]
+}

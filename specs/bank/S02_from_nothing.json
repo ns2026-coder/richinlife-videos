@@ -1,0 +1,75 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.14,
+ "series": "From Nothing",
+ "episode": 2,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "PART 2",
+   "say": "Part two. He grew up with nothing.",
+   "seconds": 2.7
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "No savings.",
+    "No safety net."
+   ],
+   "say": "No savings. No safety net. No rich uncle.",
+   "seconds": 3.0
+  },
+  {
+   "type": "picture",
+   "pic": "wide",
+   "text": "ELDEST\nOF SIX",
+   "say": "And he was the eldest of six.",
+   "seconds": 2.7
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Five people watching",
+    "everything he did."
+   ],
+   "say": "Five people watching everything he did.",
+   "seconds": 2.3
+  },
+  {
+   "type": "toggles",
+   "off": "The bad",
+   "on": "The example",
+   "say": "So he made a rule. Keep the bad away from them. Be the example.",
+   "seconds": 3.4
+  },
+  {
+   "type": "punch",
+   "text": "EVEN WHEN\nIT COST HIM.",
+   "say": "Even when it cost him.",
+   "seconds": 1.9
+  },
+  {
+   "type": "clock",
+   "text": "Part 3 tomorrow.",
+   "say": "And it was about to cost him a lot. Part three tomorrow.",
+   "seconds": 3.4
+  }
+ ],
+ "post": {
+  "title": "From Nothing, Part 2: Nothing #shorts",
+  "tiktok_title": "From Nothing, Part 2: Nothing",
+  "caption": "From Nothing, Part 2. A true story. Eldest child? Yes or no?\n#motivation #truestory #discipline #mindset #richinlife",
+  "first_comment": "Eldest child? Yes or no?",
+  "tags": [
+   "motivation",
+   "true story",
+   "discipline",
+   "mindset"
+  ]
+ },
+ "sign_lines": [
+  "Follow for more.",
+  "Now move."
+ ]
+}

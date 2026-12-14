@@ -1,0 +1,69 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.14,
+ "series": "From Nothing",
+ "episode": 8,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "PART 8",
+   "say": "Part eight. Still on sixty-hour weeks.",
+   "seconds": 2.3
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "No time left",
+    "for a third job."
+   ],
+   "say": "No time left for a third job.",
+   "seconds": 2.7
+  },
+  {
+   "type": "picture",
+   "pic": "wide",
+   "text": "SO HE BUILT\nA TEAM",
+   "say": "So he built a team. Not people. AI.",
+   "seconds": 3.0
+  },
+  {
+   "type": "toggles",
+   "off": "Asleep",
+   "on": "Working",
+   "say": "Writing, posting, researching. While he's at work. While he's asleep.",
+   "seconds": 3.4
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "You're watching",
+    "one of its videos."
+   ],
+   "say": "You're watching one of its videos right now.",
+   "seconds": 3.0
+  },
+  {
+   "type": "clock",
+   "text": "Part 9 tomorrow.",
+   "say": "Part nine tomorrow. What it's all for.",
+   "seconds": 2.7
+  }
+ ],
+ "post": {
+  "title": "From Nothing, Part 8: While he sleeps #shorts",
+  "tiktok_title": "From Nothing, Part 8: While he sleeps",
+  "caption": "From Nothing, Part 8. A true story. What would you build while you sleep?\n#motivation #truestory #discipline #mindset #richinlife",
+  "first_comment": "What would you build while you sleep?",
+  "tags": [
+   "motivation",
+   "true story",
+   "discipline",
+   "mindset"
+  ]
+ },
+ "sign_lines": [
+  "Follow for more.",
+  "Now move."
+ ]
+}

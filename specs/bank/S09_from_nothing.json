@@ -1,0 +1,68 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.14,
+ "series": "From Nothing",
+ "episode": 9,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "PART 9",
+   "say": "Part nine. What's it all for?",
+   "seconds": 2.3
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Not the car.",
+    "Not the watch."
+   ],
+   "say": "Not the car. Not the watch.",
+   "seconds": 2.3
+  },
+  {
+   "type": "picture",
+   "pic": "arms",
+   "text": "NO MORE\nRENT WORRY",
+   "say": "So nobody he loves ever worries about rent again.",
+   "seconds": 3.4
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "His family.",
+    "His future kids."
+   ],
+   "say": "His family. His siblings. His future wife and kids.",
+   "seconds": 3.4
+  },
+  {
+   "type": "punch",
+   "text": "STUPID\nRICH.",
+   "say": "He says it out loud. Stupid rich. And he means it.",
+   "seconds": 3.4
+  },
+  {
+   "type": "clock",
+   "text": "Part 10 tomorrow.",
+   "say": "But the last part of the plan isn't about him at all. Part ten tomorrow.",
+   "seconds": 3.4
+  }
+ ],
+ "post": {
+  "title": "From Nothing, Part 9: What it's for #shorts",
+  "tiktok_title": "From Nothing, Part 9: What it's for",
+  "caption": "From Nothing, Part 9. A true story. What's yours for?\n#motivation #truestory #discipline #mindset #richinlife",
+  "first_comment": "What's yours for?",
+  "tags": [
+   "motivation",
+   "true story",
+   "discipline",
+   "mindset"
+  ]
+ },
+ "sign_lines": [
+  "Follow for more.",
+  "Now move."
+ ]
+}

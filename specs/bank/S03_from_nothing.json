@@ -1,0 +1,76 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.14,
+ "series": "From Nothing",
+ "episode": 3,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "PART 3",
+   "say": "Part three. Two jobs.",
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Sixty hours",
+    "a week."
+   ],
+   "say": "Sixty hours a week. A day job, then security shifts.",
+   "seconds": 3.4
+  },
+  {
+   "type": "picture",
+   "pic": "stairs",
+   "text": "SHIFT AFTER\nSHIFT",
+   "say": "Shift after shift. Week after week.",
+   "seconds": 2.3
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "And still skint."
+   ],
+   "say": "And still skint.",
+   "seconds": 1.8
+  },
+  {
+   "type": "punch",
+   "text": "WHY?",
+   "say": "Why?",
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "A number he didn't",
+    "want to look at."
+   ],
+   "say": "Because of a number he didn't want to look at.",
+   "seconds": 3.4
+  },
+  {
+   "type": "clock",
+   "text": "Part 4 tomorrow.",
+   "say": "Part four tomorrow. The number.",
+   "seconds": 1.9
+  }
+ ],
+ "post": {
+  "title": "From Nothing, Part 3: Two jobs #shorts",
+  "tiktok_title": "From Nothing, Part 3: Two jobs",
+  "caption": "From Nothing, Part 3. A true story. How many hours did you work this week?\n#motivation #truestory #discipline #mindset #richinlife",
+  "first_comment": "How many hours did you work this week?",
+  "tags": [
+   "motivation",
+   "true story",
+   "discipline",
+   "mindset"
+  ]
+ },
+ "sign_lines": [
+  "Follow for more.",
+  "Now move."
+ ]
+}

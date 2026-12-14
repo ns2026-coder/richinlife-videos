@@ -1,0 +1,83 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.14,
+ "series": "From Nothing",
+ "episode": 1,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "PART 1",
+   "say": "Part one. He landed in England at three years old.",
+   "seconds": 3.4
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Not one word",
+    "of English."
+   ],
+   "say": "Not one word of English. No friends.",
+   "seconds": 2.7
+  },
+  {
+   "type": "picture",
+   "pic": "road",
+   "text": "NEW\nCOUNTRY",
+   "say": "A new country, and nobody explaining any of it.",
+   "seconds": 3.4
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Most kids shrink."
+   ],
+   "say": "Most kids shrink in that.",
+   "seconds": 1.9
+  },
+  {
+   "type": "punch",
+   "text": "HE\nLISTENED.",
+   "say": "He listened. Every word, every day.",
+   "seconds": 2.3
+  },
+  {
+   "type": "toggles",
+   "off": "Lost",
+   "on": "Learning",
+   "say": "By school he wasn't lost any more. He was learning faster than anyone.",
+   "seconds": 3.4
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "The language was",
+    "the easy part."
+   ],
+   "say": "But the language was the easy part.",
+   "seconds": 2.7
+  },
+  {
+   "type": "clock",
+   "text": "Part 2 tomorrow.",
+   "say": "What came next was harder. Part two tomorrow.",
+   "seconds": 3.0
+  }
+ ],
+ "post": {
+  "title": "From Nothing, Part 1: Landed at three #shorts",
+  "tiktok_title": "From Nothing, Part 1: Landed at three",
+  "caption": "From Nothing, Part 1. A true story. Would you have shrunk or listened?\n#motivation #truestory #discipline #mindset #richinlife",
+  "first_comment": "Would you have shrunk or listened?",
+  "tags": [
+   "motivation",
+   "true story",
+   "discipline",
+   "mindset"
+  ]
+ },
+ "sign_lines": [
+  "Follow for more.",
+  "Now move."
+ ]
+}

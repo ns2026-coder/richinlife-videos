@@ -1,0 +1,67 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.14,
+ "series": "From Nothing",
+ "episode": 10,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "PART 10",
+   "say": "Part ten. The last part of the plan.",
+   "seconds": 3.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Shelters. Places for",
+    "people with nothing."
+   ],
+   "say": "Shelters. Places for people who have nothing. Like he did.",
+   "seconds": 3.4
+  },
+  {
+   "type": "picture",
+   "pic": "summit",
+   "text": "NO NAME\nON IT",
+   "say": "His name goes on the businesses. Not on these.",
+   "seconds": 3.4
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "He's 26."
+   ],
+   "say": "He's twenty-six.",
+   "seconds": 1.8
+  },
+  {
+   "type": "punch",
+   "text": "IT'S NOT\nFINISHED.",
+   "say": "And the story isn't finished.",
+   "seconds": 1.9
+  },
+  {
+   "type": "clock",
+   "text": "Follow for part 11.",
+   "say": "Part eleven is being written right now. Follow to see it.",
+   "seconds": 3.4
+  }
+ ],
+ "post": {
+  "title": "From Nothing, Part 10: No name on it #shorts",
+  "tiktok_title": "From Nothing, Part 10: No name on it",
+  "caption": "From Nothing, Part 10. A true story. Should part 11 happen?\n#motivation #truestory #discipline #mindset #richinlife",
+  "first_comment": "Should part 11 happen?",
+  "tags": [
+   "motivation",
+   "true story",
+   "discipline",
+   "mindset"
+  ]
+ },
+ "sign_lines": [
+  "Follow for more.",
+  "Now move."
+ ]
+}

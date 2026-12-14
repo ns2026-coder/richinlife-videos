@@ -1,0 +1,68 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.14,
+ "series": "From Nothing",
+ "episode": 5,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "PART 5",
+   "say": "Part five. His dad's debt.",
+   "seconds": 1.9
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Not his",
+    "to pay."
+   ],
+   "say": "It wasn't his to pay. Nobody would have blamed him for walking past it.",
+   "seconds": 3.4
+  },
+  {
+   "type": "picture",
+   "pic": "arms",
+   "text": "HE DIDN'T\nWALK PAST",
+   "say": "He didn't walk past it.",
+   "seconds": 1.9
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Half of it. Gone.",
+    "On top of his own."
+   ],
+   "say": "He cleared half of it. On top of his own.",
+   "seconds": 3.4
+  },
+  {
+   "type": "punch",
+   "text": "ALL OR\nNOTHING.",
+   "say": "That's how he does things. All or nothing.",
+   "seconds": 3.0
+  },
+  {
+   "type": "clock",
+   "text": "Part 6 tomorrow.",
+   "say": "Then came the day the last payment went out. Part six tomorrow.",
+   "seconds": 3.4
+  }
+ ],
+ "post": {
+  "title": "From Nothing, Part 5: His dad's debt #shorts",
+  "tiktok_title": "From Nothing, Part 5: His dad's debt",
+  "caption": "From Nothing, Part 5. A true story. Would you have paid it?\n#motivation #truestory #discipline #mindset #richinlife",
+  "first_comment": "Would you have paid it?",
+  "tags": [
+   "motivation",
+   "true story",
+   "discipline",
+   "mindset"
+  ]
+ },
+ "sign_lines": [
+  "Follow for more.",
+  "Now move."
+ ]
+}

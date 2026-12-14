@@ -1,0 +1,74 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.14,
+ "series": "From Nothing",
+ "episode": 6,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "PART 6",
+   "say": "Part six. Zero.",
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "October 2026."
+   ],
+   "say": "October twenty twenty-six.",
+   "seconds": 1.8
+  },
+  {
+   "type": "punch",
+   "text": "£0\nOWED.",
+   "say": "Fifteen grand of debt, down to nothing.",
+   "seconds": 2.7
+  },
+  {
+   "type": "picture",
+   "pic": "summit",
+   "text": "EVERY\nPENNY",
+   "say": "Every penny. Paid. By him.",
+   "seconds": 1.9
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "No party.",
+    "No post about it."
+   ],
+   "say": "No party. No post about it.",
+   "seconds": 2.3
+  },
+  {
+   "type": "toggles",
+   "off": "Finish line",
+   "on": "Start line",
+   "say": "Because debt-free wasn't the finish line. It was the start line.",
+   "seconds": 3.4
+  },
+  {
+   "type": "clock",
+   "text": "Part 7 tomorrow.",
+   "say": "Part seven tomorrow. What he built next.",
+   "seconds": 2.7
+  }
+ ],
+ "post": {
+  "title": "From Nothing, Part 6: Zero #shorts",
+  "tiktok_title": "From Nothing, Part 6: Zero",
+  "caption": "From Nothing, Part 6. A true story. What's your start line?\n#motivation #truestory #discipline #mindset #richinlife",
+  "first_comment": "What's your start line?",
+  "tags": [
+   "motivation",
+   "true story",
+   "discipline",
+   "mindset"
+  ]
+ },
+ "sign_lines": [
+  "Follow for more.",
+  "Now move."
+ ]
+}

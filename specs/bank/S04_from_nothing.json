@@ -1,0 +1,75 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.14,
+ "series": "From Nothing",
+ "episode": 4,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "PART 4",
+   "say": "Part four. The number.",
+   "seconds": 1.8
+  },
+  {
+   "type": "punch",
+   "text": "£15,000.",
+   "say": "Fifteen thousand pounds of debt.",
+   "seconds": 1.9
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Interest on",
+    "interest."
+   ],
+   "say": "Interest stacking on interest. Every month, the same hole.",
+   "seconds": 3.4
+  },
+  {
+   "type": "picture",
+   "pic": "road",
+   "text": "MOST PEOPLE\nLOOK AWAY",
+   "say": "Most people stop looking at it. They hope it goes away.",
+   "seconds": 3.4
+  },
+  {
+   "type": "toggles",
+   "off": "Hoping",
+   "on": "Counting",
+   "say": "He did the opposite. He counted every pound.",
+   "seconds": 3.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "There was another debt.",
+    "It wasn't his."
+   ],
+   "say": "But there was another debt. And it wasn't his.",
+   "seconds": 3.4
+  },
+  {
+   "type": "clock",
+   "text": "Part 5 tomorrow.",
+   "say": "Part five tomorrow.",
+   "seconds": 1.8
+  }
+ ],
+ "post": {
+  "title": "From Nothing, Part 4: The number #shorts",
+  "tiktok_title": "From Nothing, Part 4: The number",
+  "caption": "From Nothing, Part 4. A true story. Ever avoided looking at a number?\n#motivation #truestory #discipline #mindset #richinlife",
+  "first_comment": "Ever avoided looking at a number?",
+  "tags": [
+   "motivation",
+   "true story",
+   "discipline",
+   "mindset"
+  ]
+ },
+ "sign_lines": [
+  "Follow for more.",
+  "Now move."
+ ]
+}
