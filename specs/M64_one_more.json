@@ -1,0 +1,73 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "WANT\nTO STOP?",
+   "seconds": 1.6
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Good.",
+    "That's where",
+    "it starts to count."
+   ],
+   "seconds": 2.6
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "One more rep.",
+    "One more page."
+   ],
+   "seconds": 2.2
+  },
+  {
+   "type": "picture",
+   "pic": "arms",
+   "text": "ONE\nMORE",
+   "seconds": 2.0
+  },
+  {
+   "type": "toggles",
+   "off": "Stop",
+   "on": "One more",
+   "seconds": 2.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Everyone stops",
+    "at the same place."
+   ],
+   "seconds": 2.2
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Go one further."
+   ],
+   "seconds": 1.8
+  },
+  {
+   "type": "clock",
+   "text": "One more?",
+   "seconds": 2.0
+  }
+ ],
+ "post": {
+  "title": "Want to stop? Do one more #shorts",
+  "tiktok_title": "Want to stop? That's where it counts",
+  "caption": "Everyone stops at the same place. Go one further.\nOne more? 👇\n#motivation #discipline #mindset #richinlife",
+  "first_comment": "One more?",
+  "tags": [
+   "motivation",
+   "discipline",
+   "mindset",
+   "self improvement"
+  ]
+ }
+}

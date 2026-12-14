@@ -1,0 +1,65 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "STOP LEAVING\nA BACK DOOR.",
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Every",
+    "'I'll see how it goes'"
+   ],
+   "seconds": 2.4
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "is you",
+    "planning to quit."
+   ],
+   "seconds": 2.2
+  },
+  {
+   "type": "picture",
+   "pic": "stairs",
+   "text": "NO WAY\nBUT UP",
+   "seconds": 2.0
+  },
+  {
+   "type": "toggles",
+   "off": "Try",
+   "on": "Commit",
+   "seconds": 2.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Close the door.",
+    "Do the work."
+   ],
+   "seconds": 2.2
+  },
+  {
+   "type": "clock",
+   "text": "Who's committing?",
+   "seconds": 2.2
+  }
+ ],
+ "post": {
+  "title": "Stop leaving yourself a back door #shorts",
+  "tiktok_title": "Stop leaving yourself a way out",
+  "caption": "Every 'I'll see how it goes' is a plan to quit.\nWho's committing? Type ME 👇\n#motivation #discipline #mindset #richinlife",
+  "first_comment": "Who's committing? Type ME",
+  "tags": [
+   "motivation",
+   "discipline",
+   "mindset",
+   "self improvement"
+  ]
+ }
+}

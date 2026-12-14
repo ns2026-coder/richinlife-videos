@@ -1,0 +1,70 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "STOP LYING\nTO YOURSELF.",
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "'Tomorrow,",
+    "definitely.'"
+   ],
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "You said that",
+    "yesterday."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "picture",
+   "pic": "arms",
+   "text": "DO IT\nTODAY",
+   "seconds": 2.0
+  },
+  {
+   "type": "toggles",
+   "off": "Tomorrow",
+   "on": "Today",
+   "seconds": 2.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Be honest.",
+    "Then be better."
+   ],
+   "seconds": 2.2
+  },
+  {
+   "type": "punch",
+   "text": "TODAY.",
+   "seconds": 1.4
+  },
+  {
+   "type": "clock",
+   "text": "Tomorrow or today?",
+   "seconds": 2.2
+  }
+ ],
+ "post": {
+  "title": "Stop lying to yourself #shorts",
+  "tiktok_title": "Stop lying to yourself. Tomorrow never comes",
+  "caption": "'Tomorrow, definitely.' You said that yesterday.\nTomorrow or today? 👇\n#motivation #discipline #mindset #richinlife",
+  "first_comment": "Tomorrow or today?",
+  "tags": [
+   "motivation",
+   "discipline",
+   "mindset",
+   "self improvement"
+  ]
+ }
+}

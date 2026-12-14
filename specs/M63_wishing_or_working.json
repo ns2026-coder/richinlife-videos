@@ -1,0 +1,69 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "WISHING\nOR WORKING?",
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Wishing feels",
+    "like progress."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "It isn't."
+   ],
+   "seconds": 1.5
+  },
+  {
+   "type": "picture",
+   "pic": "stairs",
+   "text": "WORK\nFOR IT",
+   "seconds": 2.0
+  },
+  {
+   "type": "toggles",
+   "off": "Wish",
+   "on": "Work",
+   "seconds": 2.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Stop wishing.",
+    "Start counting reps."
+   ],
+   "seconds": 2.2
+  },
+  {
+   "type": "punch",
+   "text": "WORK.",
+   "seconds": 1.4
+  },
+  {
+   "type": "clock",
+   "text": "Wishing or working?",
+   "seconds": 2.2
+  }
+ ],
+ "post": {
+  "title": "Wishing or working? #shorts",
+  "tiktok_title": "Wishing or working? Be honest",
+  "caption": "Wishing feels like progress. It isn't.\nWishing or working? 👇\n#motivation #discipline #mindset #richinlife",
+  "first_comment": "Wishing or working?",
+  "tags": [
+   "motivation",
+   "discipline",
+   "mindset",
+   "self improvement"
+  ]
+ }
+}

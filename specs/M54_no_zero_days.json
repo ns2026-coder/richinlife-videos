@@ -1,0 +1,71 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "NO ZERO\nDAYS.",
+   "seconds": 1.6
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "One page.",
+    "One rep.",
+    "One call."
+   ],
+   "seconds": 2.4
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Small counts.",
+    "Zero doesn't."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "picture",
+   "pic": "stairs",
+   "text": "ONE STEP\nCOUNTS",
+   "seconds": 2.0
+  },
+  {
+   "type": "toggles",
+   "off": "Zero",
+   "on": "One",
+   "seconds": 2.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Today is not",
+    "the exception."
+   ],
+   "seconds": 2.2
+  },
+  {
+   "type": "punch",
+   "text": "NOT\nTODAY.",
+   "seconds": 1.6
+  },
+  {
+   "type": "clock",
+   "text": "Zero or one today?",
+   "seconds": 2.2
+  }
+ ],
+ "post": {
+  "title": "No zero days #shorts",
+  "tiktok_title": "No zero days. Not today",
+  "caption": "Small counts. Zero doesn't.\nZero or one today? 👇\n#motivation #discipline #mindset #richinlife",
+  "first_comment": "Zero or one today?",
+  "tags": [
+   "motivation",
+   "discipline",
+   "mindset",
+   "self improvement"
+  ]
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "CHRISTMAS\nEVE.",
+   "seconds": 1.5
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Everyone's off.",
+    "Good."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Ten minutes",
+    "still counts."
+   ],
+   "seconds": 2.2
+  },
+  {
+   "type": "picture",
+   "pic": "road",
+   "text": "KEEP THE\nSTREAK",
+   "seconds": 2.0
+  },
+  {
+   "type": "toggles",
+   "off": "Break it",
+   "on": "Keep it",
+   "seconds": 2.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Rest tonight.",
+    "Show up first."
+   ],
+   "seconds": 2.2
+  },
+  {
+   "type": "punch",
+   "text": "DON'T\nBREAK IT.",
+   "seconds": 1.6
+  },
+  {
+   "type": "clock",
+   "text": "Still going today?",
+   "seconds": 2.2
+  }
+ ],
+ "post": {
+  "title": "Christmas Eve. Keep the streak #shorts",
+  "tiktok_title": "Christmas Eve. Don't break the streak",
+  "caption": "Everyone's off. Ten minutes still counts.\nStill going today? 👇\n#motivation #discipline #mindset #richinlife",
+  "first_comment": "Still going today?",
+  "tags": [
+   "motivation",
+   "discipline",
+   "mindset",
+   "self improvement"
+  ]
+ }
+}

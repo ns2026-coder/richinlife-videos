@@ -1,0 +1,70 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "FINISH WHAT\nYOU START.",
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Starting",
+    "is easy."
+   ],
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Everyone starts.",
+    "Few finish."
+   ],
+   "seconds": 2.2
+  },
+  {
+   "type": "picture",
+   "pic": "road",
+   "text": "TO THE\nEND",
+   "seconds": 2.0
+  },
+  {
+   "type": "toggles",
+   "off": "Started",
+   "on": "Finished",
+   "seconds": 2.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Unfinished",
+    "is just a wish."
+   ],
+   "seconds": 2.2
+  },
+  {
+   "type": "punch",
+   "text": "FINISH\nIT.",
+   "seconds": 1.5
+  },
+  {
+   "type": "clock",
+   "text": "Finished anything today?",
+   "seconds": 2.4
+  }
+ ],
+ "post": {
+  "title": "Finish what you start #shorts",
+  "tiktok_title": "Everyone starts. Few finish",
+  "caption": "Starting is easy. Unfinished is just a wish.\nFinished anything today? 👇\n#motivation #discipline #mindset #richinlife",
+  "first_comment": "Finished anything today?",
+  "tags": [
+   "motivation",
+   "discipline",
+   "mindset",
+   "self improvement"
+  ]
+ }
+}

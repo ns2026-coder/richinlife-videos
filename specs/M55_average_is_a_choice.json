@@ -1,0 +1,70 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "AVERAGE\nIS A CHOICE.",
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Nobody falls",
+    "into great."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "You choose it",
+    "every morning."
+   ],
+   "seconds": 2.2
+  },
+  {
+   "type": "picture",
+   "pic": "wide",
+   "text": "CHOOSE\nUP",
+   "seconds": 2.0
+  },
+  {
+   "type": "toggles",
+   "off": "Average",
+   "on": "All in",
+   "seconds": 2.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Same 24 hours.",
+    "Different choices."
+   ],
+   "seconds": 2.2
+  },
+  {
+   "type": "punch",
+   "text": "CHOOSE\nAGAIN.",
+   "seconds": 1.6
+  },
+  {
+   "type": "clock",
+   "text": "Average or all in?",
+   "seconds": 2.2
+  }
+ ],
+ "post": {
+  "title": "Average is a choice #shorts",
+  "tiktok_title": "Average is a choice you make every morning",
+  "caption": "Nobody falls into great.\nAverage or all in? 👇\n#motivation #discipline #mindset #richinlife",
+  "first_comment": "Average or all in?",
+  "tags": [
+   "motivation",
+   "discipline",
+   "mindset",
+   "self improvement"
+  ]
+ }
+}

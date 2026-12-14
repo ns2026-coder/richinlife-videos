@@ -1,0 +1,70 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "BE THE ONE\nWHO SHOWS\nUP.",
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Rain.",
+    "Cold.",
+    "No sleep."
+   ],
+   "seconds": 2.2
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Still there."
+   ],
+   "seconds": 1.6
+  },
+  {
+   "type": "picture",
+   "pic": "road",
+   "text": "STILL\nGOING",
+   "seconds": 2.0
+  },
+  {
+   "type": "toggles",
+   "off": "Sometimes",
+   "on": "Every time",
+   "seconds": 2.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "That's not luck.",
+    "That's who you are."
+   ],
+   "seconds": 2.4
+  },
+  {
+   "type": "punch",
+   "text": "SHOW\nUP.",
+   "seconds": 1.5
+  },
+  {
+   "type": "clock",
+   "text": "Are you that person?",
+   "seconds": 2.2
+  }
+ ],
+ "post": {
+  "title": "Be the one who shows up #shorts",
+  "tiktok_title": "Be the one who shows up every time",
+  "caption": "Rain. Cold. No sleep. Still there.\nAre you that person? 👇\n#motivation #discipline #mindset #richinlife",
+  "first_comment": "Are you that person?",
+  "tags": [
+   "motivation",
+   "discipline",
+   "mindset",
+   "self improvement"
+  ]
+ }
+}

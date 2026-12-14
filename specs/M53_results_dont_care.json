@@ -1,0 +1,70 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "RESULTS\nDON'T CARE",
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "how you feel",
+    "this morning."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "They only count",
+    "what you did."
+   ],
+   "seconds": 2.2
+  },
+  {
+   "type": "picture",
+   "pic": "arms",
+   "text": "SHOW UP\nANYWAY",
+   "seconds": 2.0
+  },
+  {
+   "type": "toggles",
+   "off": "Mood",
+   "on": "Do it",
+   "seconds": 2.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Feelings follow.",
+    "Action leads."
+   ],
+   "seconds": 2.2
+  },
+  {
+   "type": "punch",
+   "text": "DO IT\nANYWAY.",
+   "seconds": 1.6
+  },
+  {
+   "type": "clock",
+   "text": "Did you show up today?",
+   "seconds": 2.2
+  }
+ ],
+ "post": {
+  "title": "Results don't care how you feel #shorts",
+  "tiktok_title": "Results don't care how you feel",
+  "caption": "They only count what you did.\nDid you show up today? 👇\n#motivation #discipline #mindset #richinlife",
+  "first_comment": "Did you show up today?",
+  "tags": [
+   "motivation",
+   "discipline",
+   "mindset",
+   "self improvement"
+  ]
+ }
+}

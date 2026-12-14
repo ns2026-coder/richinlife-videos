@@ -1,0 +1,70 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "YOU'RE NOT\nTOO BUSY.",
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "You found time",
+    "to scroll."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "You can find",
+    "thirty minutes."
+   ],
+   "seconds": 2.2
+  },
+  {
+   "type": "picture",
+   "pic": "stairs",
+   "text": "MAKE\nTIME",
+   "seconds": 2.0
+  },
+  {
+   "type": "toggles",
+   "off": "Busy",
+   "on": "Priority",
+   "seconds": 2.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "It's not time.",
+    "It's priority."
+   ],
+   "seconds": 2.2
+  },
+  {
+   "type": "punch",
+   "text": "MAKE IT\nCOUNT.",
+   "seconds": 1.6
+  },
+  {
+   "type": "clock",
+   "text": "Busy or priority?",
+   "seconds": 2.2
+  }
+ ],
+ "post": {
+  "title": "You're not too busy #shorts",
+  "tiktok_title": "You're not too busy. Be honest",
+  "caption": "You found time to scroll. You can find thirty minutes.\nBusy or priority? 👇\n#motivation #discipline #mindset #richinlife",
+  "first_comment": "Busy or priority?",
+  "tags": [
+   "motivation",
+   "discipline",
+   "mindset",
+   "self improvement"
+  ]
+ }
+}

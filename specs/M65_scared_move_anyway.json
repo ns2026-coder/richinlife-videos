@@ -1,0 +1,70 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "SCARED?",
+   "seconds": 1.4
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Good.",
+    "That means it matters."
+   ],
+   "seconds": 2.2
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Fear doesn't leave.",
+    "You just move."
+   ],
+   "seconds": 2.2
+  },
+  {
+   "type": "picture",
+   "pic": "wide",
+   "text": "MOVE\nANYWAY",
+   "seconds": 2.0
+  },
+  {
+   "type": "toggles",
+   "off": "Frozen",
+   "on": "Moving",
+   "seconds": 2.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Scared and moving",
+    "beats safe and stuck."
+   ],
+   "seconds": 2.4
+  },
+  {
+   "type": "punch",
+   "text": "MOVE.",
+   "seconds": 1.4
+  },
+  {
+   "type": "clock",
+   "text": "Scared or stuck?",
+   "seconds": 2.2
+  }
+ ],
+ "post": {
+  "title": "Scared? Move anyway #shorts",
+  "tiktok_title": "Scared? Good. Move anyway",
+  "caption": "Fear doesn't leave. You just move.\nScared or stuck? 👇\n#motivation #discipline #mindset #richinlife",
+  "first_comment": "Scared or stuck?",
+  "tags": [
+   "motivation",
+   "discipline",
+   "mindset",
+   "self improvement"
+  ]
+ }
+}

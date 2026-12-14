@@ -1,0 +1,77 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "NOBODY'S\nCHECKING.",
+   "seconds": 1.6
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "No boss.",
+    "No coach.",
+    "No one."
+   ],
+   "seconds": 2.2
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "That's the test."
+   ],
+   "seconds": 1.6
+  },
+  {
+   "type": "picture",
+   "pic": "road",
+   "text": "DO IT\nANYWAY",
+   "seconds": 2.0
+  },
+  {
+   "type": "toggles",
+   "off": "Watched",
+   "on": "Always",
+   "seconds": 2.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Who you are",
+    "when no one's looking"
+   ],
+   "seconds": 2.4
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "is who you are."
+   ],
+   "seconds": 1.8
+  },
+  {
+   "type": "punch",
+   "text": "ALWAYS.",
+   "seconds": 1.4
+  },
+  {
+   "type": "clock",
+   "text": "Doing it anyway?",
+   "seconds": 2.2
+  }
+ ],
+ "post": {
+  "title": "Nobody's checking. Do it anyway #shorts",
+  "tiktok_title": "Nobody's checking. Do it anyway",
+  "caption": "No boss. No coach. That's the test.\nDoing it anyway? 👇\n#motivation #discipline #mindset #richinlife",
+  "first_comment": "Doing it anyway?",
+  "tags": [
+   "motivation",
+   "discipline",
+   "mindset",
+   "self improvement"
+  ]
+ }
+}

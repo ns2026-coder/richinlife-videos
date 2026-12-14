@@ -1,0 +1,71 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "THE ALARM\nIS THE TEST.",
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Snooze",
+    "and you've lost",
+    "before breakfast."
+   ],
+   "seconds": 2.6
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Up first time?",
+    "First win banked."
+   ],
+   "seconds": 2.2
+  },
+  {
+   "type": "picture",
+   "pic": "arms",
+   "text": "FIRST\nWIN",
+   "seconds": 2.0
+  },
+  {
+   "type": "toggles",
+   "off": "Snooze",
+   "on": "Up",
+   "seconds": 2.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Win the morning.",
+    "Win the day."
+   ],
+   "seconds": 2.2
+  },
+  {
+   "type": "punch",
+   "text": "FEET ON\nTHE FLOOR.",
+   "seconds": 1.6
+  },
+  {
+   "type": "clock",
+   "text": "Snooze or up?",
+   "seconds": 2.0
+  }
+ ],
+ "post": {
+  "title": "The alarm is the first test #shorts",
+  "tiktok_title": "The alarm is the first test of the day",
+  "caption": "Snooze and you've lost before breakfast.\nSnooze or up? 👇\n#motivation #discipline #mindset #richinlife",
+  "first_comment": "Snooze or up?",
+  "tags": [
+   "motivation",
+   "discipline",
+   "mindset",
+   "self improvement"
+  ]
+ }
+}

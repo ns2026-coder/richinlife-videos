@@ -1,0 +1,70 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "COMFORTABLE\nOR PROUD?",
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "You don't get",
+    "both today."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Comfort feels good",
+    "for an hour."
+   ],
+   "seconds": 2.2
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Proud lasts",
+    "all year."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "picture",
+   "pic": "summit",
+   "text": "PICK\nPROUD",
+   "seconds": 2.0
+  },
+  {
+   "type": "toggles",
+   "off": "Comfort",
+   "on": "Proud",
+   "seconds": 2.0
+  },
+  {
+   "type": "punch",
+   "text": "CHOOSE.",
+   "seconds": 1.5
+  },
+  {
+   "type": "clock",
+   "text": "Comfortable or proud?",
+   "seconds": 2.2
+  }
+ ],
+ "post": {
+  "title": "Comfortable or proud? Pick one #shorts",
+  "tiktok_title": "Comfortable or proud? You don't get both",
+  "caption": "You don't get both today.\nComfortable or proud? 👇\n#motivation #discipline #mindset #richinlife",
+  "first_comment": "Comfortable or proud?",
+  "tags": [
+   "motivation",
+   "discipline",
+   "mindset",
+   "self improvement"
+  ]
+ }
+}

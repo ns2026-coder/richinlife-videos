@@ -1,0 +1,69 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "PAIN NOW\nOR REGRET\nLATER.",
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Both hurt."
+   ],
+   "seconds": 1.6
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Only one",
+    "pays you back."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "picture",
+   "pic": "stairs",
+   "text": "PICK\nYOUR PAIN",
+   "seconds": 2.0
+  },
+  {
+   "type": "toggles",
+   "off": "Regret",
+   "on": "Pain",
+   "seconds": 2.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "The work hurts.",
+    "So does never doing it."
+   ],
+   "seconds": 2.6
+  },
+  {
+   "type": "punch",
+   "text": "PICK\nNOW.",
+   "seconds": 1.5
+  },
+  {
+   "type": "clock",
+   "text": "Pain or regret?",
+   "seconds": 2.0
+  }
+ ],
+ "post": {
+  "title": "Pain now or regret later #shorts",
+  "tiktok_title": "Pain now or regret later. Pick",
+  "caption": "Both hurt. Only one pays you back.\nPain or regret? 👇\n#motivation #discipline #mindset #richinlife",
+  "first_comment": "Pain or regret?",
+  "tags": [
+   "motivation",
+   "discipline",
+   "mindset",
+   "self improvement"
+  ]
+ }
+}

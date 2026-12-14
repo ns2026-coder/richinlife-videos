@@ -1,0 +1,69 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "IT'S MONDAY.\n4 DAYS LEFT.",
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "You said",
+    "you'd start Monday."
+   ],
+   "seconds": 2.2
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "So start."
+   ],
+   "seconds": 1.5
+  },
+  {
+   "type": "picture",
+   "pic": "wide",
+   "text": "NO MORE\nWAITING",
+   "seconds": 2.0
+  },
+  {
+   "type": "toggles",
+   "off": "January",
+   "on": "Start now",
+   "seconds": 2.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "January isn't",
+    "a magic door."
+   ],
+   "seconds": 2.2
+  },
+  {
+   "type": "punch",
+   "text": "START\nNOW.",
+   "seconds": 1.5
+  },
+  {
+   "type": "clock",
+   "text": "Waiting or starting?",
+   "seconds": 2.2
+  }
+ ],
+ "post": {
+  "title": "It's Monday. Four days left in the year #shorts",
+  "tiktok_title": "It's Monday. Four days left in the year",
+  "caption": "You said you'd start Monday. It's Monday.\nWaiting or starting? 👇\n#motivation #discipline #mindset #richinlife",
+  "first_comment": "Waiting or starting?",
+  "tags": [
+   "motivation",
+   "discipline",
+   "mindset",
+   "self improvement"
+  ]
+ }
+}

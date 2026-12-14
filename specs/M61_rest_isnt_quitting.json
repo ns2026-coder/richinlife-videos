@@ -1,0 +1,70 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "REST\nISN'T QUITTING.",
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Enjoy today.",
+    "Fully."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Then tomorrow",
+    "you're back."
+   ],
+   "seconds": 2.2
+  },
+  {
+   "type": "picture",
+   "pic": "summit",
+   "text": "BACK\nTOMORROW",
+   "seconds": 2.0
+  },
+  {
+   "type": "toggles",
+   "off": "Quit",
+   "on": "Rest",
+   "seconds": 2.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "One day off.",
+    "Not one week."
+   ],
+   "seconds": 2.2
+  },
+  {
+   "type": "punch",
+   "text": "BACK\nON IT.",
+   "seconds": 1.5
+  },
+  {
+   "type": "clock",
+   "text": "Back tomorrow?",
+   "seconds": 2.0
+  }
+ ],
+ "post": {
+  "title": "Rest isn't quitting #shorts",
+  "tiktok_title": "Christmas Day. Rest isn't quitting",
+  "caption": "Enjoy today. Fully. Tomorrow you're back.\nBack tomorrow? 👇\n#motivation #discipline #mindset #richinlife",
+  "first_comment": "Back tomorrow?",
+  "tags": [
+   "motivation",
+   "discipline",
+   "mindset",
+   "self improvement"
+  ]
+ }
+}

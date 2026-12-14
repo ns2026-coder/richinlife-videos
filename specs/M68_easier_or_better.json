@@ -1,0 +1,70 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "DON'T WISH\nIT WAS\nEASIER.",
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Wish you",
+    "were better."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Easy builds",
+    "nothing."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "picture",
+   "pic": "summit",
+   "text": "GET\nBETTER",
+   "seconds": 2.0
+  },
+  {
+   "type": "toggles",
+   "off": "Easier",
+   "on": "Better",
+   "seconds": 2.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "The weight stays.",
+    "You get stronger."
+   ],
+   "seconds": 2.4
+  },
+  {
+   "type": "punch",
+   "text": "GET\nBETTER.",
+   "seconds": 1.5
+  },
+  {
+   "type": "clock",
+   "text": "Easier or better?",
+   "seconds": 2.2
+  }
+ ],
+ "post": {
+  "title": "Don't wish it was easier #shorts",
+  "tiktok_title": "Don't wish it was easier. Get better",
+  "caption": "Easy builds nothing. Get stronger.\nEasier or better? 👇\n#motivation #discipline #mindset #richinlife",
+  "first_comment": "Easier or better?",
+  "tags": [
+   "motivation",
+   "discipline",
+   "mindset",
+   "self improvement"
+  ]
+ }
+}

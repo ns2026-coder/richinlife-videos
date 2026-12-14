@@ -1,0 +1,70 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "STOP\nNEGOTIATING.",
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "'Five more minutes.'",
+    "'Start tomorrow.'"
+   ],
+   "seconds": 2.4
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "You always lose",
+    "that deal."
+   ],
+   "seconds": 2.2
+  },
+  {
+   "type": "picture",
+   "pic": "stairs",
+   "text": "JUST\nMOVE",
+   "seconds": 2.0
+  },
+  {
+   "type": "toggles",
+   "off": "Debate",
+   "on": "Do",
+   "seconds": 2.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Decide once.",
+    "Then obey it."
+   ],
+   "seconds": 2.2
+  },
+  {
+   "type": "punch",
+   "text": "NO\nDEALS.",
+   "seconds": 1.5
+  },
+  {
+   "type": "clock",
+   "text": "Did you win today?",
+   "seconds": 2.2
+  }
+ ],
+ "post": {
+  "title": "Stop negotiating with yourself #shorts",
+  "tiktok_title": "Stop negotiating with yourself",
+  "caption": "'Five more minutes.' You always lose that deal.\nDid you win today? 👇\n#motivation #discipline #mindset #richinlife",
+  "first_comment": "Did you win today?",
+  "tags": [
+   "motivation",
+   "discipline",
+   "mindset",
+   "self improvement"
+  ]
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "paper",
+   "lines": [
+    "Paid early",
+    "before Christmas?"
+   ],
+   "seconds": 2.4
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Next payday",
+    "is the end",
+    "of January."
+   ],
+   "seconds": 3.0
+  },
+  {
+   "type": "punch",
+   "text": "THAT'S A\nLONG MONTH.",
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Count the days.",
+    "Divide what's left."
+   ],
+   "seconds": 2.6
+  },
+  {
+   "type": "toggles",
+   "off": "Spend now",
+   "on": "Stretch it",
+   "seconds": 2.2
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Five weeks.",
+    "One plan."
+   ],
+   "seconds": 2.2
+  },
+  {
+   "type": "clock",
+   "text": "Days till payday?",
+   "seconds": 2.2
+  },
+  {
+   "type": "outro",
+   "seconds": 2.6
+  }
+ ],
+ "post": {
+  "title": "Paid early for Christmas? Make it last #shorts",
+  "tiktok_title": "Paid early for Christmas? It has to last to January",
+  "caption": "Paid early before Christmas? Next payday is still the end of January. Count the days, divide what's left.\nHow many days till your payday? 👇\nNot financial advice.\n#ukmoney #budgeting #moneytips #richinlife",
+  "first_comment": "How many days till your payday?",
+  "tags": [
+   "uk money",
+   "budgeting",
+   "payday",
+   "money tips"
+  ]
+ }
+}

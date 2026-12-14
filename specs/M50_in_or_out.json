@@ -1,0 +1,70 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "IN\nOR OUT?",
+   "seconds": 1.6
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "There's no",
+    "half-committed."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Half in",
+    "is all out."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "picture",
+   "pic": "road",
+   "text": "PICK A\nSIDE",
+   "seconds": 2.0
+  },
+  {
+   "type": "toggles",
+   "off": "Maybe",
+   "on": "All in",
+   "seconds": 2.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Decide today.",
+    "Then act like it."
+   ],
+   "seconds": 2.2
+  },
+  {
+   "type": "punch",
+   "text": "ALL IN.",
+   "seconds": 1.6
+  },
+  {
+   "type": "clock",
+   "text": "In or out?",
+   "seconds": 2.1
+  }
+ ],
+ "post": {
+  "title": "You're in or you're out #shorts",
+  "tiktok_title": "In or out? There's no half-committed",
+  "caption": "Half in is all out.\nIn or out? 👇\n#motivation #discipline #mindset #richinlife",
+  "first_comment": "In or out?",
+  "tags": [
+   "motivation",
+   "discipline",
+   "mindset",
+   "self improvement"
+  ]
+ }
+}

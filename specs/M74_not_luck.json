@@ -1,0 +1,70 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "IT'S\nNOT LUCK.",
+   "seconds": 1.6
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "They'll call it luck",
+    "when you make it."
+   ],
+   "seconds": 2.4
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Let them.",
+    "You'll know the hours."
+   ],
+   "seconds": 2.4
+  },
+  {
+   "type": "picture",
+   "pic": "summit",
+   "text": "YOU'LL\nKNOW",
+   "seconds": 2.0
+  },
+  {
+   "type": "toggles",
+   "off": "Luck",
+   "on": "Hours",
+   "seconds": 2.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Luck shows up",
+    "when you do."
+   ],
+   "seconds": 2.2
+  },
+  {
+   "type": "punch",
+   "text": "PUT IN\nTHE HOURS.",
+   "seconds": 1.6
+  },
+  {
+   "type": "clock",
+   "text": "Luck or hours?",
+   "seconds": 2.0
+  }
+ ],
+ "post": {
+  "title": "It's not luck #shorts",
+  "tiktok_title": "They'll call it luck. Let them",
+  "caption": "They'll call it luck. You'll know the hours.\nLuck or hours? 👇\n#motivation #discipline #mindset #richinlife",
+  "first_comment": "Luck or hours?",
+  "tags": [
+   "motivation",
+   "discipline",
+   "mindset",
+   "self improvement"
+  ]
+ }
+}

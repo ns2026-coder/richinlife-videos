@@ -1,0 +1,70 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "ALL\nOR NOTHING.",
+   "seconds": 1.6
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Not 'when I can'.",
+    "Not 'maybe later'."
+   ],
+   "seconds": 2.4
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Every day.",
+    "Full stop."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "picture",
+   "pic": "arms",
+   "text": "ALL\nIN",
+   "seconds": 2.0
+  },
+  {
+   "type": "toggles",
+   "off": "Nothing",
+   "on": "All",
+   "seconds": 2.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Half effort",
+    "gets half a life."
+   ],
+   "seconds": 2.2
+  },
+  {
+   "type": "punch",
+   "text": "GO\nALL IN.",
+   "seconds": 1.6
+  },
+  {
+   "type": "clock",
+   "text": "All or nothing?",
+   "seconds": 2.0
+  }
+ ],
+ "post": {
+  "title": "All or nothing #shorts",
+  "tiktok_title": "All or nothing. No middle ground",
+  "caption": "Half effort gets half a life.\nAll or nothing? 👇\n#motivation #discipline #mindset #richinlife",
+  "first_comment": "All or nothing?",
+  "tags": [
+   "motivation",
+   "discipline",
+   "mindset",
+   "self improvement"
+  ]
+ }
+}

@@ -1,0 +1,69 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "NOT EVERYONE\nCOMES\nWITH YOU.",
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Some will laugh.",
+    "Some will leave."
+   ],
+   "seconds": 2.4
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Go anyway."
+   ],
+   "seconds": 1.6
+  },
+  {
+   "type": "picture",
+   "pic": "road",
+   "text": "GO\nANYWAY",
+   "seconds": 2.0
+  },
+  {
+   "type": "toggles",
+   "off": "Fit in",
+   "on": "Level up",
+   "seconds": 2.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Alone for a while",
+    "beats stuck for life."
+   ],
+   "seconds": 2.4
+  },
+  {
+   "type": "punch",
+   "text": "KEEP\nGOING.",
+   "seconds": 1.5
+  },
+  {
+   "type": "clock",
+   "text": "Going anyway?",
+   "seconds": 2.0
+  }
+ ],
+ "post": {
+  "title": "Not everyone comes with you #shorts",
+  "tiktok_title": "Not everyone comes with you. Go anyway",
+  "caption": "Some will laugh. Some will leave. Go anyway.\nGoing anyway? 👇\n#motivation #discipline #mindset #richinlife",
+  "first_comment": "Going anyway?",
+  "tags": [
+   "motivation",
+   "discipline",
+   "mindset",
+   "self improvement"
+  ]
+ }
+}

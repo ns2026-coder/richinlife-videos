@@ -1,0 +1,71 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "TWO VERSIONS\nOF YOU.",
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "One makes",
+    "excuses."
+   ],
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "One makes",
+    "progress."
+   ],
+   "seconds": 1.8
+  },
+  {
+   "type": "picture",
+   "pic": "summit",
+   "text": "FEED\nTHIS ONE",
+   "seconds": 2.0
+  },
+  {
+   "type": "toggles",
+   "off": "Excuses",
+   "on": "Progress",
+   "seconds": 2.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "The one you feed",
+    "is the one",
+    "you become."
+   ],
+   "seconds": 2.6
+  },
+  {
+   "type": "punch",
+   "text": "CHOOSE.",
+   "seconds": 1.4
+  },
+  {
+   "type": "clock",
+   "text": "Excuses or progress?",
+   "seconds": 2.2
+  }
+ ],
+ "post": {
+  "title": "Two versions of you #shorts",
+  "tiktok_title": "There are two versions of you",
+  "caption": "The one you feed is the one you become.\nExcuses or progress? 👇\n#motivation #discipline #mindset #richinlife",
+  "first_comment": "Excuses or progress?",
+  "tags": [
+   "motivation",
+   "discipline",
+   "mindset",
+   "self improvement"
+  ]
+ }
+}
