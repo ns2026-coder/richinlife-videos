@@ -70,3 +70,5 @@ Test renders on 4 Dec: T16, H2026-12-19 and M36 all rendered fine and frames wer
 
 
 **7 Dec 2026:** 8 more specs added (M44-M47, T27-T30). Used on 7 Dec to fill 14-21 Dec: T15-T17, T19, T20, T22-T30, M35, M37-M39, M44-M47, H2026-12-18, H2026-12-19, M27v, M33v.
+
+**14 Dec 2026 night top-up:** ElevenLabs had 12,459 credits (under the 25,000 long-form floor), so nothing was voiced. 22-28 Dec filled with 25 new code-written text + music motivation shorts (M50-M76, all-or-nothing tone, voiced.py `spec - - out`) plus bank M36 and a new highlighter H2026-12-28_january_gap. Series "From Nothing" is **paused, not started**: S01 is still next and goes in the first empty 10:00 slot once credits allow voicing (top-up or 2 Jan reset). Toggle labels over ~11 characters collide with the switch in voiced.py/make.py: keep them short.
