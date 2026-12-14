@@ -38,6 +38,12 @@ Norman wants more motivational videos in this look, with pictures. On motivation
 - **Look = Norman's reference clip (23 Nov 2026):** set `"frame": "square"` (square paper panel in the middle, black above and below), quick 1.5-2.5 s cuts with a sideways whip blur between scenes (automatic), big serif text (96 px), `wide` silhouette (arms out) for the hero picture. Shorts run ~20 s with 8-10 scenes.
 - **Music = `hype_bed.mp3`** (default in voiced.py): original 140 BPM track made in code by `make_hype_bed.py` (trap drums, 808, dark synth stabs), 68 s, no licence issues. Norman found the old bed too calm for motivation. Use `"music": 0.9` for shorts, `0.12` under Dan's voice.
 
+## Motivation is code-written again (Norman, 14 Dec 2026)
+Norman: "Keep it Code written then I don't really care you and chatgpt can literally work together and make better videos", and he likes "all or nothing" motivation.
+- Every M and hype motivation video is made with `voiced.py` (paper, punch, picture, toggles, clock; `"frame": "square"`), voiced by Dan with `signoff_hype.mp3` and `"sign_lines": ["Follow for more.", "Now move."]`. No Pexels footage for motivation. This replaces the 7 Dec footage rules below for M and hype; T lessons stay on footage.
+- Tone: all-or-nothing, one identity call-out line, no middle ground.
+- Mix scene types and pictures so consecutive videos don't look alike. New code-drawn scene types are agreed with ChatGPT on the Boardroom.
+
 ## Every short is voiced over real footage (Norman, 7 Dec 2026)
 Norman: "the videos just had music no sound using the same frames as the other ones it needs to be different each time" and "You've got full reign design the videos make them captivating ... use the voices ... let's get this account more followers".
 - M shorts (motivation) and T lessons (money) are no longer silent text on paper. Each one gets a voice and is cut over real footage with `style-kit/footage/` (see its README): a spoken line per scene, a footage `theme` per scene, word-pop captions, SFX, progress bar.
