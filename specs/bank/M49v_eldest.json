@@ -6,26 +6,30 @@
   {
    "type": "punch",
    "text": "NEVER\nCARRIED.",
-   "say": "You never got to be the one who was carried."
+   "say": "You never got to be the one who was carried.",
+   "seconds": 3.2
   },
   {
    "type": "paper",
    "lines": [
     "Eldest of six."
    ],
-   "say": "Eldest of six."
+   "say": "Eldest of six.",
+   "seconds": 1.8
   },
   {
    "type": "picture",
    "pic": "wide",
    "text": "FIVE PEOPLE\nWATCHING",
-   "say": "Every mistake you made, five people were watching."
+   "say": "Every mistake you made, five people were watching.",
+   "seconds": 3.0
   },
   {
    "type": "toggles",
    "off": "The bad",
    "on": "The work",
-   "say": "So you kept the bad away from them. And showed them the work."
+   "say": "So you kept the bad away from them. And showed them the work.",
+   "seconds": 3.2
   },
   {
    "type": "paper",
@@ -33,18 +37,21 @@
     "Half your dad's debt.",
     "Fifteen grand of yours."
    ],
-   "say": "Cleared half your dad's debt. Cleared fifteen grand of your own."
+   "say": "Cleared half your dad's debt. Cleared fifteen grand of your own.",
+   "seconds": 3.2
   },
   {
    "type": "picture",
    "pic": "summit",
    "text": "NOBODY\nCLAPS",
-   "say": "Nobody claps for that."
+   "say": "Nobody claps for that.",
+   "seconds": 1.8
   },
   {
    "type": "punch",
    "text": "DO IT\nANYWAY.",
-   "say": "Do it anyway. They're still watching."
+   "say": "Do it anyway. They're still watching.",
+   "seconds": 2.3
   }
  ],
  "post": {

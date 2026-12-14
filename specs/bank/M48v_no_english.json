@@ -6,7 +6,8 @@
   {
    "type": "punch",
    "text": "LANDED\nAT THREE.",
-   "say": "You landed here at three."
+   "say": "You landed here at three.",
+   "seconds": 1.9
   },
   {
    "type": "paper",
@@ -14,42 +15,49 @@
     "Not a word",
     "of English."
    ],
-   "say": "Couldn't speak a word of English. No friends."
+   "say": "Couldn't speak a word of English. No friends.",
+   "seconds": 3.0
   },
   {
    "type": "picture",
    "pic": "road",
    "text": "NOBODY\nEXPLAINED",
-   "say": "Nobody explaining how any of it works."
+   "say": "Nobody explaining how any of it works.",
+   "seconds": 2.7
   },
   {
    "type": "paper",
    "lines": [
     "So you learnt."
    ],
-   "say": "So you learnt. Then you learnt money the same way."
+   "say": "So you learnt. Then you learnt money the same way.",
+   "seconds": 3.2
   },
   {
    "type": "punch",
    "text": "£15K\nIN DEBT.",
-   "say": "Fifteen grand in debt."
+   "say": "Fifteen grand in debt.",
+   "seconds": 1.8
   },
   {
    "type": "toggles",
    "off": "Excuses",
    "on": "Two jobs",
-   "say": "Two jobs. Sixty hours a week."
+   "say": "Two jobs. Sixty hours a week.",
+   "seconds": 2.3
   },
   {
    "type": "picture",
    "pic": "stairs",
    "text": "EVERY\nPENNY",
-   "say": "You paid off every penny."
+   "say": "You paid off every penny.",
+   "seconds": 1.9
   },
   {
    "type": "punch",
    "text": "YOU\nBUILT IT.",
-   "say": "Nobody handed you this. You built it."
+   "say": "Nobody handed you this. You built it.",
+   "seconds": 2.7
   }
  ],
  "post": {

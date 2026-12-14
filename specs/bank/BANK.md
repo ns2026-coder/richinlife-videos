@@ -5,6 +5,8 @@ Written by Claude on 4 Dec (Norman: "Go for it"). The nightly **queue top-up** u
 Suggested use per day: 10:00 = M short, 12:00 = voiced hype (M2xv), 18:00 = H (dated), 15:00 and 21:00 (YouTube only) = T lessons.
 When a spec is used, move it to `specs/` and its video to `videos/` as usual, so it isn't used twice.
 
+**14 Dec 2026 (Norman):** motivation videos stay code-written: our own drawn visuals (voiced.py: paper, punch, picture, toggles, clock), no Pexels stock footage. Voice them with Dan, then render with `voiced.py spec voice.mp3 - out`.
+
 How to render (run ONE at a time; parallel renders clash):
 - H: `python3 style-kit/highlighter/make.py specs/bank/H2026-12-14.json /tmp/H14` → `final_music.mp4`
 - M short / T lesson: `python3 style-kit/highlighter/voiced.py specs/bank/T13_christmas_3_pots.json - - /tmp/T13` → `final.mp4`
@@ -53,5 +55,5 @@ Test renders on 4 Dec: T16, H2026-12-19 and M36 all rendered fine and frames wer
 
 
 **7 Dec 2026:** 8 more specs added (M44-M47, T27-T30). Used on 7 Dec to fill 14-21 Dec: T15-T17, T19, T20, T22-T30, M35, M37-M39, M44-M47, H2026-12-18, H2026-12-19, M27v, M33v.
-| `M48v_no_english` | voiced hype (Dan, credits) | Nobody handed you this #shorts |
-| `M49v_eldest` | voiced hype (Dan, credits) | Do it anyway, they're watching #shorts |
+| `M48v_no_english` | voiced, CODE VISUALS ONLY (Dan voice + voiced.py, no stock footage; Norman 14 Dec) | Nobody handed you this #shorts |
+| `M49v_eldest` | voiced, CODE VISUALS ONLY (Dan voice + voiced.py, no stock footage; Norman 14 Dec) | Do it anyway, they're watching #shorts |
