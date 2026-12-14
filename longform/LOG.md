@@ -11,3 +11,4 @@
 - 2026-12-11: L09 Lifestyle creep: why your pay rise disappears (UK), 2:16, YouTube + TikTok 12 Dec 19:00, 1,016 credits (voice, 2,032 characters; sign-off reused). New script (all specs used); test render checked before voicing.
 - 2026-12-12: L10 The 10-minute subscription audit (UK), 2:22, YouTube + TikTok 13 Dec 19:00, 1,050 credits (voice, 2,101 characters; sign-off reused). New script (all specs used); title and last question option shortened after test-render frame check.
 - 2026-12-13: L11 Why your New Year money goals fail (UK), 2:12, YouTube + TikTok 14 Dec 19:00, 1,004 credits (voice, 2,007 characters; sign-off reused). New script (all specs used); title card and last question options shortened after test-render frame check.
+- 2026-12-14: L12 How to ask for a pay rise: 5 steps that work (UK), 2:16, YouTube + TikTok 15 Dec 19:00, 1,035 credits (voice, 2,070 characters; sign-off reused). New script (all specs used); test render checked before voicing.
