@@ -53,3 +53,5 @@ Test renders on 4 Dec: T16, H2026-12-19 and M36 all rendered fine and frames wer
 
 
 **7 Dec 2026:** 8 more specs added (M44-M47, T27-T30). Used on 7 Dec to fill 14-21 Dec: T15-T17, T19, T20, T22-T30, M35, M37-M39, M44-M47, H2026-12-18, H2026-12-19, M27v, M33v.
+| `M48v_no_english` | voiced hype (Dan, credits) | Nobody handed you this #shorts |
+| `M49v_eldest` | voiced hype (Dan, credits) | Do it anyway, they're watching #shorts |

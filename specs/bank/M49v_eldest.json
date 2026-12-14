@@ -1,0 +1,64 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.16,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "NEVER\nCARRIED.",
+   "say": "You never got to be the one who was carried."
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Eldest of six."
+   ],
+   "say": "Eldest of six."
+  },
+  {
+   "type": "picture",
+   "pic": "wide",
+   "text": "FIVE PEOPLE\nWATCHING",
+   "say": "Every mistake you made, five people were watching."
+  },
+  {
+   "type": "toggles",
+   "off": "The bad",
+   "on": "The work",
+   "say": "So you kept the bad away from them. And showed them the work."
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Half your dad's debt.",
+    "Fifteen grand of yours."
+   ],
+   "say": "Cleared half your dad's debt. Cleared fifteen grand of your own."
+  },
+  {
+   "type": "picture",
+   "pic": "summit",
+   "text": "NOBODY\nCLAPS",
+   "say": "Nobody claps for that."
+  },
+  {
+   "type": "punch",
+   "text": "DO IT\nANYWAY.",
+   "say": "Do it anyway. They're still watching."
+  }
+ ],
+ "post": {
+  "title": "Do it anyway, they're watching #shorts",
+  "caption": "For every eldest sibling setting the example. Follow for more. 👇\n#motivation #discipline #selfimprovement #mindset #richinlife",
+  "tags": [
+   "motivation",
+   "discipline",
+   "self improvement",
+   "mindset"
+  ]
+ },
+ "sign_lines": [
+  "Follow for more.",
+  "Now move."
+ ]
+}

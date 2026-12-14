@@ -1,0 +1,69 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.16,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "LANDED\nAT THREE.",
+   "say": "You landed here at three."
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Not a word",
+    "of English."
+   ],
+   "say": "Couldn't speak a word of English. No friends."
+  },
+  {
+   "type": "picture",
+   "pic": "road",
+   "text": "NOBODY\nEXPLAINED",
+   "say": "Nobody explaining how any of it works."
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "So you learnt."
+   ],
+   "say": "So you learnt. Then you learnt money the same way."
+  },
+  {
+   "type": "punch",
+   "text": "£15K\nIN DEBT.",
+   "say": "Fifteen grand in debt."
+  },
+  {
+   "type": "toggles",
+   "off": "Excuses",
+   "on": "Two jobs",
+   "say": "Two jobs. Sixty hours a week."
+  },
+  {
+   "type": "picture",
+   "pic": "stairs",
+   "text": "EVERY\nPENNY",
+   "say": "You paid off every penny."
+  },
+  {
+   "type": "punch",
+   "text": "YOU\nBUILT IT.",
+   "say": "Nobody handed you this. You built it."
+  }
+ ],
+ "post": {
+  "title": "Nobody handed you this #shorts",
+  "caption": "Started with nothing. Built it anyway. Follow for more. 👇\n#motivation #discipline #selfimprovement #mindset #richinlife",
+  "tags": [
+   "motivation",
+   "discipline",
+   "self improvement",
+   "mindset"
+  ]
+ },
+ "sign_lines": [
+  "Follow for more.",
+  "Now move."
+ ]
+}
