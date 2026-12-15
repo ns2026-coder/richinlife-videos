@@ -6,6 +6,7 @@ with the spoken sign-off appended and the music bed underneath, optionally sped 
 usage: python3 voiced.py spec.json voice.mp3 signoff.mp3 out_dir
        python3 voiced.py spec.json - - out_dir   (SHORT: text + music only; each scene needs "seconds", no "say")
 spec: {"scenes": [{"type": "paper"|"punch"|"toggles"|"clock"|"picture" (pic: arms|summit|stairs|road, text: "LINE\\nLINE"), "say": "...", <make.py fields>}, ...],
+       "tracks" = split track (left: "Plan loop", right: "One done"; keep labels under ~11 characters)
        "disclaimer": ""   (optional; "" hides the bottom line for life/motivation videos),
        "music": 0.16      (optional; music volume under the voice)}
 Each scene's "say" is the voice text for it; scene lengths come from pauses in the voice.
@@ -107,6 +108,41 @@ def scene_picture(pic, text, dur):
     return draw, dur
 
 
+def scene_tracks(dur, left="Plan loop", right="One done"):
+    """Split track (idea: ChatGPT, 14 Dec 2026): the left dot keeps looping back to the start, the right one only moves forward."""
+    W, H = make.W, make.H
+    f = ImageFont.truetype(make.SANS, 52)
+    RED, GREEN, GREY = (214, 69, 61), (52, 199, 89), (70, 70, 74)
+    top, bot = H // 2 - 300, H // 2 + 300
+    def draw(i, t):
+        S = 2
+        img = Image.new("RGB", (W * S, H * S), (8, 8, 8))
+        d = ImageDraw.Draw(img)
+        lx, rx, r = W * S * 0.28, W * S * 0.72, 120 * S
+        y0, y1 = (top + 110) * S, bot * S
+        d.rounded_rectangle([lx - r, y0, lx + r, y1], radius=r, outline=GREY, width=22 * S)
+        d.line([rx, y0, rx, y1], fill=GREY, width=22 * S)
+        # left: round and round, about one lap a second
+        a = t * 2 * math.pi * 0.9
+        sx, sy = math.cos(a), math.sin(a)
+        straight = (y1 - y0) / 2 - r
+        cx, cy = lx + (r - 11 * S) * sx, (y0 + y1) / 2 + (r - 11 * S) * sy + straight * max(-1, min(1, sy * 1.6))
+        d.ellipse([cx - 34 * S, cy - 34 * S, cx + 34 * S, cy + 34 * S], fill=RED)
+        # right: one push, bottom to top, and it stays there
+        p = make.ease((t - 0.5) / max(dur - 1.2, 0.4))
+        ry = y1 - (y1 - y0) * p
+        d.line([rx, y1, rx, ry], fill=GREEN, width=22 * S)
+        d.ellipse([rx - 34 * S, ry - 34 * S, rx + 34 * S, ry + 34 * S], fill=GREEN)
+        if p > 0.98:
+            d.line([(rx - 17 * S, ry), (rx - 4 * S, ry + 14 * S), (rx + 18 * S, ry - 13 * S)], fill=(255, 255, 255), width=8 * S, joint="curve")
+        img = img.resize((W, H), Image.LANCZOS)
+        dr = ImageDraw.Draw(img)
+        for x, lab in ((W * 0.28, left), (W * 0.72, right)):
+            dr.text((x - dr.textlength(lab, font=f) / 2, top - 40), lab, font=f, fill=(225, 225, 225))
+        return img
+    return draw, dur
+
+
 SQUARE = False   # spec "frame": "square" -> square panel in the middle, black above and below (like Norman's reference clip)
 WHIP = 0.14      # seconds of sideways motion blur at the end of each scene
 
@@ -170,6 +206,8 @@ def build(spec, cuts):
             scenes.append(make.scene_toggles(dur, s.get("off", "Motivation"), s.get("on", "Discipline")))
         elif k == "clock":
             scenes.append(make.scene_clock(dur, s.get("text", "If not now, when?")))
+        elif k == "tracks":
+            scenes.append(scene_tracks(dur, s.get("left", "Plan loop"), s.get("right", "One done")))
         elif k == "picture":
             scenes.append(scene_picture(s.get("pic", "arms"), s.get("text", ""), dur))
         else:

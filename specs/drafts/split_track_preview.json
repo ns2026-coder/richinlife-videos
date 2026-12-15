@@ -1,0 +1,56 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "STOP\nPLANNING IT.",
+   "seconds": 1.6
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Another plan",
+    "won't count."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "tracks",
+   "left": "Plan loop",
+   "right": "One done",
+   "seconds": 3.2
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Get one thing finished",
+    "before the day ends."
+   ],
+   "seconds": 2.6
+  },
+  {
+   "type": "punch",
+   "text": "ONE.\nDONE.",
+   "seconds": 1.5
+  },
+  {
+   "type": "clock",
+   "text": "Which one?",
+   "seconds": 2.1
+  }
+ ],
+ "post": {
+  "title": "Another plan won't count #shorts",
+  "tiktok_title": "Another plan won't count",
+  "caption": "Get one thing finished before the day ends.\nWhich one? 👇\n#motivation #discipline #mindset #richinlife",
+  "first_comment": "Which one?",
+  "tags": [
+   "motivation",
+   "discipline",
+   "mindset",
+   "self improvement"
+  ]
+ }
+}

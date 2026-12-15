@@ -1,0 +1,70 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "paper",
+   "lines": [
+    "Tomorrow is decided",
+    "tonight."
+   ],
+   "seconds": 2.1
+  },
+  {
+   "type": "toggles",
+   "off": "Scroll",
+   "on": "Lights out",
+   "seconds": 2.1
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Kit by the door.",
+    "Alarm across the room."
+   ],
+   "seconds": 2.7
+  },
+  {
+   "type": "punch",
+   "text": "NO DECISIONS\nAT 6AM.",
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "You set it up.",
+    "Now you just move."
+   ],
+   "seconds": 2.4
+  },
+  {
+   "type": "picture",
+   "pic": "arms",
+   "text": "READY\nBEFORE BED",
+   "seconds": 2.0
+  },
+  {
+   "type": "punch",
+   "text": "SORT IT\nTONIGHT.",
+   "seconds": 1.6
+  },
+  {
+   "type": "clock",
+   "text": "What time are you up?",
+   "seconds": 2.2
+  }
+ ],
+ "post": {
+  "title": "Tomorrow is decided tonight #shorts",
+  "tiktok_title": "Tomorrow is decided tonight",
+  "caption": "Kit by the door. Alarm across the room. No decisions at 6am.\nWhat time are you up? 👇\n#motivation #discipline #mindset #richinlife",
+  "first_comment": "What time are you up?",
+  "tags": [
+   "motivation",
+   "discipline",
+   "mindset",
+   "self improvement"
+  ]
+ }
+}

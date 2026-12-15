@@ -1,0 +1,71 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "paper",
+   "lines": [
+    "£120 a month.",
+    "You call it",
+    "spare change."
+   ],
+   "seconds": 2.8
+  },
+  {
+   "type": "punch",
+   "text": "£1,440\nA YEAR.",
+   "seconds": 1.9
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Still feel spare?"
+   ],
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Payday comes.",
+    "Move it first."
+   ],
+   "seconds": 2.4
+  },
+  {
+   "type": "toggles",
+   "off": "What's left",
+   "on": "Goes first",
+   "seconds": 2.2
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Any amount works.",
+    "Pick yours."
+   ],
+   "seconds": 2.4
+  },
+  {
+   "type": "clock",
+   "text": "Where does yours go?",
+   "seconds": 2.2
+  },
+  {
+   "type": "outro",
+   "seconds": 2.6
+  }
+ ],
+ "post": {
+  "title": "£120 a month isn't spare change #shorts",
+  "tiktok_title": "£120 a month isn't spare change. It's £1,440 a year",
+  "caption": "£120 a month is £1,440 a year. Illustrative.\nWhere does yours go? 👇\nNot financial advice.\n#ukmoney #budgeting #moneytips #richinlife",
+  "first_comment": "Where does yours go?",
+  "tags": [
+   "uk money",
+   "budgeting",
+   "payday",
+   "money tips"
+  ]
+ }
+}

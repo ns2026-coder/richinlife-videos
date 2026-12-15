@@ -1,0 +1,76 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "paper",
+   "lines": [
+    "Same goal",
+    "as last year."
+   ],
+   "seconds": 1.9
+  },
+  {
+   "type": "punch",
+   "text": "AND THE YEAR\nBEFORE.",
+   "seconds": 1.7
+  },
+  {
+   "type": "picture",
+   "pic": "road",
+   "text": "SAME\nROAD",
+   "seconds": 1.9
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "The goal",
+    "isn't the problem."
+   ],
+   "seconds": 2.1
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "You keep",
+    "stopping."
+   ],
+   "seconds": 1.8
+  },
+  {
+   "type": "toggles",
+   "off": "Restart",
+   "on": "Continue",
+   "seconds": 2.0
+  },
+  {
+   "type": "picture",
+   "pic": "stairs",
+   "text": "DON'T\nSTOP",
+   "seconds": 2.0
+  },
+  {
+   "type": "punch",
+   "text": "THIS TIME,\nFINISH.",
+   "seconds": 1.7
+  },
+  {
+   "type": "clock",
+   "text": "Which goal?",
+   "seconds": 2.1
+  }
+ ],
+ "post": {
+  "title": "Same goal as last year? #shorts",
+  "tiktok_title": "Same goal as last year? Finish it this time",
+  "caption": "The goal isn't the problem. You keep stopping.\nWhich goal? 👇\n#motivation #discipline #mindset #richinlife",
+  "first_comment": "Which goal?",
+  "tags": [
+   "motivation",
+   "discipline",
+   "mindset",
+   "self improvement"
+  ]
+ }
+}
