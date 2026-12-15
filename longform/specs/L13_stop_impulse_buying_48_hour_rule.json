@@ -1,0 +1,171 @@
+{
+ "slug": "L13_stop_impulse_buying_48_hour_rule",
+ "title": "How to stop impulse buying: the 48-hour rule (UK)",
+ "disclaimer": "General education only. Example figures are illustrative. Not financial advice.",
+ "beats": [
+  {
+   "say": "Fifteen pounds a week on things you never planned to buy. Doesn't sound like much, does it? Over a year, that's seven hundred and eighty pounds.",
+   "tag": "[curious]",
+   "card": {
+    "kind": "number",
+    "value": "£780",
+    "label": "Illustrative: £15 a week for a year",
+    "c": "red"
+   }
+  },
+  {
+   "say": "Today, one simple rule that stops impulse buying, without banning the things you actually love.",
+   "tag": "[excited]",
+   "card": {
+    "kind": "title",
+    "text": "The 48-hour rule",
+    "sub": "Stop impulse buying, keep the fun"
+   }
+  },
+  {
+   "say": "But first, be honest. Where do you slip up most? Online, in the supermarket, or in the sales? Tell me in the comments.",
+   "tag": "",
+   "card": {
+    "kind": "question",
+    "text": "Where do you slip up?",
+    "options": [
+     "Online",
+     "Supermarket",
+     "Sales"
+    ]
+   }
+  },
+  {
+   "say": "Let's get one thing straight. You're not weak. Shops are built for this. Countdown timers. Only two left. Free delivery if you spend a bit more.",
+   "tag": "[warm]",
+   "card": {
+    "kind": "list",
+    "title": "How shops hurry you",
+    "items": [
+     "Countdown timers",
+     "Only 2 left in stock",
+     "Spend more for free delivery"
+    ]
+   }
+  },
+  {
+   "say": "They all do the same job. They rush you, so you buy before you think. So the fix is simple. Slow it down.",
+   "tag": "",
+   "card": {
+    "kind": "big",
+    "text": "They rush you. Slow it down.",
+    "c": "yellow"
+   }
+  },
+  {
+   "say": "Here's the rule. If it isn't essential, and you didn't plan it, wait forty eight hours. No arguing with yourself. You're not saying no. You're saying not yet.",
+   "tag": "[upbeat]",
+   "card": {
+    "kind": "big",
+    "text": "Not planned? Wait 48 hours.",
+    "sub": "Not no. Just not yet.",
+    "c": "green"
+   }
+  },
+  {
+   "say": "Step one. Write it down. Keep a wish list on your phone, with the item, the price, and today's date. Then close the tab.",
+   "tag": "",
+   "card": {
+    "kind": "big",
+    "text": "Step 1: Write it down",
+    "sub": "Item, price, date. Then close the tab.",
+    "c": "green"
+   }
+  },
+  {
+   "say": "Step two. Turn the price into hours. Say you take home twelve pounds an hour, and the trainers are ninety six pounds. That's eight hours of your life. Still want them?",
+   "tag": "[curious]",
+   "card": {
+    "kind": "number",
+    "value": "8 hours",
+    "label": "Illustrative: £96 trainers at £12 an hour take-home",
+    "c": "yellow"
+   }
+  },
+  {
+   "say": "Step three. Make buying harder. Delete your saved card details. Turn off shopping notifications. Unsubscribe from the sale emails.",
+   "tag": "",
+   "card": {
+    "kind": "list",
+    "title": "Step 3: Make buying harder",
+    "items": [
+     "Delete saved card details",
+     "Turn off shopping alerts",
+     "Unsubscribe from sale emails"
+    ]
+   }
+  },
+  {
+   "say": "Step four. Give yourself fun money. A set amount each month, that you can spend on anything, with zero guilt. A plan with no fun in it never lasts.",
+   "tag": "[warm]",
+   "card": {
+    "kind": "big",
+    "text": "Step 4: Plan some fun money",
+    "sub": "A set amount, zero guilt",
+    "c": "green"
+   }
+  },
+  {
+   "say": "Then, after forty eight hours, go back to the list. If you still want it, and you can afford it, buy it and enjoy it. If you forgot about it, you never really wanted it.",
+   "tag": "[dramatic pause]",
+   "card": {
+    "kind": "versus",
+    "a": [
+     "Forgot it?",
+     "Skip it"
+    ],
+    "b": [
+     "Still want it?",
+     "Buy it"
+    ]
+   }
+  },
+  {
+   "say": "And here's the best bit. When you skip something, move that money to savings the same day. Skip that fifteen pounds a week for five years, and that's three thousand nine hundred pounds, before any interest.",
+   "tag": "[excited]",
+   "card": {
+    "kind": "number",
+    "value": "£3,900",
+    "label": "Illustrative: £15 a week for 5 years, no interest",
+    "c": "green"
+   }
+  },
+  {
+   "say": "One more thing. If spending feels out of control, or you're borrowing to cover it, you're not alone. MoneyHelper is free, and can point you to the right support.",
+   "tag": "",
+   "card": {
+    "kind": "big",
+    "text": "Feeling out of control?",
+    "sub": "MoneyHelper: free, impartial help",
+    "c": "white"
+   }
+  },
+  {
+   "say": "Remember. A bargain you didn't need isn't a saving. It's just spending with a red sticker on it.",
+   "tag": "[dramatic pause]",
+   "card": {
+    "kind": "big",
+    "text": "Didn't need it? Not a bargain.",
+    "c": "yellow"
+   }
+  },
+  {
+   "say": "So, what's the last thing you bought and never used? Clothes, a gadget, or something for the kitchen? Tell me in the comments.",
+   "tag": "[curious]",
+   "card": {
+    "kind": "question",
+    "text": "Bought it, never used it?",
+    "options": [
+     "Clothes",
+     "Gadget",
+     "Kitchen"
+    ]
+   }
+  }
+ ]
+}

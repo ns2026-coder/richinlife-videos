@@ -13,7 +13,7 @@ card kinds:
   {"kind": "versus", "a": ["label", "value"], "b": ["label", "value"]}
   {"kind": "question", "text": "...", "options": ["A", "B"]}
 The spoken sign-off (assets/signoff_owen.mp3) and an end card are added after the last beat.
-Beat lengths come from the voice: characters split proportionally, snapped to nearby pauses.
+Beat lengths come from the voice: best fit of beat lengths to the pauses in the voice (see align).
 Output: out_dir/final.mp4 (loudness-normalised to -14 LUFS) and out_dir/thumb.jpg.
 """
 import json, os, re, subprocess, sys
@@ -207,6 +207,27 @@ def render_chunk(args):
     return out
 
 
+def align(says, pauses, L):
+    """Pick the pause where each beat starts: best overall fit of beat lengths (characters + sentence pauses), preferring longer pauses."""
+    w = [len(s) + 5 * len(re.findall(r"[.?!]", s)) for s in says]
+    ex = [x / sum(w) * L for x in w]
+    n = len(says)
+    if len(pauses) < n - 1:
+        return [round(sum(ex[:i]), 2) for i in range(n)]
+    cost = lambda i, d: (d - ex[i]) ** 2 / ex[i]
+    best = {-1: (0.0, [])}  # last pause used -> (cost, pauses chosen)
+    for i in range(n - 1):
+        nxt = {}
+        for j, (m, plen) in enumerate(pauses):
+            c = [(v + cost(i, m - (pauses[k][0] if k >= 0 else 0)) - 2 * plen, ch) for k, (v, ch) in best.items() if k < j]
+            if c:
+                v, ch = min(c)
+                nxt[j] = (v, ch + [j])
+        best = nxt
+    _, ch = min((v + cost(n - 1, L - pauses[k][0]), ch) for k, (v, ch) in best.items())
+    return [0.0] + [round(pauses[j][0], 2) for j in ch]
+
+
 def timings(spec, voice, out):
     says = [b["say"] for b in spec["beats"]]
     so = os.path.join(os.path.dirname(HERE), "assets", "signoff_owen.mp3")
@@ -230,12 +251,7 @@ def timings(spec, voice, out):
     log = subprocess.run(["ffmpeg", "-i", tr, "-af", "silencedetect=noise=-35dB:d=0.2", "-f", "null", "-"], capture_output=True, text=True).stderr
     st = [float(x) for x in re.findall(r"silence_start: ([\d.]+)", log)]
     en = [float(x) for x in re.findall(r"silence_end: ([\d.]+)", log)]
-    mids = [(p + q) / 2 for p, q in zip(st, en)]
-    tot = sum(map(len, says)); cum = 0; cuts = [0.0]
-    for s in says[:-1]:
-        cum += len(s); g = cum / tot * L
-        m = min(mids, key=lambda x: abs(x - g)) if mids else g
-        cuts.append(round(max(m if abs(m - g) < 2.5 else g, cuts[-1] + 1.5), 2))
+    cuts = align(says, [((p + q) / 2, q - p) for p, q in zip(st, en)], L)
     return full, cuts + [round(L, 2), round(max(total, L + 4), 2)]
 
 
