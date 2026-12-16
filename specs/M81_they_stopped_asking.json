@@ -1,0 +1,82 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "paper",
+   "lines": [
+    "They stopped",
+    "asking."
+   ],
+   "seconds": 1.9
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "The gym. The course.",
+    "The business."
+   ],
+   "seconds": 2.6
+  },
+  {
+   "type": "punch",
+   "text": "YOU TOLD\nEVERYONE.",
+   "seconds": 1.7
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Then you",
+    "went quiet."
+   ],
+   "seconds": 1.9
+  },
+  {
+   "type": "picture",
+   "pic": "stairs",
+   "text": "NO MORE\nTALK",
+   "seconds": 2.0
+  },
+  {
+   "type": "toggles",
+   "off": "Announce",
+   "on": "Finish",
+   "seconds": 2.1
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Don't explain it.",
+    "Finish it."
+   ],
+   "seconds": 2.2
+  },
+  {
+   "type": "picture",
+   "pic": "wide",
+   "text": "LET THEM\nASK AGAIN",
+   "seconds": 2.1
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "What did",
+    "you promise?"
+   ],
+   "seconds": 2.1
+  }
+ ],
+ "post": {
+  "title": "They stopped asking how it's going #shorts",
+  "tiktok_title": "They stopped asking how it's going. Finish it",
+  "caption": "You told everyone. Then you went quiet. Don't explain it. Finish it.\nWhat did you promise? 👇\n#motivation #discipline #mindset #richinlife",
+  "first_comment": "What did you promise?",
+  "tags": [
+   "motivation",
+   "discipline",
+   "mindset",
+   "self improvement"
+  ]
+ }
+}

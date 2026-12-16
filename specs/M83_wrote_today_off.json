@@ -1,0 +1,77 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "paper",
+   "lines": [
+    "You wrote",
+    "today off."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "punch",
+   "text": "IT'S NOT\nOVER.",
+   "seconds": 1.6
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "One bad morning.",
+    "You binned the lot."
+   ],
+   "seconds": 2.6
+  },
+  {
+   "type": "toggles",
+   "off": "Write it off",
+   "on": "Win it back",
+   "seconds": 2.1
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "One page.",
+    "One set.",
+    "One email."
+   ],
+   "seconds": 2.6
+  },
+  {
+   "type": "picture",
+   "pic": "stairs",
+   "text": "ONE\nCOUNTS",
+   "seconds": 1.9
+  },
+  {
+   "type": "punch",
+   "text": "WIN THE\nLAST HOUR.",
+   "seconds": 1.8
+  },
+  {
+   "type": "picture",
+   "pic": "arms",
+   "text": "STILL\nYOURS",
+   "seconds": 1.9
+  },
+  {
+   "type": "clock",
+   "text": "Page, set or email?",
+   "seconds": 2.3
+  }
+ ],
+ "post": {
+  "title": "You wrote today off. It's not over #shorts",
+  "tiktok_title": "You wrote today off. It's not over",
+  "caption": "One bad morning and you binned the lot. Win the last hour.\nPage, set or email? 👇\n#motivation #discipline #mindset #richinlife",
+  "first_comment": "Page, set or email?",
+  "tags": [
+   "motivation",
+   "discipline",
+   "mindset",
+   "self improvement"
+  ]
+ }
+}

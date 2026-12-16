@@ -1,0 +1,76 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "paper",
+   "lines": [
+    "January didn't",
+    "make you skint."
+   ],
+   "seconds": 2.4
+  },
+  {
+   "type": "punch",
+   "text": "DECEMBER\nDID.",
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Same shock.",
+    "Every year."
+   ],
+   "seconds": 2.3
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Add up what",
+    "December cost."
+   ],
+   "seconds": 2.6
+  },
+  {
+   "type": "punch",
+   "text": "SPLIT IT\nBY 12.",
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Put that away",
+    "every month."
+   ],
+   "seconds": 2.5
+  },
+  {
+   "type": "toggles",
+   "off": "Shock",
+   "on": "Sorted",
+   "seconds": 2.2
+  },
+  {
+   "type": "clock",
+   "text": "Skint or sorted?",
+   "seconds": 2.2
+  },
+  {
+   "type": "outro",
+   "seconds": 2.6
+  }
+ ],
+ "post": {
+  "title": "January didn't make you skint #shorts",
+  "tiktok_title": "January didn't make you skint. December did",
+  "caption": "Add up what December cost. Split it by 12. Put that away every month.\nSkint or sorted? 👇\nNot financial advice.\n#ukmoney #budgeting #moneytips #richinlife",
+  "first_comment": "Skint or sorted?",
+  "tags": [
+   "uk money",
+   "budgeting",
+   "january",
+   "money tips"
+  ]
+ }
+}

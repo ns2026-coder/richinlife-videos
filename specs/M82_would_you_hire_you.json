@@ -1,0 +1,78 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "WOULD YOU\nHIRE YOU?",
+   "seconds": 2.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Late. Distracted.",
+    "Always a reason."
+   ],
+   "seconds": 2.4
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "You'd sack them",
+    "in a week."
+   ],
+   "seconds": 2.1
+  },
+  {
+   "type": "punch",
+   "text": "SO WHY\nKEEP YOU?",
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "You accept it",
+    "because it's you."
+   ],
+   "seconds": 2.3
+  },
+  {
+   "type": "toggles",
+   "off": "Excuses",
+   "on": "Standards",
+   "seconds": 2.1
+  },
+  {
+   "type": "picture",
+   "pic": "arms",
+   "text": "RAISE\nTHE BAR",
+   "seconds": 2.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Work like you'd",
+    "want them to."
+   ],
+   "seconds": 2.2
+  },
+  {
+   "type": "clock",
+   "text": "Hire or fire?",
+   "seconds": 2.2
+  }
+ ],
+ "post": {
+  "title": "Would you hire you? #shorts",
+  "tiktok_title": "Would you hire you? Be honest",
+  "caption": "Late. Distracted. Always a reason. You'd sack them in a week.\nHire or fire? 👇\n#motivation #discipline #mindset #richinlife",
+  "first_comment": "Hire or fire?",
+  "tags": [
+   "motivation",
+   "discipline",
+   "mindset",
+   "self improvement"
+  ]
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "NEW YEAR.\nSAME YOU.",
+   "seconds": 1.9
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "The date changes.",
+    "You don't."
+   ],
+   "seconds": 2.1
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Midnight never",
+    "fixed anybody."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "picture",
+   "pic": "road",
+   "text": "SAME\nHABITS",
+   "seconds": 1.9
+  },
+  {
+   "type": "punch",
+   "text": "SAME\nRESULTS.",
+   "seconds": 1.6
+  },
+  {
+   "type": "toggles",
+   "off": "New diary",
+   "on": "New habit",
+   "seconds": 2.1
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Change one thing.",
+    "Do it every day."
+   ],
+   "seconds": 2.2
+  },
+  {
+   "type": "picture",
+   "pic": "summit",
+   "text": "THEN IT'S\nA NEW YEAR",
+   "seconds": 2.1
+  },
+  {
+   "type": "clock",
+   "text": "Which habit goes?",
+   "seconds": 2.2
+  }
+ ],
+ "post": {
+  "title": "New year. Same you #shorts",
+  "tiktok_title": "New year, same you. Unless you change one thing",
+  "caption": "The date changes. You don't. Change one thing and do it every day.\nWhich habit goes? 👇\n#motivation #discipline #mindset #richinlife",
+  "first_comment": "Which habit goes?",
+  "tags": [
+   "motivation",
+   "discipline",
+   "mindset",
+   "self improvement"
+  ]
+ }
+}
