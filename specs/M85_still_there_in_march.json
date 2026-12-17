@@ -1,0 +1,74 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "GYM'S FULL\nIN JANUARY.",
+   "seconds": 1.9
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Quiet by",
+    "February."
+   ],
+   "seconds": 1.9
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Same people.",
+    "Same promise."
+   ],
+   "seconds": 2.1
+  },
+  {
+   "type": "picture",
+   "pic": "road",
+   "text": "WHO'S\nLEFT?",
+   "seconds": 1.9
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "The ones who came",
+    "on the boring days."
+   ],
+   "seconds": 2.3
+  },
+  {
+   "type": "toggles",
+   "off": "January",
+   "on": "All year",
+   "seconds": 2.1
+  },
+  {
+   "type": "picture",
+   "pic": "wide",
+   "text": "BE ONE\nOF THEM",
+   "seconds": 2.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Still there",
+    "in March?"
+   ],
+   "seconds": 2.2
+  }
+ ],
+ "post": {
+  "title": "Full in January. Quiet by February #shorts",
+  "tiktok_title": "Gym's full in January. Quiet by February. Which one are you?",
+  "caption": "Anyone can do January. Be there on the boring days.\nStill there in March? 👇\n#motivation #discipline #mindset #richinlife",
+  "first_comment": "Still there in March?",
+  "tags": [
+   "motivation",
+   "discipline",
+   "mindset",
+   "self improvement"
+  ]
+ }
+}

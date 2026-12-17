@@ -1,0 +1,70 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "paper",
+   "lines": [
+    "Take out",
+    "the excuses."
+   ],
+   "seconds": 1.9
+  },
+  {
+   "type": "punch",
+   "text": "WHAT'S LEFT\nOF 2026?",
+   "seconds": 2.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "The gym you paid for.",
+    "The idea in your notes."
+   ],
+   "seconds": 2.5
+  },
+  {
+   "type": "punch",
+   "text": "BE HONEST.",
+   "seconds": 1.6
+  },
+  {
+   "type": "toggles",
+   "off": "The story",
+   "on": "The truth",
+   "seconds": 2.1
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "One honest answer",
+    "beats ten promises."
+   ],
+   "seconds": 2.3
+  },
+  {
+   "type": "picture",
+   "pic": "stairs",
+   "text": "THEN\nMOVE",
+   "seconds": 2.0
+  },
+  {
+   "type": "clock",
+   "text": "What got done?",
+   "seconds": 2.2
+  }
+ ],
+ "post": {
+  "title": "Take out the excuses. What's left? #shorts",
+  "tiktok_title": "Take out the excuses. What's left of your year?",
+  "caption": "The gym you paid for. The idea still in your notes. One honest answer beats ten promises.\nWhat got done? 👇\n#motivation #discipline #mindset #richinlife",
+  "first_comment": "What got done?",
+  "tags": [
+   "motivation",
+   "discipline",
+   "mindset",
+   "self improvement"
+  ]
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "paper",
+   "lines": [
+    "You know your",
+    "screen time."
+   ],
+   "seconds": 2.1
+  },
+  {
+   "type": "punch",
+   "text": "NOT WHAT\nYOU OWE.",
+   "seconds": 2.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Before midnight,",
+    "write two numbers."
+   ],
+   "seconds": 2.4
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "1. What you owe.",
+    "2. What you've got."
+   ],
+   "seconds": 2.8,
+   "per_word": 0.19
+  },
+  {
+   "type": "toggles",
+   "off": "Avoid it",
+   "on": "Face it",
+   "seconds": 2.2
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "No shame. No guessing.",
+    "That's the start line."
+   ],
+   "seconds": 2.6,
+   "per_word": 0.19
+  },
+  {
+   "type": "punch",
+   "text": "NOW BEAT\nTHEM.",
+   "seconds": 1.8
+  },
+  {
+   "type": "clock",
+   "text": "Which one scares you?",
+   "seconds": 2.2
+  },
+  {
+   "type": "outro",
+   "seconds": 2.6
+  }
+ ],
+ "post": {
+  "title": "Two numbers to write before midnight #shorts",
+  "tiktok_title": "You know your screen time. Not what you owe",
+  "caption": "Two numbers before midnight: what you owe and what you've got. That's the start line.\nWhich one scares you? 👇\nNot financial advice.\n#ukmoney #budgeting #moneytips #richinlife",
+  "first_comment": "Which one scares you?",
+  "tags": [
+   "uk money",
+   "money tips",
+   "budgeting",
+   "new year"
+  ]
+ }
+}

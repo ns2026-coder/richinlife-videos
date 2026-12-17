@@ -1,0 +1,73 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "SOMEONE'S\nCOPYING YOU.",
+   "seconds": 1.9
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "A little brother.",
+    "A kid. A mate."
+   ],
+   "seconds": 2.4
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "They don't hear",
+    "your advice."
+   ],
+   "seconds": 2.2
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "They watch",
+    "what you do."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "toggles",
+   "off": "Tell them",
+   "on": "Show them",
+   "seconds": 2.1
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Quit, and they",
+    "learn quitting."
+   ],
+   "seconds": 2.3
+  },
+  {
+   "type": "picture",
+   "pic": "arms",
+   "text": "BE THE\nPROOF",
+   "seconds": 2.0
+  },
+  {
+   "type": "clock",
+   "text": "Who's watching you?",
+   "seconds": 2.2
+  }
+ ],
+ "post": {
+  "title": "Someone's copying you #shorts",
+  "tiktok_title": "Someone's copying you. What are you showing them?",
+  "caption": "They don't hear your advice. They watch what you do.\nWho's watching you? 👇\n#motivation #discipline #mindset #richinlife",
+  "first_comment": "Who's watching you?",
+  "tags": [
+   "motivation",
+   "discipline",
+   "mindset",
+   "self improvement"
+  ]
+ }
+}

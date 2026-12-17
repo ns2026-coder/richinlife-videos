@@ -1,0 +1,79 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "paper",
+   "lines": [
+    "This year tried",
+    "to break you."
+   ],
+   "seconds": 2.1
+  },
+  {
+   "type": "punch",
+   "text": "IT DIDN'T.",
+   "seconds": 1.6
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Bad news. Skint weeks.",
+    "You carried on."
+   ],
+   "seconds": 2.4
+  },
+  {
+   "type": "picture",
+   "pic": "summit",
+   "text": "STILL\nSTANDING",
+   "seconds": 2.0
+  },
+  {
+   "type": "punch",
+   "text": "YOU DIDN'T\nQUIT THEN.",
+   "seconds": 1.9
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Don't start",
+    "now."
+   ],
+   "seconds": 1.9
+  },
+  {
+   "type": "toggles",
+   "off": "Nearly",
+   "on": "Not once",
+   "seconds": 2.1
+  },
+  {
+   "type": "picture",
+   "pic": "arms",
+   "text": "ALL IN\nAGAIN",
+   "seconds": 2.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "What got you",
+    "through?"
+   ],
+   "seconds": 2.1
+  }
+ ],
+ "post": {
+  "title": "You didn't quit then. Don't start now #shorts",
+  "tiktok_title": "This year tried to break you. It didn't",
+  "caption": "Bad news. Skint weeks. You carried on. You didn't quit then. Don't start now.\nWhat got you through? 👇\n#motivation #discipline #mindset #richinlife",
+  "first_comment": "What got you through?",
+  "tags": [
+   "motivation",
+   "discipline",
+   "mindset",
+   "self improvement"
+  ]
+ }
+}

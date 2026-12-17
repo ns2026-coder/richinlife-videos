@@ -1,0 +1,73 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "paper",
+   "lines": [
+    "Paid early",
+    "before Christmas?"
+   ],
+   "seconds": 2.4
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Check your",
+    "actual payday."
+   ],
+   "seconds": 3.0
+  },
+  {
+   "type": "punch",
+   "text": "MORE DAYS?\nMAKE A PLAN.",
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Bills first.",
+    "Divide the rest",
+    "by days."
+   ],
+   "seconds": 2.6,
+   "per_word": 0.2
+  },
+  {
+   "type": "toggles",
+   "off": "Spend now",
+   "on": "Stretch it",
+   "seconds": 2.2
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Your payday.",
+    "Your plan."
+   ],
+   "seconds": 2.2
+  },
+  {
+   "type": "clock",
+   "text": "Days till payday?",
+   "seconds": 2.2
+  },
+  {
+   "type": "outro",
+   "seconds": 2.6
+  }
+ ],
+ "post": {
+  "title": "Paid early for Christmas? Make it last #shorts",
+  "tiktok_title": "Paid early for Christmas? Make it last",
+  "caption": "Paid early before Christmas? Check your next payday. Set aside bills due before then. Divide what's left by the number of days it needs to last.\nHow many days till your payday? 👇\nNot financial advice.\n#ukmoney #budgeting #moneytips #richinlife",
+  "first_comment": "How many days till your payday?",
+  "tags": [
+   "uk money",
+   "budgeting",
+   "payday",
+   "money tips"
+  ]
+ }
+}
