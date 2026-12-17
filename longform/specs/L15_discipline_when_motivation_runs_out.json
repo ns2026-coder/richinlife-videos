@@ -1,0 +1,176 @@
+{
+ "slug": "L15_discipline_when_motivation_runs_out",
+ "title": "How to stay disciplined when motivation runs out (5 rules)",
+ "disclaimer": "General education only. Example figures are illustrative. Not financial advice.",
+ "beats": [
+  {
+   "say": "Two hours a day on your phone is thirty full days a year. A whole month, gone, and you never decided to spend it.",
+   "tag": "[curious]",
+   "card": {
+    "kind": "number",
+    "value": "30 days",
+    "label": "Illustrative: 2 hours a day on your phone, for a year",
+    "c": "red"
+   }
+  },
+  {
+   "say": "Today, five rules for staying disciplined when the motivation runs out. Because it always runs out.",
+   "tag": "[excited]",
+   "card": {
+    "kind": "title",
+    "text": "Discipline beats motivation",
+    "sub": "5 rules for when you can't be bothered"
+   }
+  },
+  {
+   "say": "Quick one first. When do you usually quit? Day three, week two, or after one bad day? Tell me in the comments.",
+   "tag": "",
+   "card": {
+    "kind": "question",
+    "text": "When do you usually quit?",
+    "options": [
+     "Day 3",
+     "Week 2",
+     "A bad day"
+    ]
+   }
+  },
+  {
+   "say": "Let's be fair to you. You work, you come home tired, and the sofa is right there. You don't need a better personality. You need a plan that works on a bad day.",
+   "tag": "[warm]",
+   "card": {
+    "kind": "big",
+    "text": "Plan for your worst day",
+    "sub": "Anyone can do it on a good one",
+    "c": "yellow"
+   }
+  },
+  {
+   "say": "Rule one. Make it stupidly small. Not an hour at the gym. Ten minutes. Not a whole book. Two pages. Small enough that tired you still says yes.",
+   "tag": "[upbeat]",
+   "card": {
+    "kind": "list",
+    "title": "Rule 1: Make it small",
+    "items": [
+     "10 minutes, not an hour",
+     "2 pages, not a whole book",
+     "Easy enough when you're tired"
+    ]
+   }
+  },
+  {
+   "say": "And small adds up. Ten minutes a day, for a year, is sixty hours. That's more than seven full working days, from a gap you'd normally scroll through.",
+   "tag": "[excited]",
+   "card": {
+    "kind": "number",
+    "value": "60 hours",
+    "label": "Illustrative: 10 minutes a day for a year",
+    "c": "green"
+   }
+  },
+  {
+   "say": "Rule two. Give it a time and a place. Saying I'll do it later means you won't. Try this. After my morning tea, I sit at the table and study. That's a plan.",
+   "tag": "",
+   "card": {
+    "kind": "versus",
+    "a": [
+     "Vague",
+     "Later"
+    ],
+    "b": [
+     "A plan",
+     "After tea"
+    ]
+   }
+  },
+  {
+   "say": "Rule three. Set it up the night before. Gym clothes by the door. Book on the pillow. Phone charging in another room.",
+   "tag": "",
+   "card": {
+    "kind": "list",
+    "title": "Rule 3: Set it up tonight",
+    "items": [
+     "Gym clothes by the door",
+     "Book on the pillow",
+     "Phone in another room"
+    ]
+   }
+  },
+  {
+   "say": "Rule four. Never miss twice. You will miss a day. Everybody does. One missed day is life. Two is the start of a new habit, and it's the wrong one.",
+   "tag": "[dramatic pause]",
+   "card": {
+    "kind": "big",
+    "text": "Rule 4: Never miss twice",
+    "sub": "Miss one day, show up the next",
+    "c": "green"
+   }
+  },
+  {
+   "say": "Rule five. Keep score. Put a calendar on the wall, and cross off every day you do it. Don't track how you felt. Track whether you turned up.",
+   "tag": "[upbeat]",
+   "card": {
+    "kind": "big",
+    "text": "Rule 5: Keep score",
+    "sub": "One cross for every day you turn up",
+    "c": "green"
+   }
+  },
+  {
+   "say": "And this works on money too. Move two pounds a day into savings, and after a year you've got seven hundred and thirty pounds. Same rule. Small, boring, every day.",
+   "tag": "[curious]",
+   "card": {
+    "kind": "number",
+    "value": "£730",
+    "label": "Illustrative: £2 a day for a year, no interest",
+    "c": "green"
+   }
+  },
+  {
+   "say": "One thing though. Rest isn't quitting. Plan a day off, and take it. And if you're worn out all the time, speak to your G P.",
+   "tag": "[warm]",
+   "card": {
+    "kind": "big",
+    "text": "Rest is part of the plan",
+    "sub": "Always worn out? Speak to your GP",
+    "c": "white"
+   },
+   "cap": "One thing though. Rest isn't quitting. Plan a day off, and take it. And if you're worn out all the time, speak to your GP."
+  },
+  {
+   "say": "So here's your job for tonight. Pick one thing. Make it ten minutes. Decide when and where. Then do it tomorrow, whether you feel like it or not.",
+   "tag": "",
+   "card": {
+    "kind": "list",
+    "title": "Your job tonight",
+    "items": [
+     "Pick one thing",
+     "Make it 10 minutes",
+     "Decide when and where"
+    ]
+   }
+  },
+  {
+   "say": "A year from now, you won't remember the days you didn't feel like it. You'll just see what they built.",
+   "tag": "[dramatic pause]",
+   "card": {
+    "kind": "big",
+    "text": "Turn up anyway",
+    "c": "yellow"
+   }
+  },
+  {
+   "say": "So, what's your ten minutes going to be? Fitness, learning, or money? Tell me in the comments, and come back when you've done seven days.",
+   "tag": "[excited]",
+   "card": {
+    "kind": "question",
+    "text": "What's your 10 minutes?",
+    "options": [
+     "Fitness",
+     "Learning",
+     "Money"
+    ]
+   }
+  }
+ ]
+}
