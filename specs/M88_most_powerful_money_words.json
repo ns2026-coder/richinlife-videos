@@ -1,0 +1,23 @@
+{
+ "frame": "square",
+ "music": 0.9,
+ "scenes": [
+  {"type": "punch", "text": "MOST POWERFUL\nMONEY WORDS", "seconds": 2.0},
+  {"type": "paper", "lines": ["Compound interest.", "Money that earns money."], "seconds": 2.4},
+  {"type": "paper", "lines": ["Pay yourself first.", "Save before you spend."], "seconds": 2.4},
+  {"type": "picture", "pic": "stairs", "text": "EMERGENCY\nFUND", "seconds": 1.9},
+  {"type": "paper", "lines": ["Three months of bills.", "Set aside. Untouched."], "seconds": 2.4},
+  {"type": "paper", "lines": ["APR.", "What debt really costs."], "seconds": 2.2},
+  {"type": "paper", "lines": ["Net worth.", "Own minus owe."], "seconds": 2.2},
+  {"type": "toggles", "off": "Spending", "on": "Owning", "seconds": 2.1},
+  {"type": "picture", "pic": "summit", "text": "LEARN THE\nWORDS", "seconds": 1.9},
+  {"type": "clock", "text": "Which one's yours?", "seconds": 2.2}
+ ],
+ "post": {
+  "title": "The most powerful money words right now #shorts",
+  "tiktok_title": "The most powerful money words right now. Which one do you live by?",
+  "caption": "Compound interest. Pay yourself first. Emergency fund. APR. Net worth.\nWhich one's yours? 👇\nFor education only. Not financial advice.\n#money #personalfinance #moneytips #richinlife",
+  "first_comment": "Which money word do you live by?",
+  "tags": ["money", "personal finance", "money tips", "saving"]
+ }
+}
