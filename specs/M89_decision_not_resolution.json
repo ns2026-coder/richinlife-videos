@@ -1,0 +1,71 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "DON'T MAKE\nA RESOLUTION.",
+   "seconds": 2.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Resolutions",
+    "have a way out."
+   ],
+   "seconds": 2.1
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "\"I'll try.\"",
+    "\"We'll see.\""
+   ],
+   "seconds": 2.0
+  },
+  {
+   "type": "picture",
+   "pic": "stairs",
+   "text": "MAKE A\nDECISION",
+   "seconds": 2.0
+  },
+  {
+   "type": "toggles",
+   "off": "Try",
+   "on": "Decide",
+   "seconds": 2.1
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "A decision",
+    "has no back door."
+   ],
+   "seconds": 2.2
+  },
+  {
+   "type": "punch",
+   "text": "YOU'RE IN\nOR YOU'RE NOT.",
+   "seconds": 2.0
+  },
+  {
+   "type": "clock",
+   "text": "Resolution or decision?",
+   "seconds": 2.3
+  }
+ ],
+ "thumb_at": 0.9,
+ "post": {
+  "title": "Don't make a resolution. Make a decision #shorts",
+  "tiktok_title": "Don't make a resolution. Make a decision",
+  "caption": "A resolution has a way out. A decision doesn't.\nResolution or decision? 👇\n#motivation #discipline #mindset #richinlife",
+  "first_comment": "Resolution or decision?",
+  "tags": [
+   "motivation",
+   "discipline",
+   "mindset",
+   "self improvement"
+  ]
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "£240\nA YEAR.",
+   "seconds": 2.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "You forgot you were",
+    "still paying for it."
+   ],
+   "seconds": 2.4,
+   "per_word": 0.2
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "£20 a month × 12.",
+    "Illustrative."
+   ],
+   "seconds": 2.4,
+   "per_word": 0.2
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "The app you",
+    "stopped opening."
+   ],
+   "seconds": 2.2
+  },
+  {
+   "type": "toggles",
+   "off": "Forgot",
+   "on": "Cancelled",
+   "seconds": 2.2
+  },
+  {
+   "type": "punch",
+   "text": "CHECK YOUR\nBANK APP.",
+   "seconds": 2.0
+  },
+  {
+   "type": "clock",
+   "text": "Still subscribed?",
+   "seconds": 2.2
+  },
+  {
+   "type": "outro",
+   "seconds": 2.6
+  }
+ ],
+ "post": {
+  "title": "£240 a year you forgot you were paying #shorts",
+  "tiktok_title": "£240 a year. You forgot you were still paying for it",
+  "caption": "£20 a month on something you stopped using is £240 a year. Illustrative.\nStill subscribed? 👇\nNot financial advice.\n#ukmoney #budgeting #moneytips #richinlife",
+  "first_comment": "Still subscribed?",
+  "tags": [
+   "uk money",
+   "money tips",
+   "budgeting",
+   "new year"
+  ]
+ }
+}

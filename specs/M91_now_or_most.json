@@ -1,0 +1,72 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "WHAT YOU\nWANT NOW.",
+   "seconds": 1.9
+  },
+  {
+   "type": "punch",
+   "text": "WHAT YOU\nWANT MOST.",
+   "seconds": 1.9
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "You can't",
+    "have both tonight."
+   ],
+   "seconds": 2.1
+  },
+  {
+   "type": "picture",
+   "pic": "wide",
+   "text": "PICK\nONE",
+   "seconds": 1.9
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "The sofa wins",
+    "every time you let it."
+   ],
+   "seconds": 2.4
+  },
+  {
+   "type": "toggles",
+   "off": "Now",
+   "on": "Most",
+   "seconds": 2.1
+  },
+  {
+   "type": "picture",
+   "pic": "arms",
+   "text": "NO\nHALF WAY",
+   "seconds": 2.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Now or",
+    "most?"
+   ],
+   "seconds": 2.1
+  }
+ ],
+ "thumb_at": 0.9,
+ "post": {
+  "title": "What you want now or what you want most #shorts",
+  "tiktok_title": "What you want now or what you want most. Pick one",
+  "caption": "You can't have both tonight. Pick one.\nNow or most? 👇\n#motivation #discipline #mindset #richinlife",
+  "first_comment": "Now or most?",
+  "tags": [
+   "motivation",
+   "discipline",
+   "mindset",
+   "self improvement"
+  ]
+ }
+}
