@@ -1,0 +1,71 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "paper",
+   "seconds": 2.4,
+   "lines": [
+    "Your money leaves",
+    "before you see it."
+   ],
+   "per_word": 0.2
+  },
+  {
+   "type": "paper",
+   "seconds": 2.4,
+   "lines": [
+    "Rent. Phone. Gym.",
+    "Streaming. Insurance."
+   ],
+   "per_word": 0.2
+  },
+  {
+   "type": "punch",
+   "seconds": 2.0,
+   "text": "CAN YOU\nNAME THEM ALL?"
+  },
+  {
+   "type": "paper",
+   "seconds": 2.3,
+   "lines": [
+    "If you can't name it,",
+    "you can't cut it."
+   ],
+   "per_word": 0.2
+  },
+  {
+   "type": "toggles",
+   "seconds": 2.2,
+   "off": "Guessing",
+   "on": "Listed"
+  },
+  {
+   "type": "punch",
+   "seconds": 2.0,
+   "text": "LIST THEM\nTODAY."
+  },
+  {
+   "type": "clock",
+   "seconds": 2.2,
+   "text": "How many have you got?"
+  },
+  {
+   "type": "outro",
+   "seconds": 2.6
+  }
+ ],
+ "post": {
+  "title": "Can you name every bill you pay? #shorts",
+  "tiktok_title": "Your money leaves before you see it. Can you name every bill?",
+  "caption": "Open your bank app and list every direct debit. If you can't name it, you can't cut it.\nHow many have you got? 👇\nNot financial advice.\n#ukmoney #budgeting #moneytips #richinlife",
+  "first_comment": "How many have you got?",
+  "tags": [
+   "uk money",
+   "money tips",
+   "budgeting",
+   "direct debits"
+  ]
+ }
+}

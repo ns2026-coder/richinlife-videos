@@ -1,0 +1,72 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "punch",
+   "seconds": 2.13,
+   "text": "EVERY YES\nCOSTS YOU."
+  },
+  {
+   "type": "paper",
+   "seconds": 2.35,
+   "lines": [
+    "Every yes is a no",
+    "to your goal."
+   ],
+   "per_word": 0.2
+  },
+  {
+   "type": "paper",
+   "seconds": 2.46,
+   "lines": [
+    "The extra night out.",
+    "The 'just one'."
+   ],
+   "per_word": 0.2
+  },
+  {
+   "type": "picture",
+   "seconds": 2.24,
+   "pic": "arms",
+   "text": "PROTECT\nTHE GOAL"
+  },
+  {
+   "type": "toggles",
+   "seconds": 2.35,
+   "off": "Yes",
+   "on": "No"
+  },
+  {
+   "type": "paper",
+   "seconds": 2.46,
+   "lines": [
+    "Your goal can't say no.",
+    "You can."
+   ],
+   "per_word": 0.2
+  },
+  {
+   "type": "paper",
+   "seconds": 2.24,
+   "lines": [
+    "Yes or no",
+    "tonight?"
+   ]
+  }
+ ],
+ "thumb_at": 0.9,
+ "post": {
+  "title": "Every yes is a no to your goal #shorts",
+  "tiktok_title": "Every yes is a no to your goal. Say no tonight",
+  "caption": "The extra night out. The 'just one'. Your goal can't say no. You can.\nYes or no tonight? 👇\n#motivation #discipline #mindset #richinlife",
+  "first_comment": "Yes or no tonight?",
+  "tags": [
+   "motivation",
+   "discipline",
+   "mindset",
+   "self improvement"
+  ]
+ }
+}

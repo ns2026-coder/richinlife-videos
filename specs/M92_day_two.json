@@ -1,0 +1,66 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "punch",
+   "seconds": 2.02,
+   "text": "DAY TWO."
+  },
+  {
+   "type": "paper",
+   "seconds": 2.35,
+   "lines": [
+    "Day one was easy.",
+    "Everyone showed up."
+   ]
+  },
+  {
+   "type": "picture",
+   "seconds": 2.24,
+   "pic": "stairs",
+   "text": "DAY TWO\nDECIDES"
+  },
+  {
+   "type": "paper",
+   "seconds": 2.46,
+   "lines": [
+    "No hype today.",
+    "Just the work."
+   ]
+  },
+  {
+   "type": "toggles",
+   "seconds": 2.35,
+   "off": "Quit",
+   "on": "Day two"
+  },
+  {
+   "type": "punch",
+   "seconds": 2.13,
+   "text": "IN FULL.\nOR NOT AT ALL."
+  },
+  {
+   "type": "paper",
+   "seconds": 2.24,
+   "lines": [
+    "Day two",
+    "done?"
+   ]
+  }
+ ],
+ "thumb_at": 0.9,
+ "post": {
+  "title": "Day two decides #shorts",
+  "tiktok_title": "Day one was easy. Day two decides",
+  "caption": "Day one was easy. Everyone showed up. Day two is the test.\nDay two done? 👇\n#motivation #discipline #mindset #richinlife",
+  "first_comment": "Day two done?",
+  "tags": [
+   "motivation",
+   "discipline",
+   "mindset",
+   "self improvement"
+  ]
+ }
+}
