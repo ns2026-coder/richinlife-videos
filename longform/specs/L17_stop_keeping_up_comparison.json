@@ -1,0 +1,165 @@
+{
+ "slug": "L17_stop_keeping_up_comparison",
+ "title": "Stop keeping up: how comparison keeps you broke (UK)",
+ "disclaimer": "General education only. Example figures are illustrative. Not financial advice.",
+ "beats": [
+  {
+   "say": "You're comparing your whole life to someone else's best ten seconds. And it could be costing you thousands.",
+   "tag": "[curious]",
+   "card": {
+    "kind": "big",
+    "text": "Their highlight reel",
+    "sub": "is not their bank balance",
+    "c": "yellow"
+   }
+  },
+  {
+   "say": "Today, we're looking at why keeping up with everyone else keeps you broke, and five ways to stop.",
+   "tag": "[excited]",
+   "card": {
+    "kind": "title",
+    "text": "Stop keeping up",
+    "sub": "How comparison keeps you broke"
+   }
+  },
+  {
+   "say": "Be honest. Have you ever bought something mainly because someone else had it? Yes, no, or not saying? Tell me in the comments.",
+   "tag": "",
+   "card": {
+    "kind": "question",
+    "text": "Bought it because they had it?",
+    "options": [
+     "Yes",
+     "No",
+     "Not saying"
+    ]
+   }
+  },
+  {
+   "say": "Here's the thing. You see the shiny new car. You don't see the finance agreement behind it.",
+   "tag": "[warm]",
+   "card": {
+    "kind": "big",
+    "text": "You see the car",
+    "sub": "Not the finance agreement",
+    "c": "white"
+   }
+  },
+  {
+   "say": "Say a friend's new car costs three hundred and fifty pounds a month, for four years. These figures are illustrative.",
+   "tag": "",
+   "card": {
+    "kind": "number",
+    "value": "£350",
+    "label": "Illustrative: a month, for 4 years",
+    "c": "white"
+   }
+  },
+  {
+   "say": "That's sixteen thousand, eight hundred pounds. For something that's worth a little less every single month.",
+   "tag": "[dramatic pause]",
+   "card": {
+    "kind": "number",
+    "value": "£16,800",
+    "label": "Illustrative: £350 × 48 months",
+    "c": "red"
+   }
+  },
+  {
+   "say": "And it's not just cars. Holidays on a credit card. The latest phone. Christmas presents to match what everyone else spends.",
+   "tag": "",
+   "card": {
+    "kind": "list",
+    "title": "What keeping up costs",
+    "items": [
+     "Holidays on a card",
+     "The latest phone",
+     "Matching Christmas spending"
+    ]
+   }
+  },
+  {
+   "say": "Say keeping up costs you just fifty pounds a month. Sounds small, right? That's six hundred a year, and three thousand pounds over five years. That's a whole emergency fund, gone.",
+   "tag": "[curious]",
+   "card": {
+    "kind": "number",
+    "value": "£3,000",
+    "label": "Illustrative: £50 a month for 5 years",
+    "c": "red"
+   }
+  },
+  {
+   "say": "So how do you stop? Rule one. Mute, don't compete. If an account makes you want to spend, mute it. They'll never know.",
+   "tag": "[excited]",
+   "card": {
+    "kind": "big",
+    "text": "1. Mute, don't compete",
+    "sub": "They'll never know",
+    "c": "yellow"
+   }
+  },
+  {
+   "say": "Rule two. Pick your own scoreboard. Write down three things that really matter to you. Spend on those, and cut back hard on the rest.",
+   "tag": "",
+   "card": {
+    "kind": "big",
+    "text": "2. Pick your own scoreboard",
+    "sub": "3 things that matter to you",
+    "c": "white"
+   }
+  },
+  {
+   "say": "Rule three. Ask, who is this for? Before you buy, ask yourself if you'd still want it if nobody ever saw it.",
+   "tag": "[warm]",
+   "card": {
+    "kind": "big",
+    "text": "3. Who is this for?",
+    "sub": "Would you buy it if nobody saw?",
+    "c": "yellow"
+   }
+  },
+  {
+   "say": "Rule four. You can't see anyone's bank balance. Some people who look rich are deep in debt. If debt is already a worry, MoneyHelper offers free, confidential help.",
+   "tag": "",
+   "card": {
+    "kind": "big",
+    "text": "4. You can't see their balance",
+    "sub": "Debt worries? MoneyHelper is free",
+    "c": "white"
+   }
+  },
+  {
+   "say": "Rule five. Compare yourself with last year's you. Are you saving more? Owing less? That's the only race that counts.",
+   "tag": "[upbeat]",
+   "card": {
+    "kind": "big",
+    "text": "5. Beat last year's you",
+    "sub": "Saving more? Owing less?",
+    "c": "green"
+   }
+  },
+  {
+   "say": "Being rich in life isn't about looking rich. It's about being calm when the bills arrive. Not the car on the drive, but the money in the bank, and the freedom that comes with it.",
+   "tag": "[warm]",
+   "card": {
+    "kind": "big",
+    "text": "Look rich or be rich?",
+    "sub": "Be calm when the bills arrive",
+    "c": "green"
+   }
+  },
+  {
+   "say": "So, who are you really trying to keep up with? Friends, social media, or family? Drop it in the comments. I read them all.",
+   "tag": "[excited]",
+   "card": {
+    "kind": "question",
+    "text": "Who are you keeping up with?",
+    "options": [
+     "Friends",
+     "Social media",
+     "Family"
+    ]
+   }
+  }
+ ]
+}
