@@ -33,3 +33,15 @@
 - Christmas wording: no "in time for Christmas", "stocking filler" or "Secret Santa" in captions (overseas delivery).
 - ElevenLabs credits used: 97 (about 13,500 left this cycle).
 - Skipped: no failures. The other 9 new edits weren't voiced (only used for carousel frames), so no credits were spent on videos that won't post.
+
+## 20 Dec 2026 (weekly run, week of 21–27 Dec)
+- Views check (Metricool, 13–19 Dec): photo carousels 151–325 views each. The 16 Dec Game Case test video (gamecase_6_voice, re-cut footage) got **0 views**, so the "carousels first" rule stays: 13 carousels plus 1 voiced test video this week, in a new style.
+- Active products with clips: Game Case, Charger, Football, Dispenser, Balloons. Octopus Plush is still DRAFT, so no Octopus. No Wine or Slingshot.
+- New edits (new clip orders, hooks and captions; frames checked, no leftover burned-in text): vastora_gamecase_8, gamecase_9, charger_8, charger_9, football_7, football_8, dispenser_7, dispenser_8, balloons_7, balloons_8 (.mp4).
+- Test video (new style: no re-cut footage on screen, just a slow-zoom slideshow of our own captioned stills, 14.4s): vastora_charger_10_voice.mp4, voiceover voiceovers/vastora_ch10.mp3 (Cedric M, eleven_v4, 1 take, flow 8I7FUkxF5mrbapC2ZbkD). If it gets more than 0 views by 26 Dec 12:30, the problem is the re-cut footage, not video itself: make next week's test video in the same style.
+- Carousels (carousels/): gc8, ch8, fb7, ds7, bl7, gc9, fb8, ds8, bl8 (4 slides each), gc89, ch89, fb78, ds78 (5 slides, mixed frames from both edits). All 1080x1920, last slide is the "Order now at hellovastora.com" card, autoAddMusic true.
+- Scheduled on TikTok (14 posts): Mon 21 12:30 Game Case (gc8), 19:00 Charger (ch8) · Tue 22 12:30 Football (fb7), 19:00 Dispenser (ds7) · Wed 23 12:30 Balloons (bl7), 19:00 Game Case (gc9) · Thu 24 12:30 Charger TEST VIDEO (charger_10_voice), 19:00 Football (fb8) · Fri 25 12:30 Dispenser (ds8), 19:00 Balloons (bl8) · Sat 26 12:30 Game Case (gc89), 19:00 Charger (ch89) · Sun 27 12:30 Football (fb78), 19:00 Dispenser (ds78).
+- Rotation: checked against Metricool after booking. Sun 20 is Football and Dispenser, so Mon 21 has neither. No product on back-to-back days or twice in a day, and no doubled slot. Nothing booked for Mon 28 yet.
+- Christmas wording: no "in time for Christmas", "stocking filler" or "Secret Santa" in captions. Posts on 25 Dec are ordinary product posts.
+- ElevenLabs credits used: 101.
+- Skipped: nothing failed. The other 10 new edits weren't voiced (they're only used for carousel frames), so no credits were spent on videos that won't post.
