@@ -1,0 +1,80 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "MINIMUM\nPAYMENTS?",
+   "seconds": 1.8,
+   "say": "Only paying the minimum on your card?",
+   "theme": "pay"
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "They keep you",
+    "in debt for years."
+   ],
+   "seconds": 2.0,
+   "say": "It can keep you in debt for years.",
+   "theme": "shop"
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Pay more than",
+    "the minimum."
+   ],
+   "seconds": 2.0,
+   "say": "Pay more than the minimum when you can.",
+   "theme": "pay"
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Even £20 extra",
+    "cuts the interest."
+   ],
+   "seconds": 2.0,
+   "say": "Even twenty pounds extra cuts the interest you pay.",
+   "theme": "coffee"
+  },
+  {
+   "type": "punch",
+   "text": "CLEAR IT\nFASTER.",
+   "seconds": 1.8,
+   "say": "Clear it faster.",
+   "theme": "work"
+  },
+  {
+   "type": "clock",
+   "text": "Paying the minimum?",
+   "seconds": 2.1,
+   "say": "Are you paying the minimum?",
+   "theme": "phone"
+  }
+ ],
+ "post": {
+  "title": "The minimum payment trap #shorts",
+  "caption": "Only paying the minimum keeps you in debt longer. Pay more when you can. Struggling? MoneyHelper is free and impartial.\nPaying the minimum? Yes or no 👇\nNot financial advice.\n#moneytips #ukmoney #debt #richinlife",
+  "tags": [
+   "money tips",
+   "uk money",
+   "credit card",
+   "debt"
+  ],
+  "tiktok_title": "Only paying the minimum on your card?",
+  "first_comment": "Are you paying the minimum? Yes or no"
+ },
+ "voice": "giAoKpl5weRTCJK7uB9b",
+ "signoff": "lesson",
+ "cuts": [
+  0.0,
+  2.28,
+  4.64,
+  6.76,
+  9.72,
+  11.16
+ ]
+}

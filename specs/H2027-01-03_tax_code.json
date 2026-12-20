@@ -1,0 +1,72 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "punch",
+   "seconds": 2.0,
+   "text": "£12,570."
+  },
+  {
+   "type": "paper",
+   "seconds": 2.5,
+   "lines": [
+    "The first £12,570",
+    "you earn is usually",
+    "tax-free."
+   ],
+   "per_word": 0.18
+  },
+  {
+   "type": "paper",
+   "seconds": 2.4,
+   "lines": [
+    "Your tax code",
+    "tells HMRC that."
+   ],
+   "per_word": 0.2
+  },
+  {
+   "type": "punch",
+   "seconds": 2.0,
+   "text": "MOST PEOPLE:\n1257L."
+  },
+  {
+   "type": "paper",
+   "seconds": 2.4,
+   "lines": [
+    "Wrong code?",
+    "Wrong fucking tax."
+   ],
+   "per_word": 0.2
+  },
+  {
+   "type": "toggles",
+   "seconds": 2.2,
+   "off": "Guessing",
+   "on": "Checked"
+  },
+  {
+   "type": "clock",
+   "seconds": 2.2,
+   "text": "What's your tax code?"
+  },
+  {
+   "type": "outro",
+   "seconds": 2.6
+  }
+ ],
+ "post": {
+  "title": "Check your tax code: 1257L #shorts",
+  "tiktok_title": "£12,570. Check your tax code on your next payslip.",
+  "caption": "The standard UK Personal Allowance is £12,570, and most people's tax code is 1257L. Check yours on your payslip or the HMRC app.\nWhat's your tax code? 👇\nNot financial advice.\n#ukmoney #taxcode #moneytips #richinlife",
+  "first_comment": "What's your tax code?",
+  "tags": [
+   "uk money",
+   "tax code",
+   "money tips",
+   "payslip"
+  ]
+ }
+}

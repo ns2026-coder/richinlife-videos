@@ -1,0 +1,83 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.14,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "NOT LAZY.\nUNDECIDED.",
+   "say": "You're not lazy. You're undecided."
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Half wants it.",
+    "Half wants the sofa."
+   ],
+   "say": "Half of you wants it. Half of you wants the sofa."
+  },
+  {
+   "type": "picture",
+   "pic": "wide",
+   "text": "STOP\nVOTING",
+   "say": "And the sofa wins every time you give it a vote."
+  },
+  {
+   "type": "punch",
+   "text": "DECIDE\nONCE.",
+   "say": "So stop voting. Decide once."
+  },
+  {
+   "type": "toggles",
+   "off": "Maybe",
+   "on": "Decided",
+   "say": "You train. You save. You finish. Decided."
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Not when you",
+    "feel like it."
+   ],
+   "say": "Not when you feel like it. Not when it's sunny. Every damn day."
+  },
+  {
+   "type": "clock",
+   "text": "Still deciding?",
+   "say": "Undecided people stay exactly where they are."
+  },
+  {
+   "type": "picture",
+   "pic": "summit",
+   "text": "ALL\nIN.",
+   "say": "So pick a side, and fucking commit."
+  }
+ ],
+ "post": {
+  "title": "You're not lazy. You're undecided #shorts",
+  "tiktok_title": "You're not lazy. You're undecided.",
+  "caption": "You're not lazy. You're undecided.\nDecided or deciding? 👇\n#motivation #discipline #mindset #richinlife",
+  "first_comment": "Decided or deciding?",
+  "tags": [
+   "motivation",
+   "discipline",
+   "mindset",
+   "self improvement"
+  ]
+ },
+ "sign_lines": [
+  "Follow for more.",
+  "Now move."
+ ],
+ "voice": "DvhK1yIWv9GpUpAD6dsU",
+ "cuts": [
+  0.0,
+  3.35,
+  6.52,
+  9.64,
+  12.73,
+  16.6,
+  21.24,
+  24.42
+ ]
+}

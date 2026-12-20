@@ -1,0 +1,78 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "PAY YOURSELF\nFIRST.",
+   "seconds": 1.8,
+   "say": "Pay yourself first.",
+   "theme": "pay"
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Payday:",
+    "savings go out first."
+   ],
+   "seconds": 2.0,
+   "say": "On payday, your savings go out first.",
+   "theme": "work"
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Then bills.",
+    "Then spending."
+   ],
+   "seconds": 2.0,
+   "say": "Then bills. Then spending.",
+   "theme": "time"
+  },
+  {
+   "type": "toggles",
+   "off": "Spend first",
+   "on": "Save first",
+   "seconds": 2.0,
+   "say": "Don't spend first and save what's left. Save first.",
+   "theme": "shop"
+  },
+  {
+   "type": "punch",
+   "text": "AUTOMATE\nIT.",
+   "seconds": 1.8,
+   "say": "Automate it, so you never have to decide.",
+   "theme": "phone"
+  },
+  {
+   "type": "clock",
+   "text": "Do you save first?",
+   "seconds": 2.1,
+   "say": "Do you save first?",
+   "theme": "city"
+  }
+ ],
+ "post": {
+  "title": "Pay yourself first #shorts",
+  "caption": "Savings out on payday, then bills, then spending.\nDo you save first? Yes or no 👇\nNot financial advice.\n#moneytips #ukmoney #savingmoney #richinlife",
+  "tags": [
+   "money tips",
+   "uk money",
+   "saving money",
+   "payday"
+  ],
+  "tiktok_title": "Pay yourself first. Savings out on payday.",
+  "first_comment": "Do you save first? Yes or no"
+ },
+ "voice": "giAoKpl5weRTCJK7uB9b",
+ "signoff": "lesson",
+ "cuts": [
+  0.0,
+  1.72,
+  4.64,
+  6.84,
+  10.68,
+  13.53
+ ]
+}
