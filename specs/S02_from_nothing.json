@@ -39,7 +39,7 @@
   {
    "type": "toggles",
    "off": "The bad",
-   "on": "The example",
+   "on": "Example",
    "say": "So he made a rule. Keep the bad away from them. Be the example.",
    "seconds": 3.4
   },
@@ -71,5 +71,14 @@
  "sign_lines": [
   "Follow for more.",
   "Now move."
+ ],
+ "cuts": [
+  0.0,
+  3.21,
+  6.97,
+  9.34,
+  12.07,
+  16.52,
+  18.03
  ]
 }

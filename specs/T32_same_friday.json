@@ -1,0 +1,89 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "signoff": "lesson",
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "SAME\nFRIDAY.",
+   "seconds": 1.8,
+   "say": "Same Friday night. Two very different bank balances.",
+   "theme": "social"
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "One goes out:",
+    "about £60."
+   ],
+   "seconds": 2.2,
+   "say": "One goes out every Friday. Drinks, taxi, food on the way home. About sixty pounds.",
+   "theme": "city"
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "One has mates round:",
+    "about £15."
+   ],
+   "seconds": 2.2,
+   "say": "The other has mates round. Same laughs, about fifteen pounds.",
+   "theme": "coffee"
+  },
+  {
+   "type": "punch",
+   "text": "£45 A WEEK.\n(ILLUSTRATIVE)",
+   "seconds": 2.0,
+   "say": "That's forty-five pounds a week.",
+   "theme": "cash"
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Every Friday",
+    "for a year:",
+    "£2,340."
+   ],
+   "seconds": 2.2,
+   "say": "Every Friday for a year, that's two thousand three hundred and forty pounds.",
+   "theme": "pay"
+  },
+  {
+   "type": "toggles",
+   "off": "Every week",
+   "on": "Some weeks",
+   "seconds": 2.0,
+   "say": "You don't have to stop going out. Just not every single week.",
+   "theme": "road"
+  },
+  {
+   "type": "clock",
+   "text": "Out or in?",
+   "seconds": 2.0,
+   "say": "So this Friday: out, or in?",
+   "theme": "time"
+  }
+ ],
+ "post": {
+  "title": "Same Friday. £2,340 apart #shorts",
+  "caption": "Same Friday night. One goes out for about £60, one has mates round for about £15. Every Friday for a year: £2,340 apart (illustrative).\nOut or in? 👇\nNot financial advice.\n#moneytips #ukmoney #budgeting #richinlife\nFootage: Pexels",
+  "first_comment": "Out or in this Friday? One word 👇",
+  "tags": [
+   "money tips",
+   "uk money",
+   "budgeting",
+   "saving money"
+  ]
+ },
+ "voice": "giAoKpl5weRTCJK7uB9b",
+ "cuts": [
+  0.0,
+  3.88,
+  9.96,
+  14.25,
+  16.52,
+  21.4,
+  25.43
+ ]
+}

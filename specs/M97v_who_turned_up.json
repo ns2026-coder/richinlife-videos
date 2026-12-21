@@ -1,0 +1,126 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.14,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "WHO TURNED\nUP TODAY?",
+   "say": "First Monday of the year. Who turned up today? The one you promised, or the old you?"
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Four days ago:",
+    "\"this year's different.\""
+   ],
+   "say": "Four days ago you said this year was different."
+  },
+  {
+   "type": "clock",
+   "text": "Snooze?",
+   "say": "Then the alarm went off, and you hit snooze. That's one."
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Lunch: bought.",
+    "\"Just this week.\""
+   ],
+   "say": "Lunch? Bought, not packed. Just this week. That's two."
+  },
+  {
+   "type": "picture",
+   "pic": "road",
+   "text": "PAST\nTHE BAG",
+   "say": "Tonight, you walk straight past the gym bag to the sofa. That's three."
+  },
+  {
+   "type": "punch",
+   "text": "THREE\nLITTLE DEALS.",
+   "say": "Three little deals. And every one says the same thing."
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "You don't",
+    "mean it."
+   ],
+   "say": "You don't actually mean it."
+  },
+  {
+   "type": "toggles",
+   "off": "Half in",
+   "on": "All in",
+   "say": "There's no half version of this. You're in, or you're out."
+  },
+  {
+   "type": "picture",
+   "pic": "stairs",
+   "text": "ONE\nTHING.",
+   "say": "All in doesn't mean a perfect day. It means one thing you refuse to skip."
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Ten minutes.",
+    "Non-negotiable."
+   ],
+   "say": "Pick it now. Ten minutes. The walk, the page, the savings. Non-negotiable."
+  },
+  {
+   "type": "punch",
+   "text": "TODAY.",
+   "say": "Not when you feel like it. Today. Tired, skint, raining. Doesn't matter."
+  },
+  {
+   "type": "picture",
+   "pic": "summit",
+   "text": "BUILT ON\nMONDAYS",
+   "say": "The person you promised doesn't turn up by accident. You build them on Mondays like this."
+  },
+  {
+   "type": "punch",
+   "text": "NO MORE\nDEALS.",
+   "say": "So no more deals. No more damn excuses."
+  },
+  {
+   "type": "clock",
+   "text": "You or the excuse?",
+   "say": "Who turned up today? You, or the fucking excuse?"
+  }
+ ],
+ "post": {
+  "title": "First Monday back. Who turned up? #shorts",
+  "tiktok_title": "First Monday of the year. Who turned up today: you or the excuse?",
+  "caption": "First Monday of the year. Who turned up: you or the excuse?\nYou or the excuse? 👇\n#motivation #discipline #mindset #richinlife",
+  "first_comment": "You or the excuse? One word 👇",
+  "tags": [
+   "motivation",
+   "discipline",
+   "mindset",
+   "self improvement"
+  ]
+ },
+ "sign_lines": [
+  "Follow for more.",
+  "Now move."
+ ],
+ "voice": "DvhK1yIWv9GpUpAD6dsU",
+ "cuts": [
+  0.0,
+  5.61,
+  8.71,
+  13.21,
+  17.03,
+  21.57,
+  25.58,
+  27.52,
+  32.48,
+  37.36,
+  42.14,
+  47.87,
+  53.26,
+  56.59
+ ]
+}

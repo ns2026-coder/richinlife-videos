@@ -1,0 +1,88 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "signoff": "lesson",
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "SAME\nPAY RISE.",
+   "seconds": 1.8,
+   "say": "Same pay rise. Two very different years.",
+   "theme": "pay"
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Both get £100",
+    "more a month."
+   ],
+   "seconds": 2.2,
+   "say": "Two people both get a hundred pounds more a month, after tax.",
+   "theme": "work"
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "One upgrades:",
+    "car, phone, takeaways."
+   ],
+   "seconds": 2.2,
+   "say": "One upgrades. A nicer car, a new phone, a few more takeaways.",
+   "theme": "car"
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "One moves it to",
+    "savings on payday."
+   ],
+   "seconds": 2.2,
+   "say": "The other moves the extra hundred to savings on payday, before they get used to it.",
+   "theme": "pay"
+  },
+  {
+   "type": "punch",
+   "text": "A YEAR LATER:\n£1,200 ASIDE.\n(ILLUSTRATIVE)",
+   "seconds": 2.2,
+   "say": "A year later, one has twelve hundred pounds set aside. The other just has bigger bills.",
+   "theme": "cash"
+  },
+  {
+   "type": "toggles",
+   "off": "Upgrade",
+   "on": "Save it",
+   "seconds": 2.0,
+   "say": "Same pay rise. One choice.",
+   "theme": "social"
+  },
+  {
+   "type": "clock",
+   "text": "Upgrade or save it?",
+   "seconds": 2.0,
+   "say": "Got a pay rise coming? Upgrade, or save it?",
+   "theme": "coffee"
+  }
+ ],
+ "post": {
+  "title": "Same pay rise. Two different years #shorts",
+  "caption": "Same pay rise. One upgraded, one saved the extra £100 a month: £1,200 aside a year later (illustrative).\nUpgrade or save? 👇\nNot financial advice.\n#moneytips #ukmoney #savingmoney #richinlife\nFootage: Pexels",
+  "first_comment": "Upgrade or save? One word 👇",
+  "tags": [
+   "money tips",
+   "uk money",
+   "saving money",
+   "pay rise"
+  ]
+ },
+ "voice": "giAoKpl5weRTCJK7uB9b",
+ "cuts": [
+  0.0,
+  3.4,
+  7.48,
+  12.28,
+  17.06,
+  22.92,
+  25.3
+ ]
+}

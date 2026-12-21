@@ -1,0 +1,81 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "punch",
+   "seconds": 2.0,
+   "text": "SAME £10\nLUNCH."
+  },
+  {
+   "type": "paper",
+   "seconds": 2.5,
+   "lines": [
+    "Two people.",
+    "Same job.",
+    "Same lunch budget."
+   ],
+   "per_word": 0.18
+  },
+  {
+   "type": "paper",
+   "seconds": 2.5,
+   "lines": [
+    "One packs lunch",
+    "twice a week."
+   ],
+   "per_word": 0.2
+  },
+  {
+   "type": "punch",
+   "seconds": 2.2,
+   "text": "UP TO £1,040\nLESS A YEAR."
+  },
+  {
+   "type": "paper",
+   "seconds": 2.5,
+   "lines": [
+    "Illustrative.",
+    "Before ingredients."
+   ],
+   "per_word": 0.2
+  },
+  {
+   "type": "paper",
+   "seconds": 2.4,
+   "lines": [
+    "Same job.",
+    "Different fucking year."
+   ],
+   "per_word": 0.2
+  },
+  {
+   "type": "toggles",
+   "seconds": 2.2,
+   "off": "Bought",
+   "on": "Packed"
+  },
+  {
+   "type": "clock",
+   "seconds": 2.2,
+   "text": "Packed or bought?"
+  },
+  {
+   "type": "outro",
+   "seconds": 2.6
+  }
+ ],
+ "post": {
+  "title": "Same £10 lunch. £1,040 apart #shorts",
+  "tiktok_title": "Same £10 lunch budget. One packs lunch twice a week.",
+  "caption": "Same £10 lunch budget. One packs lunch twice a week: up to £1,040 less spent in a year, before ingredients (illustrative).\nPacked or bought? 👇\nNot financial advice.\n#ukmoney #budgeting #moneytips #richinlife",
+  "first_comment": "Packed or bought? One word 👇",
+  "tags": [
+   "uk money",
+   "budgeting",
+   "money tips",
+   "saving money"
+  ]
+ }
+}
