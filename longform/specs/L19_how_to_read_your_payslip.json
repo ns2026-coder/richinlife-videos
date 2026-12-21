@@ -1,0 +1,178 @@
+{
+ "slug": "L19_how_to_read_your_payslip",
+ "title": "How to read your payslip: 5 lines to check (UK)",
+ "disclaimer": "General education only. Illustrative figures, 2026/27 rates outside Scotland. Not financial advice.",
+ "beats": [
+  {
+   "say": "Four hundred and six pounds. That's how much can leave your pay every month before you even see it. Do you know where it goes?",
+   "tag": "[curious]",
+   "card": {
+    "kind": "number",
+    "value": "£406",
+    "label": "Illustrative: gone before payday, every month",
+    "c": "red"
+   }
+  },
+  {
+   "say": "Today, we're reading your payslip, line by line. Because a mistake on it costs you money, and you're the one most likely to spot it.",
+   "tag": "[excited]",
+   "card": {
+    "kind": "title",
+    "text": "Read your payslip",
+    "sub": "5 lines to check every payday"
+   }
+  },
+  {
+   "say": "Quick one first. Do you check your payslip? Every month, sometimes, or never? Tell me in the comments.",
+   "tag": "",
+   "card": {
+    "kind": "question",
+    "text": "Do you check your payslip?",
+    "options": [
+     "Every month",
+     "Sometimes",
+     "Never"
+    ]
+   }
+  },
+  {
+   "say": "Line one. Gross pay. That's what you earned before anything comes off. Say you're on thirty thousand a year. That's two and a half thousand a month.",
+   "tag": "[warm]",
+   "card": {
+    "kind": "number",
+    "value": "£2,500",
+    "label": "Line 1: gross pay a month (illustrative, £30,000 a year)",
+    "c": "white"
+   }
+  },
+  {
+   "say": "Check your hours here, and your overtime. One missed eight hour shift, at fourteen pounds an hour, is a hundred and twelve pounds.",
+   "tag": "",
+   "card": {
+    "kind": "number",
+    "value": "£112",
+    "label": "Illustrative: one missed 8-hour shift at £14 an hour",
+    "c": "red"
+   }
+  },
+  {
+   "say": "Line two. Your tax code. The most common one is twelve fifty-seven L. It means you can earn twelve thousand, five hundred and seventy pounds a year before income tax.",
+   "tag": "[curious]",
+   "card": {
+    "kind": "big",
+    "text": "Line 2: Tax code 1257L",
+    "sub": "£12,570 a year before income tax",
+    "c": "yellow"
+   },
+   "cap": "Line two. Your tax code. The most common one is 1257L. It means you can earn £12,570 a year before income tax."
+  },
+  {
+   "say": "Now look at the end of it. If you see W one, M one, or X, that's an emergency code. It's common in a new job, and you could be paying the wrong tax.",
+   "tag": "[dramatic pause]",
+   "card": {
+    "kind": "big",
+    "text": "Ends in W1, M1 or X?",
+    "sub": "That's an emergency tax code",
+    "c": "red"
+   },
+   "cap": "Now look at the end of it. If you see W1, M1, or X, that's an emergency code. It's common in a new job, and you could be paying the wrong tax."
+  },
+  {
+   "say": "Line three. Income tax. On our example, that's twenty percent of everything above the allowance. About two hundred and ninety pounds a month. Scotland has its own bands.",
+   "tag": "",
+   "card": {
+    "kind": "number",
+    "value": "£290",
+    "label": "Line 3: income tax a month (illustrative)",
+    "c": "white"
+   }
+  },
+  {
+   "say": "Line four. National Insurance. For most employees, it's eight percent on pay between about one thousand and forty-eight, and four thousand, one hundred and eighty-nine pounds a month. Here, that's about a hundred and sixteen.",
+   "tag": "",
+   "card": {
+    "kind": "number",
+    "value": "£116",
+    "label": "Line 4: National Insurance a month (illustrative)",
+    "c": "white"
+   }
+  },
+  {
+   "say": "So two and a half thousand becomes about two thousand and ninety-four. And that's before any pension or student loan.",
+   "tag": "[upbeat]",
+   "card": {
+    "kind": "versus",
+    "a": [
+     "Gross pay",
+     "£2,500"
+    ],
+    "b": [
+     "Take-home",
+     "£2,094"
+    ]
+   }
+  },
+  {
+   "say": "Line five. Your pension. If you've been automatically enrolled, your employer usually has to pay in at least three percent of your qualifying earnings. So check it's there.",
+   "tag": "[warm]",
+   "card": {
+    "kind": "big",
+    "text": "Line 5: Your pension",
+    "sub": "Employer minimum: usually 3% of qualifying earnings",
+    "c": "green"
+   }
+  },
+  {
+   "say": "Found something wrong? If it's hours or pay, talk to payroll. If it's your tax code, check it on gov dot U K, and tell H M R C.",
+   "tag": "",
+   "card": {
+    "kind": "list",
+    "title": "Something wrong?",
+    "items": [
+     "Hours or pay: ask payroll",
+     "Tax code: check on GOV.UK",
+     "Then tell HMRC"
+    ]
+   },
+   "cap": "Found something wrong? If it's hours or pay, talk to payroll. If it's your tax code, check it on GOV.UK, and tell HMRC."
+  },
+  {
+   "say": "And if you've paid too much tax, you may be able to get it back. That's not a bonus. That's your money.",
+   "tag": "[excited]",
+   "card": {
+    "kind": "big",
+    "text": "Overpaid? Claim it back",
+    "sub": "It was your money all along",
+    "c": "green"
+   }
+  },
+  {
+   "say": "You swap hours of your life for that number. Give it five minutes a month.",
+   "tag": "[dramatic pause]",
+   "card": {
+    "kind": "big",
+    "text": "5 minutes a month",
+    "sub": "You worked for it. Check it.",
+    "c": "yellow"
+   }
+  },
+  {
+   "say": "So, open your last payslip tonight. Which line confuses you most? Tax code, National Insurance, or pension? Tell me in the comments. I read them all.",
+   "tag": "[excited]",
+   "card": {
+    "kind": "question",
+    "text": "Which line confuses you most?",
+    "options": [
+     "Tax code",
+     "Nat. Ins.",
+     "Pension"
+    ]
+   }
+  }
+ ],
+ "cuts_fix": {
+  "4": 31.99,
+  "5": 39.67,
+  "6": 50.28
+ }
+}

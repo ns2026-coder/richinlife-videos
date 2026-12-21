@@ -252,6 +252,9 @@ def timings(spec, voice, out):
     st = [float(x) for x in re.findall(r"silence_start: ([\d.]+)", log)]
     en = [float(x) for x in re.findall(r"silence_end: ([\d.]+)", log)]
     cuts = align(says, [((p + q) / 2, q - p) for p, q in zip(st, en)], L)
+    for i, t in spec.get("cuts_fix", {}).items():  # hand-corrected beat starts, {beat index from 0: seconds}
+        cuts[int(i)] = t
+    assert cuts == sorted(cuts), "cuts_fix out of order"
     return full, cuts + [round(L, 2), round(max(total, L + 4), 2)]
 
 
