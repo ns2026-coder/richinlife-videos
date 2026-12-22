@@ -1,0 +1,89 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "signoff": "lesson",
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "SAME\nPHONE.",
+   "seconds": 1.8,
+   "say": "Same phone. Same contract, just ended.",
+   "theme": "phone"
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "One keeps paying",
+    "about £40 a month."
+   ],
+   "seconds": 2.2,
+   "say": "One does nothing and keeps paying about forty pounds a month. The phone's already paid off.",
+   "theme": "bills"
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "One moves to a",
+    "£12 plan."
+   ],
+   "seconds": 2.2,
+   "say": "The other moves to a cheaper plan for about twelve pounds. Same phone in their hand.",
+   "theme": "phone"
+  },
+  {
+   "type": "punch",
+   "text": "£28 A MONTH.\n(ILLUSTRATIVE)",
+   "seconds": 2.0,
+   "say": "That's twenty-eight pounds a month.",
+   "theme": "cash"
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Over a year:",
+    "£336."
+   ],
+   "seconds": 2.2,
+   "say": "Over a year, that's three hundred and thirty-six pounds, for the same phone.",
+   "theme": "pay"
+  },
+  {
+   "type": "toggles",
+   "off": "Stay",
+   "on": "Switch",
+   "seconds": 2.0,
+   "say": "Check when your contract ends. Put it in your calendar today.",
+   "theme": "time"
+  },
+  {
+   "type": "clock",
+   "text": "Stay or switch?",
+   "seconds": 2.0,
+   "say": "So when yours ends: stay, or switch?",
+   "theme": "road"
+  }
+ ],
+ "post": {
+  "title": "Same phone. £336 apart #shorts",
+  "tiktok_title": "Same phone, contract ended. One keeps paying £40, one switches.",
+  "caption": "Same phone, contract just ended. One keeps paying about £40 a month, one moves to a plan for about £12. That's £336 a year apart (illustrative; prices vary).\nStay or switch? 👇\nNot financial advice.\n#moneytips #ukmoney #budgeting #richinlife\nFootage: Pexels",
+  "first_comment": "Stay or switch? One word 👇",
+  "tags": [
+   "money tips",
+   "uk money",
+   "budgeting",
+   "phone bill"
+  ]
+ },
+ "voice": "giAoKpl5weRTCJK7uB9b",
+ "cuts": [
+  0.0,
+  3.16,
+  8.52,
+  13.64,
+  15.84,
+  20.76,
+  24.2
+ ]
+}

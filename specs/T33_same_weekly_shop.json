@@ -1,0 +1,90 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "signoff": "lesson",
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "SAME\nWEEKLY SHOP.",
+   "seconds": 1.8,
+   "say": "Same weekly shop. Two very different receipts.",
+   "theme": "shop"
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "One walks in",
+    "with no list."
+   ],
+   "seconds": 2.2,
+   "say": "One walks in with no list, hungry, and grabs whatever looks good.",
+   "theme": "shop"
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "One checks the cupboard,",
+    "writes a list."
+   ],
+   "seconds": 2.2,
+   "say": "The other checks the cupboard first and writes a list. Five minutes.",
+   "theme": "coffee"
+  },
+  {
+   "type": "punch",
+   "text": "ABOUT £15 LESS.\n(ILLUSTRATIVE)",
+   "seconds": 2.0,
+   "say": "Say that's about fifteen pounds less, every week.",
+   "theme": "cash"
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Every week",
+    "for a year:",
+    "£780."
+   ],
+   "seconds": 2.2,
+   "say": "Every week for a year, that's seven hundred and eighty pounds.",
+   "theme": "pay"
+  },
+  {
+   "type": "toggles",
+   "off": "Wing it",
+   "on": "List",
+   "seconds": 2.0,
+   "say": "Same shop, same food. One just knew what they needed.",
+   "theme": "time"
+  },
+  {
+   "type": "clock",
+   "text": "List or no list?",
+   "seconds": 2.0,
+   "say": "So this week: list, or no list?",
+   "theme": "phone"
+  }
+ ],
+ "post": {
+  "title": "Same weekly shop. £780 apart #shorts",
+  "tiktok_title": "Same weekly shop. One checks the cupboard and writes a list first.",
+  "caption": "Same weekly shop. One goes in with no list, one checks the cupboard first. About £15 a week less is £780 a year (illustrative).\nList or no list? 👇\nNot financial advice.\n#moneytips #ukmoney #budgeting #richinlife\nFootage: Pexels",
+  "first_comment": "List or no list? One word 👇",
+  "tags": [
+   "money tips",
+   "uk money",
+   "budgeting",
+   "saving money"
+  ]
+ },
+ "voice": "giAoKpl5weRTCJK7uB9b",
+ "cuts": [
+  0.0,
+  3.56,
+  7.8,
+  12.04,
+  15.6,
+  19.36,
+  23.16
+ ]
+}

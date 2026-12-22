@@ -1,0 +1,82 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "punch",
+   "seconds": 2.0,
+   "text": "ONE WEEKEND.\nZERO SPENT."
+  },
+  {
+   "type": "paper",
+   "seconds": 2.5,
+   "lines": [
+    "One weekend",
+    "a month.",
+    "No spending."
+   ],
+   "per_word": 0.18
+  },
+  {
+   "type": "paper",
+   "seconds": 2.5,
+   "lines": [
+    "Walk. Cook.",
+    "Mates round."
+   ],
+   "per_word": 0.2
+  },
+  {
+   "type": "punch",
+   "seconds": 2.2,
+   "text": "SAY £60\nKEPT."
+  },
+  {
+   "type": "paper",
+   "seconds": 2.5,
+   "lines": [
+    "12 weekends:",
+    "£720 a year.",
+    "Illustrative."
+   ],
+   "per_word": 0.18
+  },
+  {
+   "type": "paper",
+   "seconds": 2.4,
+   "lines": [
+    "Same weekends.",
+    "Different fucking January."
+   ],
+   "per_word": 0.2
+  },
+  {
+   "type": "toggles",
+   "seconds": 2.2,
+   "off": "Spend",
+   "on": "Zero"
+  },
+  {
+   "type": "clock",
+   "seconds": 2.2,
+   "text": "In or out?"
+  },
+  {
+   "type": "outro",
+   "seconds": 2.6
+  }
+ ],
+ "post": {
+  "title": "One no-spend weekend a month #shorts",
+  "tiktok_title": "One weekend a month. Zero spent. Could you do it?",
+  "caption": "One weekend a month with zero spending. Say £60 kept each time: £720 a year (illustrative).\nIn or out? 👇\nNot financial advice.\n#ukmoney #budgeting #moneytips #richinlife",
+  "first_comment": "In or out? One word 👇",
+  "tags": [
+   "uk money",
+   "budgeting",
+   "money tips",
+   "saving money"
+  ]
+ }
+}

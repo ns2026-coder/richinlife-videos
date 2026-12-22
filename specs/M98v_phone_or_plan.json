@@ -1,0 +1,74 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.14,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "PHONE\nOR PLAN?",
+   "say": "Tonight it's the phone or the plan. There's no third option."
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "One more video.",
+    "One more hour."
+   ],
+   "say": "One more video. One more hour. Then it's midnight and nothing moved."
+  },
+  {
+   "type": "clock",
+   "text": "Nearly midnight.",
+   "say": "You said you'd start at nine. Look at the time."
+  },
+  {
+   "type": "toggles",
+   "off": "Watch",
+   "on": "Build",
+   "say": "You're either building your thing, or watching someone else build theirs."
+  },
+  {
+   "type": "picture",
+   "pic": "stairs",
+   "text": "TEN\nMINUTES",
+   "say": "Ten minutes. Phone in the other room. One step on the plan."
+  },
+  {
+   "type": "punch",
+   "text": "NO MAYBE.",
+   "say": "Not maybe. Not after this one. Now."
+  },
+  {
+   "type": "picture",
+   "pic": "wide",
+   "text": "YOUR\nCALL",
+   "say": "Phone, or the damn plan? Choose."
+  }
+ ],
+ "post": {
+  "title": "The phone or the plan? #shorts",
+  "tiktok_title": "Tonight it's the phone or the plan. There's no third option.",
+  "caption": "Tonight it's the phone or the plan. No third option.\nPhone or plan? 👇\n#motivation #discipline #mindset #richinlife",
+  "first_comment": "Phone or plan? One word 👇",
+  "tags": [
+   "motivation",
+   "discipline",
+   "mindset",
+   "self improvement"
+  ]
+ },
+ "sign_lines": [
+  "Follow for more.",
+  "Now move."
+ ],
+ "voice": "DvhK1yIWv9GpUpAD6dsU",
+ "cuts": [
+  0.0,
+  4.04,
+  9.0,
+  12.19,
+  16.18,
+  19.88,
+  22.76
+ ]
+}
