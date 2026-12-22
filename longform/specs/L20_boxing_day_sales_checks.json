@@ -1,0 +1,160 @@
+{
+ "slug": "L20_boxing_day_sales_checks",
+ "title": "Boxing Day sales: 5 checks before you buy (UK)",
+ "disclaimer": "General education only. Example figures are illustrative. Not financial advice.",
+ "beats": [
+  {
+   "say": "Was two hundred pounds. Now one hundred and twenty. You just saved eighty pounds, right? Not so fast.",
+   "tag": "[curious]",
+   "card": {
+    "kind": "versus",
+    "a": [
+     "Was",
+     "£200"
+    ],
+    "b": [
+     "Now",
+     "£120"
+    ]
+   }
+  },
+  {
+   "say": "Today, we're getting ready for the Boxing Day sales. How sales get you to spend more, and five checks before you buy anything.",
+   "tag": "[excited]",
+   "card": {
+    "kind": "title",
+    "text": "Boxing Day sales",
+    "sub": "5 checks before you buy"
+   }
+  },
+  {
+   "say": "Quick one first. Are you hitting the sales this year? Yes, no, or only online? Tell me in the comments.",
+   "tag": "",
+   "card": {
+    "kind": "question",
+    "text": "Hitting the sales this year?",
+    "options": [
+     "Yes",
+     "No",
+     "Only online"
+    ]
+   }
+  },
+  {
+   "say": "Here's the trick. A sale shows you a big 'was' price first. Your brain anchors to it, so the new price feels like a win.",
+   "tag": "[warm]",
+   "card": {
+    "kind": "big",
+    "text": "The anchor",
+    "sub": "The 'was' price makes 'now' feel cheap",
+    "c": "white"
+   }
+  },
+  {
+   "say": "But if you weren't going to buy it anyway, you didn't save eighty pounds. You spent one hundred and twenty. These figures are illustrative.",
+   "tag": "[dramatic pause]",
+   "card": {
+    "kind": "number",
+    "value": "£120",
+    "label": "Illustrative: spent, not saved",
+    "c": "red"
+   }
+  },
+  {
+   "say": "So, five checks. Check one. Was it on your list before the sale started? If it wasn't, it's not a bargain. It's an extra.",
+   "tag": "[excited]",
+   "card": {
+    "kind": "big",
+    "text": "1. Was it on your list?",
+    "sub": "If not, it's an extra",
+    "c": "yellow"
+   }
+  },
+  {
+   "say": "Check two. Set a spending cap before you open a single app or walk into a single shop. When it's gone, you're done.",
+   "tag": "",
+   "card": {
+    "kind": "big",
+    "text": "2. Set a cap first",
+    "sub": "When it's gone, you're done",
+    "c": "white"
+   }
+  },
+  {
+   "say": "Check three. Work out the cost per use. Say a sixty pound coat you wear thirty times. That's two pounds a wear.",
+   "tag": "[curious]",
+   "card": {
+    "kind": "number",
+    "value": "£2",
+    "label": "Illustrative: £60 coat ÷ 30 wears",
+    "c": "green"
+   }
+  },
+  {
+   "say": "Now a twenty pound top you wear twice. That's ten pounds a wear. The cheaper thing can cost you more.",
+   "tag": "",
+   "card": {
+    "kind": "number",
+    "value": "£10",
+    "label": "Illustrative: £20 top ÷ 2 wears",
+    "c": "red"
+   }
+  },
+  {
+   "say": "Check four. Know the returns rules. Buying online, you usually get fourteen days to change your mind. In a shop, unless it's faulty, it's often down to the shop's own policy. So ask before you pay.",
+   "tag": "[warm]",
+   "card": {
+    "kind": "list",
+    "title": "Returns",
+    "items": [
+     "Online: usually 14 days to cancel",
+     "In store: often the shop's policy",
+     "Ask before you pay"
+    ]
+   }
+  },
+  {
+   "say": "Check five. Don't put the sales on credit you can't clear. A deal you're still paying off in March isn't a deal. If debt is already a worry, MoneyHelper offers free, confidential help.",
+   "tag": "",
+   "card": {
+    "kind": "big",
+    "text": "5. No credit you can't clear",
+    "sub": "MoneyHelper: free debt help",
+    "c": "green"
+   }
+  },
+  {
+   "say": "Here's a simple test for the day itself. Put it in your basket, then walk away for one hour. If you still want it, and it's on your list, go for it.",
+   "tag": "[upbeat]",
+   "card": {
+    "kind": "big",
+    "text": "The one-hour test",
+    "sub": "Basket it. Walk away. Come back.",
+    "c": "yellow"
+   }
+  },
+  {
+   "say": "Being rich in life isn't about grabbing every deal. It's about walking past the ones you don't need, and feeling good about it.",
+   "tag": "[warm]",
+   "card": {
+    "kind": "big",
+    "text": "Walk past the noise",
+    "sub": "Buy what you planned",
+    "c": "green"
+   }
+  },
+  {
+   "say": "So, be honest. What's the one thing on your list for the sales? Or are you skipping them this year? Drop it in the comments. I read them all.",
+   "tag": "[excited]",
+   "card": {
+    "kind": "question",
+    "text": "What's on your sales list?",
+    "options": [
+     "One thing",
+     "Skipping",
+     "Not sure"
+    ]
+   }
+  }
+ ]
+}
