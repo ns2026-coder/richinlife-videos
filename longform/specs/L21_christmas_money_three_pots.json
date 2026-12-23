@@ -1,0 +1,155 @@
+{
+ "slug": "L21_christmas_money_three_pots",
+ "title": "Got money for Christmas? What to do with it (UK)",
+ "disclaimer": "General education only. Example figures are illustrative. Not financial advice.",
+ "beats": [
+  {
+   "say": "You open a card on Christmas Day, and there's fifty pounds inside. By New Year, where's it gone? For most of us, no idea.",
+   "tag": "[curious]",
+   "card": {
+    "kind": "number",
+    "value": "£50",
+    "label": "Illustrative: Christmas money",
+    "c": "yellow"
+   }
+  },
+  {
+   "say": "Today, what to do with money you get at Christmas. Cash, gift cards, even a work bonus. One simple split, so it doesn't just vanish.",
+   "tag": "[excited]",
+   "card": {
+    "kind": "title",
+    "text": "Got money for Christmas?",
+    "sub": "Don't let it vanish"
+   }
+  },
+  {
+   "say": "Quick one first. Did you get any money or gift cards this Christmas? Yes, no, or still hoping? Tell me in the comments.",
+   "tag": "",
+   "card": {
+    "kind": "question",
+    "text": "Get any money this Christmas?",
+    "options": [
+     "Yes",
+     "No",
+     "Still hoping"
+    ]
+   }
+  },
+  {
+   "say": "Here's why it vanishes. Gift money lands in your current account, mixes with everything else, and quietly pays for takeaways and train fares. It never feels like a gift.",
+   "tag": "[warm]",
+   "card": {
+    "kind": "big",
+    "text": "Why it vanishes",
+    "sub": "It mixes in with everything else",
+    "c": "white"
+   }
+  },
+  {
+   "say": "So the rule is simple. Give every pound a job, on the same day it arrives.",
+   "tag": "[dramatic pause]",
+   "card": {
+    "kind": "big",
+    "text": "Give every pound a job",
+    "sub": "On the day it lands",
+    "c": "yellow"
+   }
+  },
+  {
+   "say": "Here's the split. Three pots. Let's say you've got two hundred pounds. These figures are illustrative.",
+   "tag": "[excited]",
+   "card": {
+    "kind": "number",
+    "value": "£200",
+    "label": "Illustrative example",
+    "c": "green"
+   }
+  },
+  {
+   "say": "Pot one, half of it. One hundred pounds to your future. If you've got a costly debt or an overdraft, it goes there first. If not, it starts or tops up an emergency fund.",
+   "tag": "",
+   "card": {
+    "kind": "big",
+    "text": "1. Future: £100",
+    "sub": "Debt first, then emergency fund",
+    "c": "green"
+   }
+  },
+  {
+   "say": "Pot two, thirty percent. Sixty pounds towards one thing you actually want this year. A course, a trip, new trainers. Something you'd plan for anyway.",
+   "tag": "[curious]",
+   "card": {
+    "kind": "big",
+    "text": "2. Goal: £60",
+    "sub": "One thing you want this year",
+    "c": "yellow"
+   }
+  },
+  {
+   "say": "Pot three, twenty percent. Forty pounds to spend, guilt free. That's the point of a gift. Enjoy it.",
+   "tag": "[upbeat]",
+   "card": {
+    "kind": "big",
+    "text": "3. Fun: £40",
+    "sub": "Spend it, guilt free",
+    "c": "white"
+   }
+  },
+  {
+   "say": "Now, gift cards. Check the expiry date today, because many don't last forever. Set a reminder on your phone. And if a shop goes bust, a gift card can end up worthless, so don't sit on it for months.",
+   "tag": "[warm]",
+   "card": {
+    "kind": "list",
+    "title": "Gift cards",
+    "items": [
+     "Check the expiry date",
+     "Set a phone reminder",
+     "Don't sit on it for months"
+    ]
+   }
+  },
+  {
+   "say": "Got a work bonus? It's usually taxed like the rest of your pay, so check what actually lands before you plan the split.",
+   "tag": "",
+   "card": {
+    "kind": "big",
+    "text": "Work bonus?",
+    "sub": "Taxed like pay: check what lands",
+    "c": "white"
+   }
+  },
+  {
+   "say": "If debt is already a worry this Christmas, MoneyHelper offers free, confidential help. You don't have to sort it alone.",
+   "tag": "",
+   "card": {
+    "kind": "big",
+    "text": "Debt worries?",
+    "sub": "MoneyHelper: free, confidential help",
+    "c": "green"
+   }
+  },
+  {
+   "say": "Being rich in life isn't about how much you get. It's about what you do with it, the day it arrives.",
+   "tag": "[warm]",
+   "card": {
+    "kind": "big",
+    "text": "The day it lands",
+    "sub": "Give it a job",
+    "c": "green"
+   }
+  },
+  {
+   "say": "So, tell me. If you got some money this Christmas, which pot gets the most? Future, goal, or fun? Drop it in the comments. I read them all. And merry Christmas.",
+   "tag": "[excited]",
+   "card": {
+    "kind": "question",
+    "text": "Which pot gets the most?",
+    "options": [
+     "Future",
+     "Goal",
+     "Fun"
+    ]
+   }
+  }
+ ]
+}
