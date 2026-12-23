@@ -1,0 +1,89 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "signoff": "lesson",
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "SAME\nBASKET.",
+   "seconds": 2.1,
+   "say": "Same basket. Same supermarket.",
+   "theme": "shop"
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "One buys the",
+    "big brands."
+   ],
+   "seconds": 2.1,
+   "say": "One buys the big brands without looking.",
+   "theme": "shop"
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "One swaps a few",
+    "for own-brand."
+   ],
+   "seconds": 2.1,
+   "say": "The other swaps a few things for the shop's own brand. Same meals at home.",
+   "theme": "calc"
+  },
+  {
+   "type": "punch",
+   "text": "£10 A WEEK.\n(ILLUSTRATIVE)",
+   "seconds": 2.1,
+   "say": "Say that's ten pounds a week less.",
+   "theme": "cash"
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Over a year:",
+    "£520."
+   ],
+   "seconds": 2.1,
+   "say": "Over a year, that's five hundred and twenty pounds. Same trolley, near enough.",
+   "theme": "pay"
+  },
+  {
+   "type": "toggles",
+   "off": "Brand",
+   "on": "Own",
+   "seconds": 2.1,
+   "say": "This week, swap three things and see if anyone notices.",
+   "theme": "plan"
+  },
+  {
+   "type": "clock",
+   "text": "Brand or own?",
+   "seconds": 2.1,
+   "say": "So next shop: brand, or own?",
+   "theme": "think"
+  }
+ ],
+ "post": {
+  "title": "Same basket. £520 apart #shorts",
+  "tiktok_title": "Same basket. One buys big brands, one swaps a few for own-brand.",
+  "caption": "Same basket. One buys big brands, one swaps a few things for own-brand. Say £10 a week less: £520 a year (illustrative; prices vary).\nBrand or own? 👇\nNot financial advice.\n#moneytips #ukmoney #budgeting #richinlife\nFootage: Pexels",
+  "first_comment": "Brand or own? One word 👇",
+  "tags": [
+   "money tips",
+   "uk money",
+   "budgeting",
+   "supermarket"
+  ]
+ },
+ "voice": "giAoKpl5weRTCJK7uB9b",
+ "cuts": [
+  0.0,
+  2.68,
+  4.96,
+  9.48,
+  11.8,
+  16.92,
+  20.28
+ ]
+}

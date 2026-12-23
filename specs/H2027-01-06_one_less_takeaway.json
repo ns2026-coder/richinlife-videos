@@ -1,0 +1,81 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "punch",
+   "seconds": 2.0,
+   "text": "TWO\nTAKEAWAYS."
+  },
+  {
+   "type": "paper",
+   "seconds": 2.5,
+   "lines": [
+    "Two a week.",
+    "About £25 each."
+   ],
+   "per_word": 0.2
+  },
+  {
+   "type": "paper",
+   "seconds": 2.4,
+   "lines": [
+    "Drop one.",
+    "Cook once."
+   ],
+   "per_word": 0.2
+  },
+  {
+   "type": "punch",
+   "seconds": 2.2,
+   "text": "£25 A WEEK\nKEPT."
+  },
+  {
+   "type": "paper",
+   "seconds": 2.5,
+   "lines": [
+    "52 weeks:",
+    "£1,300 a year.",
+    "Illustrative."
+   ],
+   "per_word": 0.18
+  },
+  {
+   "type": "paper",
+   "seconds": 2.4,
+   "lines": [
+    "Same sofa.",
+    "Different fucking year."
+   ],
+   "per_word": 0.2
+  },
+  {
+   "type": "toggles",
+   "seconds": 2.2,
+   "off": "Order",
+   "on": "Cook"
+  },
+  {
+   "type": "clock",
+   "seconds": 2.2,
+   "text": "Order or cook?"
+  },
+  {
+   "type": "outro",
+   "seconds": 2.6
+  }
+ ],
+ "post": {
+  "title": "One less takeaway a week #shorts",
+  "tiktok_title": "Two takeaways a week? Drop one. £1,300 a year (illustrative).",
+  "caption": "Two takeaways a week at about £25 each. Drop one and that's £25 a week, £1,300 a year (illustrative).\nOrder or cook? 👇\nNot financial advice.\n#ukmoney #budgeting #moneytips #richinlife",
+  "first_comment": "Order or cook? One word 👇",
+  "tags": [
+   "uk money",
+   "budgeting",
+   "money tips",
+   "saving money"
+  ]
+ }
+}

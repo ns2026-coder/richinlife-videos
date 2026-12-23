@@ -1,0 +1,121 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.14,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "HALF IN\n= OUT",
+   "say": "Half in is the same as out. You just haven't admitted it yet."
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Gym twice.",
+    "Then gone."
+   ],
+   "say": "Gym twice in January. Then the bag sits by the door. That's one."
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Saved for a week.",
+    "Spent it Friday."
+   ],
+   "say": "Saved for a week. Spent the lot on Friday. That's two."
+  },
+  {
+   "type": "picture",
+   "pic": "road",
+   "text": "STILL\nTALKING",
+   "say": "The idea you talk about every weekend. Not opened in a month. That's three."
+  },
+  {
+   "type": "punch",
+   "text": "NOT HARD.\nHALF.",
+   "say": "You don't quit because it's hard. You quit because you were only ever half in."
+  },
+  {
+   "type": "toggles",
+   "off": "Trying",
+   "on": "Doing",
+   "say": "Trying leaves you a way out. Doing doesn't."
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "No half version.",
+    "In or out."
+   ],
+   "say": "There's no half version of this. You're in, or you're out."
+  },
+  {
+   "type": "picture",
+   "pic": "stairs",
+   "text": "ONE\nTHING",
+   "say": "All in doesn't mean everything at once. It means one thing, every single day."
+  },
+  {
+   "type": "clock",
+   "text": "Today. Not later.",
+   "say": "Pick it now. The walk, the page, the savings. Twenty minutes. Today."
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Tired? Still.",
+    "Skint? Still."
+   ],
+   "say": "Tired? Still do it. Skint? Still do it. Raining? Still do it."
+  },
+  {
+   "type": "picture",
+   "pic": "summit",
+   "text": "ALL\nIN",
+   "say": "The people you look up to aren't more talented. They just stopped doing half."
+  },
+  {
+   "type": "punch",
+   "text": "NO MORE\nHALF.",
+   "say": "So stop doing half a damn job on your own life."
+  },
+  {
+   "type": "picture",
+   "pic": "arms",
+   "text": "ALL OR\nHALF?",
+   "say": "All in, or half fucking in? Choose."
+  }
+ ],
+ "post": {
+  "title": "Half in is the same as out #shorts",
+  "tiktok_title": "Half in is the same as out. You just haven't admitted it yet.",
+  "caption": "Half in is the same as out. You just haven't admitted it yet.\nAll or half? 👇\n#motivation #discipline #mindset #richinlife",
+  "first_comment": "All or half? One word 👇",
+  "tags": [
+   "motivation",
+   "discipline",
+   "mindset",
+   "self improvement"
+  ]
+ },
+ "sign_lines": [
+  "Follow for more.",
+  "Now move."
+ ],
+ "voice": "DvhK1yIWv9GpUpAD6dsU",
+ "cuts": [
+  0.0,
+  4.2,
+  8.81,
+  13.07,
+  18.29,
+  22.92,
+  26.31,
+  29.87,
+  36.19,
+  40.61,
+  44.85,
+  50.58,
+  53.85
+ ]
+}

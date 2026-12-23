@@ -1,0 +1,89 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "signoff": "lesson",
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "SAME\nTRIP HOME.",
+   "seconds": 2.1,
+   "say": "Same trip home. Same two miles.",
+   "theme": "city"
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "One gets a taxi",
+    "twice a week."
+   ],
+   "seconds": 2.1,
+   "say": "One gets a taxi twice a week. About ten pounds a go.",
+   "theme": "car"
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "One gets the bus.",
+    "About £2."
+   ],
+   "seconds": 2.1,
+   "say": "The other gets the bus for about two pounds. Same door at the end.",
+   "theme": "road"
+  },
+  {
+   "type": "punch",
+   "text": "£16 A WEEK.\n(ILLUSTRATIVE)",
+   "seconds": 2.1,
+   "say": "That's sixteen pounds a week.",
+   "theme": "cash"
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Over a year:",
+    "£832."
+   ],
+   "seconds": 2.1,
+   "say": "Over a year, that's eight hundred and thirty-two pounds. For the same trip.",
+   "theme": "pay"
+  },
+  {
+   "type": "toggles",
+   "off": "Taxi",
+   "on": "Bus",
+   "seconds": 2.1,
+   "say": "Next time, check the bus times before you open the app.",
+   "theme": "phone"
+  },
+  {
+   "type": "clock",
+   "text": "Taxi or bus?",
+   "seconds": 2.1,
+   "say": "So tonight: taxi, or bus?",
+   "theme": "time"
+  }
+ ],
+ "post": {
+  "title": "Same trip home. £832 apart #shorts",
+  "tiktok_title": "Same trip home. One gets a taxi twice a week, one gets the bus.",
+  "caption": "Same trip home. One gets a taxi twice a week for about £10, one gets the bus for about £2. That's £832 a year apart (illustrative; fares vary).\nTaxi or bus? 👇\nNot financial advice.\n#moneytips #ukmoney #budgeting #richinlife\nFootage: Pexels",
+  "first_comment": "Taxi or bus? One word 👇",
+  "tags": [
+   "money tips",
+   "uk money",
+   "budgeting",
+   "saving money"
+  ]
+ },
+ "voice": "giAoKpl5weRTCJK7uB9b",
+ "cuts": [
+  0.0,
+  2.52,
+  6.28,
+  10.2,
+  12.48,
+  17.48,
+  20.76
+ ]
+}
