@@ -24,3 +24,5 @@
 - 2026-12-22: L20 Boxing Day sales: 5 checks before you buy (UK), 2:06, YouTube + TikTok 23 Dec 19:00, 972 credits (voice, 1,944 characters; sign-off reused). New script (all specs used), seasonal sales/spending topic with returns rules and MoneyHelper pointer; test render checked before voicing. ElevenLabs about 47,300 credits left after this run.
 
 - 2026-12-23: L21 Got money for Christmas? What to do with it (UK), 2:09, YouTube + TikTok 24 Dec 19:00, 970 credits (voice, 1,940 characters; sign-off reused). New script (all specs used), Christmas gift money three-pot split (future/goal/fun), gift card expiry and work bonus checks, MoneyHelper pointer; test render checked before voicing. ElevenLabs about 45,500 credits left after this run.
+
+- 2026-12-24: L22 5 things richer than money (a Christmas Day lesson), 2:10, YouTube + TikTok 25 Dec 19:00, 975 credits (voice, 1,950 characters; sign-off reused). New script (all specs used), first life-advice/mindset Christmas Day topic (time, people, health, peace of mind, purpose) with MoneyHelper pointer; test render checked before voicing. ElevenLabs about 43,500 credits left after this run.
