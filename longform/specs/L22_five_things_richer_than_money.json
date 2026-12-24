@@ -1,0 +1,159 @@
+{
+ "slug": "L22_five_things_richer_than_money",
+ "title": "5 things richer than money (a Christmas lesson)",
+ "disclaimer": "General education only. Example figures are illustrative. Not financial advice.",
+ "beats": [
+  {
+   "say": "Five things that make you richer than money ever could. And most of them cost nothing at all.",
+   "tag": "[curious]",
+   "card": {
+    "kind": "number",
+    "value": "5",
+    "label": "Things richer than money",
+    "c": "yellow"
+   }
+  },
+  {
+   "say": "Merry Christmas. Today's a little different. No budgets, no spreadsheets. Just five things that make a life feel rich, whatever's in your bank account.",
+   "tag": "[warm]",
+   "card": {
+    "kind": "title",
+    "text": "5 things richer than money",
+    "sub": "A Christmas Day lesson"
+   }
+  },
+  {
+   "say": "Quick one first. What made today feel rich for you? The people, the food, or a bit of peace and quiet? Tell me in the comments.",
+   "tag": "",
+   "card": {
+    "kind": "question",
+    "text": "What made today feel rich?",
+    "options": [
+     "People",
+     "Food",
+     "Peace"
+    ]
+   }
+  },
+  {
+   "say": "Number one. Time. You can always earn more money. You can't earn back an afternoon. Every hour you spend is a trade, so trade it for things that matter.",
+   "tag": "[warm]",
+   "card": {
+    "kind": "big",
+    "text": "1. Time",
+    "sub": "You can't earn back an afternoon",
+    "c": "green"
+   }
+  },
+  {
+   "say": "Here's a number that stops me in my tracks. An eighty year life is roughly four thousand weeks. That's it. So how you spend this week matters.",
+   "tag": "[dramatic pause]",
+   "card": {
+    "kind": "number",
+    "value": "4,000 weeks",
+    "label": "Roughly, in an 80-year life",
+    "c": "yellow"
+   }
+  },
+  {
+   "say": "Number two. People. The friends who'd pick up the phone at two in the morning. You can't buy them, but you can invest in them. A message, a call, turning up.",
+   "tag": "[upbeat]",
+   "card": {
+    "kind": "big",
+    "text": "2. People",
+    "sub": "A message, a call, turning up",
+    "c": "green"
+   }
+  },
+  {
+   "say": "Number three. Health. Sleep, a walk, a decent meal. Boring? Maybe. But it's the one asset that pays you back every single day.",
+   "tag": "",
+   "card": {
+    "kind": "big",
+    "text": "3. Health",
+    "sub": "Pays you back every day",
+    "c": "green"
+   }
+  },
+  {
+   "say": "Number four. Peace of mind. And this is where money does come in. Not lots of it. Just enough of a cushion that a broken boiler isn't a crisis.",
+   "tag": "[curious]",
+   "card": {
+    "kind": "big",
+    "text": "4. Peace of mind",
+    "sub": "A cushion, not a fortune",
+    "c": "green"
+   }
+  },
+  {
+   "say": "Here's an illustrative example. Put aside five pounds a week from January, and by next Christmas that's two hundred and sixty pounds of calm.",
+   "tag": "[excited]",
+   "card": {
+    "kind": "number",
+    "value": "£260",
+    "label": "Illustrative: £5 a week for a year",
+    "c": "green"
+   }
+  },
+  {
+   "say": "And if money worries are spoiling today, MoneyHelper offers free, confidential help. You don't have to sort it alone.",
+   "tag": "",
+   "card": {
+    "kind": "big",
+    "text": "Money worries?",
+    "sub": "MoneyHelper: free, confidential help",
+    "c": "white"
+   }
+  },
+  {
+   "say": "Number five. Purpose. Something to get up for. A skill you're building, a side project, a goal that's yours. Money is a tool for this, not the point of it.",
+   "tag": "[warm]",
+   "card": {
+    "kind": "big",
+    "text": "5. Purpose",
+    "sub": "Money is the tool, not the point",
+    "c": "green"
+   }
+  },
+  {
+   "say": "So, five things. Time, people, health, peace of mind, and purpose.",
+   "tag": "[upbeat]",
+   "card": {
+    "kind": "list",
+    "title": "Richer than money",
+    "items": [
+     "Time",
+     "People",
+     "Health",
+     "Peace of mind",
+     "Purpose"
+    ]
+   }
+  },
+  {
+   "say": "That's what being rich in life really means. Money helps. But it's never the whole story.",
+   "tag": "[dramatic pause]",
+   "card": {
+    "kind": "big",
+    "text": "Rich in life",
+    "sub": "Money helps. It's not the whole story",
+    "c": "yellow"
+   }
+  },
+  {
+   "say": "So tell me. Which one do you want more of in twenty twenty seven? Time, people, health, peace, or purpose? Drop it in the comments. I read them all. Merry Christmas.",
+   "tag": "[excited]",
+   "card": {
+    "kind": "question",
+    "text": "Which do you want more of?",
+    "options": [
+     "Time",
+     "People",
+     "Health",
+     "Peace",
+     "Purpose"
+    ]
+   }
+  }
+ ]
+}
