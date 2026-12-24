@@ -202,13 +202,15 @@ def luma(src):
 
 def shot(src, start, length, out, punch_in=True, flash=False, shake=False):
     br = max(-0.08, min(0.22, (85 - luma(src)) / 255 * 0.9))
-    z = "1+0.12*t/%.3f" % length if punch_in else "1.12-0.12*t/%.3f" % length
+    z = ("min(1.12,1+0.12*t/%.3f)" % length) if punch_in else ("max(1,1.12-0.12*t/%.3f)" % length)  # clamp: a frame past `length` must not shrink below the crop
     vf = (f"scale=w='trunc({W}*({z})/2)*2':h='trunc({H}*({z})/2)*2':eval=frame:force_original_aspect_ratio=increase,"
           f"crop={W}:{H}:x='(iw-{W})/2+{'28*sin(70*t)*lt(t,0.22)' if shake else '0'}':y='(ih-{H})/2',"
           f"eq=contrast=1.15:saturation=0.75:brightness={br:.3f},vignette=PI/5,fps={FPS},setsar=1")
     if flash: vf += ",fade=t=in:st=0:d=0.14:color=white"
     sh(["ffmpeg", "-v", "error", "-y", "-ss", f"{start:.2f}", "-i", src, "-t", f"{length:.3f}", "-vf", vf,
-        "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", out])
+        "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
+        # same colour tags on every shot, or the final overlay pass re-inits mid-video and fails
+        "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", "-color_range", "tv", out])
 
 
 def main():
@@ -284,7 +286,9 @@ def main():
     for k, (p, a, b) in enumerate(overlays, start=1):
         fc.append(f"[{last}][{k}:v]overlay=0:0:enable='between(t,{a:.3f},{b:.3f})'[v{k}]")
         last = f"v{k}"
-    fc.append(f"[{last}]drawbox=x=0:y=0:w='iw*t/{D:.3f}':h=12:color=0xFFD600@1:t=fill,trim=0:{D:.3f}[vout]")
+    # progress bar as a sliding colour strip (drawbox with a t-based width fails to configure on ffmpeg 6.1)
+    fc.append(f"color=c=0xFFD600:s={W}x12:r={FPS}:d={D:.3f}[bar]")
+    fc.append(f"[{last}][bar]overlay=x='-w+w*t/{D:.3f}':y=0:eof_action=pass,trim=0:{D:.3f}[vout]")
     # audio: original track + sfx
     ain = ["-i", old_video]
     sfx = [(n_, max(0.0, t)) for n_, t in sfx if t < D - 0.05]

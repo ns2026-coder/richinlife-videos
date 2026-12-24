@@ -1,0 +1,89 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "signoff": "lesson",
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "SAME\nPHONE.",
+   "seconds": 2.1,
+   "say": "Same phone. Same apps.",
+   "theme": "phone"
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "One has a card",
+    "saved in every app."
+   ],
+   "seconds": 2.1,
+   "say": "One has their card saved in every app. One tap, and it's bought.",
+   "theme": "social"
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "One types it",
+    "in each time."
+   ],
+   "seconds": 2.1,
+   "say": "The other types the card in each time. Long enough to ask: do I need this?",
+   "theme": "think"
+  },
+  {
+   "type": "punch",
+   "text": "£12 A WEEK.\n(ILLUSTRATIVE)",
+   "seconds": 2.1,
+   "say": "Say that pause stops twelve pounds a week of quick buys.",
+   "theme": "cash"
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Over a year:",
+    "£624."
+   ],
+   "seconds": 2.1,
+   "say": "Over a year, that's six hundred and twenty-four pounds.",
+   "theme": "calc"
+  },
+  {
+   "type": "toggles",
+   "off": "One tap",
+   "on": "Pause",
+   "seconds": 2.1,
+   "say": "Tonight, take your card out of one shopping app.",
+   "theme": "bills"
+  },
+  {
+   "type": "clock",
+   "text": "Tap or pause?",
+   "seconds": 2.1,
+   "say": "So: tap, or pause?",
+   "theme": "time"
+  }
+ ],
+ "post": {
+  "title": "Same phone. £624 apart #shorts",
+  "tiktok_title": "Same phone. One has a card saved in every app, one types it in.",
+  "caption": "Same phone. One has a card saved in every app, one types it in each time and stops about £12 a week of quick buys. That's £624 a year apart (illustrative).\nTap or pause? 👇\nNot financial advice.\n#moneytips #ukmoney #budgeting #richinlife\nFootage: Pexels",
+  "first_comment": "Tap or pause? One word 👇",
+  "tags": [
+   "money tips",
+   "uk money",
+   "budgeting",
+   "saving money"
+  ]
+ },
+ "voice": "giAoKpl5weRTCJK7uB9b",
+ "cuts": [
+  0.0,
+  2.04,
+  6.28,
+  11.4,
+  14.96,
+  18.4,
+  21.24
+ ]
+}

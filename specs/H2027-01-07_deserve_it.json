@@ -1,0 +1,81 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "punch",
+   "seconds": 2.0,
+   "text": "YOU DON'T\nDESERVE IT."
+  },
+  {
+   "type": "paper",
+   "seconds": 2.5,
+   "lines": [
+    "Not every day.",
+    "Not a normal Tuesday."
+   ],
+   "per_word": 0.2
+  },
+  {
+   "type": "paper",
+   "seconds": 2.5,
+   "lines": [
+    "A £3 'I deserve it'.",
+    "Five days a week."
+   ],
+   "per_word": 0.2
+  },
+  {
+   "type": "punch",
+   "seconds": 2.2,
+   "text": "£15 A WEEK\nGONE."
+  },
+  {
+   "type": "paper",
+   "seconds": 2.5,
+   "lines": [
+    "52 weeks:",
+    "£780 a year.",
+    "Illustrative."
+   ],
+   "per_word": 0.18
+  },
+  {
+   "type": "paper",
+   "seconds": 2.4,
+   "lines": [
+    "Earn the treat.",
+    "Then have it."
+   ],
+   "per_word": 0.2
+  },
+  {
+   "type": "toggles",
+   "seconds": 2.2,
+   "off": "Excuse",
+   "on": "Earned"
+  },
+  {
+   "type": "clock",
+   "seconds": 2.2,
+   "text": "Earned or excuse?"
+  },
+  {
+   "type": "outro",
+   "seconds": 2.6
+  }
+ ],
+ "post": {
+  "title": "You don't deserve a treat every day #shorts",
+  "tiktok_title": "A £3 'I deserve it' five days a week is £780 a year (illustrative).",
+  "caption": "A £3 'I deserve it' five days a week is £15 a week, £780 a year (illustrative). Earn the treat, then have it.\nEarned or excuse? 👇\nNot financial advice.\n#ukmoney #budgeting #moneytips #richinlife",
+  "first_comment": "Earned or excuse? One word 👇",
+  "tags": [
+   "uk money",
+   "budgeting",
+   "money tips",
+   "saving money"
+  ]
+ }
+}

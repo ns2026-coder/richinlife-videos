@@ -1,0 +1,89 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "signoff": "lesson",
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "SAME\nWORK BAG.",
+   "seconds": 2.1,
+   "say": "Same job. Same work bag.",
+   "theme": "work"
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "One buys a bottle",
+    "of water every day."
+   ],
+   "seconds": 2.1,
+   "say": "One buys a bottle of water on the way in. About a pound, every workday.",
+   "theme": "shop"
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "One fills a bottle",
+    "at the tap."
+   ],
+   "seconds": 2.1,
+   "say": "The other fills a bottle at the tap before they leave.",
+   "theme": "wake"
+  },
+  {
+   "type": "punch",
+   "text": "£5 A WEEK.\n(ILLUSTRATIVE)",
+   "seconds": 2.1,
+   "say": "That's five pounds a week.",
+   "theme": "cash"
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Over a year:",
+    "£260."
+   ],
+   "seconds": 2.1,
+   "say": "Over a year of workdays, that's about two hundred and sixty pounds. For water.",
+   "theme": "pay"
+  },
+  {
+   "type": "toggles",
+   "off": "Buy",
+   "on": "Refill",
+   "seconds": 2.1,
+   "say": "Tonight, put a bottle by the door.",
+   "theme": "plan"
+  },
+  {
+   "type": "clock",
+   "text": "Buy or refill?",
+   "seconds": 2.1,
+   "say": "So tomorrow: buy, or refill?",
+   "theme": "time"
+  }
+ ],
+ "post": {
+  "title": "Same work bag. £260 apart #shorts",
+  "tiktok_title": "Same job. One buys water every day, one fills a bottle at the tap.",
+  "caption": "Same job. One buys a bottle of water every workday for about £1, one fills a bottle at the tap. That's about £260 a year apart (illustrative; prices vary).\nBuy or refill? 👇\nNot financial advice.\n#moneytips #ukmoney #budgeting #richinlife\nFootage: Pexels",
+  "first_comment": "Buy or refill? One word 👇",
+  "tags": [
+   "money tips",
+   "uk money",
+   "budgeting",
+   "saving money"
+  ]
+ },
+ "voice": "giAoKpl5weRTCJK7uB9b",
+ "cuts": [
+  0.0,
+  2.36,
+  6.88,
+  9.85,
+  11.76,
+  17.12,
+  19.16
+ ]
+}
