@@ -1,0 +1,198 @@
+{
+ "slug": "L23_net_worth_in_10_minutes",
+ "title": "Work out your net worth in 10 minutes (UK)",
+ "disclaimer": "General education only. Example figures are illustrative. Capital at risk. Not financial advice.",
+ "beats": [
+  {
+   "say": "You can earn forty thousand pounds a year and still be going backwards. One number tells you the truth, and most people never check it.",
+   "tag": "[curious]",
+   "card": {
+    "kind": "number",
+    "value": "1 number",
+    "label": "Most people never check it",
+    "c": "yellow"
+   }
+  },
+  {
+   "say": "It's called your net worth. Everything you own, minus everything you owe. And this week before New Year is the perfect time to check.",
+   "tag": "[warm]",
+   "card": {
+    "kind": "title",
+    "text": "Your net worth",
+    "sub": "Worked out in 10 minutes, before New Year"
+   }
+  },
+  {
+   "say": "Quick question first. Have you ever worked out yours? Yes, no, or too scared to look? Tell me in the comments.",
+   "tag": "",
+   "card": {
+    "kind": "question",
+    "text": "Ever worked out your net worth?",
+    "options": [
+     "Yes",
+     "No",
+     "Too scared"
+    ]
+   }
+  },
+  {
+   "say": "Step one. Draw a line down a page. Own on the left, owe on the right. Ten minutes, tops.",
+   "tag": "[upbeat]",
+   "card": {
+    "kind": "big",
+    "text": "Step 1: Two columns",
+    "sub": "Own on the left, owe on the right",
+    "c": "green"
+   }
+  },
+  {
+   "say": "Own: your current account, savings, pension value, and anything you could sell, like a car. Be honest, not hopeful.",
+   "tag": "",
+   "card": {
+    "kind": "list",
+    "title": "What you own",
+    "items": [
+     "Current account",
+     "Savings",
+     "Pension value",
+     "Car (resale value)"
+    ]
+   }
+  },
+  {
+   "say": "Owe: credit cards, overdrafts, car finance, loans, buy now pay later. Log in and check. Don't guess.",
+   "tag": "[curious]",
+   "card": {
+    "kind": "list",
+    "title": "What you owe",
+    "items": [
+     "Credit cards",
+     "Overdraft",
+     "Car finance",
+     "Loans and pay later"
+    ]
+   }
+  },
+  {
+   "say": "Step two. Add up each side. An illustrative example. Meet Sam. Current account, eight hundred pounds. Savings, two thousand four hundred. Pension, six thousand five hundred. Car, three thousand. That's twelve thousand seven hundred pounds owned.",
+   "tag": "[excited]",
+   "card": {
+    "kind": "number",
+    "value": "£12,700",
+    "label": "Illustrative: what Sam owns",
+    "c": "green"
+   }
+  },
+  {
+   "say": "Now the other side. Credit card, one thousand nine hundred. Car finance, two thousand six hundred. Overdraft, three hundred. That's four thousand eight hundred pounds owed.",
+   "tag": "",
+   "card": {
+    "kind": "number",
+    "value": "£4,800",
+    "label": "Illustrative: what Sam owes",
+    "c": "red"
+   }
+  },
+  {
+   "say": "Twelve thousand seven hundred, minus four thousand eight hundred. Sam's net worth is seven thousand nine hundred pounds.",
+   "tag": "[dramatic pause]",
+   "card": {
+    "kind": "number",
+    "value": "£7,900",
+    "label": "Illustrative: Sam's net worth",
+    "c": "yellow"
+   }
+  },
+  {
+   "say": "Number negative? That's fine. It isn't a grade. It's a starting line.",
+   "tag": "[warm]",
+   "card": {
+    "kind": "big",
+    "text": "Negative? That's fine",
+    "sub": "It's a starting line, not a grade",
+    "c": "white"
+   }
+  },
+  {
+   "say": "If debt is keeping you up at night, MoneyHelper offers free, confidential help. You don't have to sort it alone.",
+   "tag": "",
+   "card": {
+    "kind": "big",
+    "text": "Struggling with debt?",
+    "sub": "MoneyHelper: free, confidential help",
+    "c": "white"
+   }
+  },
+  {
+   "say": "Step three. Check it every three months. Not every day. Watch the direction, not the size.",
+   "tag": "[upbeat]",
+   "card": {
+    "kind": "big",
+    "text": "Step 3: Every 3 months",
+    "sub": "Direction beats size",
+    "c": "green"
+   }
+  },
+  {
+   "say": "Say over the next year Sam pays fifteen hundred pounds off debt and saves another twelve hundred. That's net worth up two thousand seven hundred pounds, on the same salary.",
+   "tag": "[excited]",
+   "card": {
+    "kind": "number",
+    "value": "+£2,700",
+    "label": "Illustrative: one year of steady progress",
+    "c": "green"
+   }
+  },
+  {
+   "say": "One warning. Pension and investment values can go down as well as up. Capital is at risk. Watch the trend over years, not one quarter.",
+   "tag": "",
+   "card": {
+    "kind": "big",
+    "text": "Values go up and down",
+    "sub": "Capital at risk. Watch the trend",
+    "c": "white"
+   }
+  },
+  {
+   "say": "Here's the mindset shift. Your salary is what you earn. Your net worth is what you keep. Being rich in life means watching the second one.",
+   "tag": "[warm]",
+   "card": {
+    "kind": "versus",
+    "a": [
+     "What you earn",
+     "Salary"
+    ],
+    "b": [
+     "What you keep",
+     "Net worth"
+    ]
+   }
+  },
+  {
+   "say": "So, three steps. Two columns. Add up and subtract. Check every three months.",
+   "tag": "",
+   "card": {
+    "kind": "list",
+    "title": "Net worth in 3 steps",
+    "items": [
+     "Two columns: own and owe",
+     "Add up and subtract",
+     "Check every 3 months"
+    ]
+   }
+  },
+  {
+   "say": "So tell me. Will you work yours out before New Year? Yes, maybe, or already done? Drop it in the comments. I read them all.",
+   "tag": "[excited]",
+   "card": {
+    "kind": "question",
+    "text": "Working yours out?",
+    "options": [
+     "Yes",
+     "Maybe",
+     "Already done"
+    ]
+   }
+  }
+ ]
+}
