@@ -1,0 +1,69 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.14,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "YOU'RE\nA FAN.",
+   "say": "You know every move they made. Every video. Every interview. You're a fan."
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Fans watch.",
+    "Players train."
+   ],
+   "say": "Fans watch. Players train. And nobody ever paid to watch the bloody fan."
+  },
+  {
+   "type": "picture",
+   "pic": "stairs",
+   "text": "TWENTY\nMINUTES",
+   "say": "So tonight, close the video. Do the thing they did. Twenty minutes. Badly, if you have to."
+  },
+  {
+   "type": "toggles",
+   "off": "Watching",
+   "on": "Playing",
+   "say": "No one more video. No I'll start when I know enough. You know enough."
+  },
+  {
+   "type": "picture",
+   "pic": "wide",
+   "text": "YOUR\nTURN",
+   "say": "Do it every day, and one day someone's watching you."
+  },
+  {
+   "type": "clock",
+   "text": "Fan or player?",
+   "say": "So which one are you? Fan, or player?"
+  }
+ ],
+ "post": {
+  "title": "Fan or player? Pick one #shorts",
+  "tiktok_title": "You know every move they made. You're a fan. Fans watch. Players train.",
+  "caption": "You know every move they made. You're a fan. Fans watch. Players train.\nFan or player? 👇\n#motivation #discipline #mindset #richinlife",
+  "first_comment": "Fan or player? One word 👇",
+  "tags": [
+   "motivation",
+   "discipline",
+   "mindset",
+   "self improvement"
+  ]
+ },
+ "sign_lines": [
+  "Follow for more.",
+  "Now move."
+ ],
+ "voice": "DvhK1yIWv9GpUpAD6dsU",
+ "pilot": "pair 3, ~30 s side (length drawn at random after the topic was fixed); 9 Jan 12:00 = 60 s side, same topic",
+ "cuts": [
+  0.0,
+  5.96,
+  11.53,
+  17.64,
+  22.83,
+  26.66
+ ]
+}

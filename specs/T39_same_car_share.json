@@ -1,0 +1,89 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "signoff": "lesson",
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "SAME\nCOMMUTE.",
+   "say": "Same job. Same drive in.",
+   "theme": "car",
+   "seconds": 2.1
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "One drives alone.",
+    "Pays all the fuel."
+   ],
+   "say": "One drives in alone and pays all the fuel. Say thirty pounds a week.",
+   "theme": "road",
+   "seconds": 2.1
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "One shares the lift",
+    "with a colleague."
+   ],
+   "say": "The other shares the lift with a colleague going the same way, and they split it.",
+   "theme": "car",
+   "seconds": 2.1
+  },
+  {
+   "type": "punch",
+   "text": "£15 A WEEK.\n(ILLUSTRATIVE)",
+   "say": "That's fifteen pounds a week, not thirty.",
+   "theme": "city",
+   "seconds": 2.1
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "46 work weeks:",
+    "£690 a year."
+   ],
+   "say": "Over forty-six working weeks, that's about six hundred and ninety pounds a year.",
+   "theme": "work",
+   "seconds": 2.1
+  },
+  {
+   "type": "toggles",
+   "off": "Alone",
+   "on": "Shared",
+   "say": "Tomorrow, ask who lives your way. Only if it suits you both.",
+   "theme": "work",
+   "seconds": 2.1
+  },
+  {
+   "type": "clock",
+   "text": "Alone or shared?",
+   "say": "So: alone, or shared?",
+   "theme": "time",
+   "seconds": 2.1
+  }
+ ],
+ "post": {
+  "title": "Same commute. £690 apart #shorts",
+  "tiktok_title": "Same commute. One drives alone, one shares the lift and splits the fuel.",
+  "caption": "Same commute. One drives alone and pays about £30 a week in fuel, one shares the lift with a colleague and splits it. Over 46 work weeks that's about £690 a year apart (illustrative; fuel costs vary, and only when it's safe and suits you both).\nAlone or shared? 👇\nNot financial advice.\n#moneytips #ukmoney #budgeting #richinlife\nFootage: Pexels",
+  "first_comment": "Alone or shared? One word 👇",
+  "tags": [
+   "money tips",
+   "uk money",
+   "budgeting",
+   "saving money"
+  ]
+ },
+ "voice": "giAoKpl5weRTCJK7uB9b",
+ "cuts": [
+  0.0,
+  2.52,
+  7.16,
+  11.29,
+  14.16,
+  18.96,
+  22.84
+ ]
+}

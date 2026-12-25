@@ -14,7 +14,8 @@
 "R_M_rest_before_resentment",
 "R_YH05_check_the_renewal",
 "T34_same_phone_bill",
-"T35_same_trip_home"
+"T35_same_trip_home",
+"T40_same_library"
 ],
 "bag1": [
 "hype-batch-dec",
@@ -136,20 +137,24 @@
 "car18104090": [
 "T19_sinking_fund_car",
 "R_YH08_comparison_thief",
-"T35_same_trip_home"
+"T35_same_trip_home",
+"T39_same_car_share"
 ],
 "car8470297": [
 "T19_sinking_fund_car",
-"T31_same_pay_rise"
+"T31_same_pay_rise",
+"T39_same_car_share"
 ],
 "car8987283": [
 "T19_sinking_fund_car",
 "R_YH08_comparison_thief",
-"T35_same_trip_home"
+"T35_same_trip_home",
+"T39_same_car_share"
 ],
 "car8987408": [
 "T19_sinking_fund_car",
-"T31_same_pay_rise"
+"T31_same_pay_rise",
+"T39_same_car_share"
 ],
 "cash34583663": [
 "T16_latte_maths",
@@ -258,7 +263,8 @@
 "citynight": [
 "hype-batch-dec",
 "R_T156_shift_real_rate",
-"T32_same_friday"
+"T32_same_friday",
+"T40_same_library"
 ],
 "clock1": [
 "hype-batch-dec",
@@ -266,7 +272,8 @@
 "R_M_rest_before_resentment",
 "R_T05_inflation_10k",
 "T32_same_friday",
-"T37_same_water_bottle"
+"T37_same_water_bottle",
+"T39_same_car_share"
 ],
 "clock2": [
 "hype-batch-dec",
@@ -274,7 +281,8 @@
 "R_M18_bad_morning",
 "R_M_rest_before_resentment",
 "T33_same_weekly_shop",
-"T38_same_saved_card"
+"T38_same_saved_card",
+"T39_same_car_share"
 ],
 "coffee34800213": [
 "T16_latte_maths",
@@ -291,12 +299,14 @@
 "coffee3832273": [
 "T16_latte_maths",
 "T23_round_ups",
-"T31_same_pay_rise"
+"T31_same_pay_rise",
+"T40_same_library"
 ],
 "coffee6343567": [
 "T16_latte_maths",
 "T18_minimum_payment_trap",
-"T31_same_pay_rise"
+"T31_same_pay_rise",
+"T40_same_library"
 ],
 "construct": [
 "hype-batch-dec",
@@ -376,7 +386,8 @@
 "M38_finish_the_year",
 "M44_hard_thing_first",
 "R_M15_nobody_sees_the_reps",
-"R_M19_finish_one_thing"
+"R_M19_finish_one_thing",
+"T39_same_car_share"
 ],
 "gym4761432": [
 "M35_tired_isnt_a_reason",
@@ -435,12 +446,14 @@
 "laptop": [
 "hype-batch-dec",
 "R_M15_nobody_sees_the_reps",
-"T21_pay_yourself_first"
+"T21_pay_yourself_first",
+"T39_same_car_share"
 ],
 "latework": [
 "hype-batch-dec",
 "M45_consistent_not_perfect",
-"T18_minimum_payment_trap"
+"T18_minimum_payment_trap",
+"T39_same_car_share"
 ],
 "lift1": [
 "hype-batch-dec",
@@ -459,7 +472,9 @@
 ],
 "melb": [
 "hype-batch-dec",
-"R_YH09_your_mates_budget"
+"R_YH09_your_mates_budget",
+"T39_same_car_share",
+"T40_same_library"
 ],
 "mtnmist": [
 "hype-batch-dec",
@@ -467,7 +482,8 @@
 ],
 "mtnsnow": [
 "hype-batch-dec",
-"T34_same_phone_bill"
+"T34_same_phone_bill",
+"T39_same_car_share"
 ],
 "nighttraffic": [
 "hype-batch-dec",
@@ -703,7 +719,8 @@
 ],
 "road27834537": [
 "M46_discomfort_is_the_price",
-"M45_consistent_not_perfect"
+"M45_consistent_not_perfect",
+"T39_same_car_share"
 ],
 "road39498541": [
 "M44_hard_thing_first",
@@ -744,7 +761,8 @@
 "M39_quiet_work",
 "R_M13_stop_negotiating",
 "R_M14_two_minute_version",
-"R_YH07_budget_isnt_punishment"
+"R_YH07_budget_isnt_punishment",
+"T39_same_car_share"
 ],
 "runbridge": [
 "hype-batch-dec",
@@ -761,7 +779,8 @@
 "M38_finish_the_year",
 "R_M13_stop_negotiating",
 "R_M18_bad_morning",
-"R_YH09_your_mates_budget"
+"R_YH09_your_mates_budget",
+"T40_same_library"
 ],
 "runroad": [
 "hype-batch-dec",
@@ -791,7 +810,8 @@
 "R_T_cost_per_wear",
 "T21_pay_yourself_first",
 "T33_same_weekly_shop",
-"T36_same_basket"
+"T36_same_basket",
+"T40_same_library"
 ],
 "shop8799885": [
 "T20_cashback_isnt_saving",
@@ -801,7 +821,8 @@
 "R_T_cost_per_wear",
 "T21_pay_yourself_first",
 "T33_same_weekly_shop",
-"T36_same_basket"
+"T36_same_basket",
+"T40_same_library"
 ],
 "shop9015595": [
 "T24_gift_list_rule",
@@ -859,13 +880,15 @@
 "M37_your_circle",
 "T26_free_fun",
 "R_YH09_your_mates_budget",
-"R_YH10_dont_lend"
+"R_YH10_dont_lend",
+"T40_same_library"
 ],
 "social8757849": [
 "M37_your_circle",
 "R_YH07_budget_isnt_punishment",
 "R_YH09_your_mates_budget",
-"T32_same_friday"
+"T32_same_friday",
+"T40_same_library"
 ],
 "sport20521082": [
 "T22_emergency_fund_target",
@@ -960,13 +983,15 @@
 "T17_one_month_ahead",
 "M38_finish_the_year",
 "R_T05_inflation_10k",
-"R_T11_overtime_isnt_normal"
+"R_T11_overtime_isnt_normal",
+"T40_same_library"
 ],
 "sport7591606": [
 "T20_cashback_isnt_saving",
 "T23_round_ups",
 "M45_consistent_not_perfect",
-"R_T10_subscription_maths"
+"R_T10_subscription_maths",
+"T39_same_car_share"
 ],
 "sport8050146": [
 "T19_sinking_fund_car",
@@ -991,13 +1016,15 @@
 "M46_discomfort_is_the_price",
 "T26_free_fun",
 "R_M15_nobody_sees_the_reps",
-"R_T156_shift_real_rate"
+"R_T156_shift_real_rate",
+"T39_same_car_share"
 ],
 "sport8685964": [
 "M46_discomfort_is_the_price",
 "T27_overdraft_isnt_savings",
 "R_T06_13_paydays",
-"T31_same_pay_rise"
+"T31_same_pay_rise",
+"T40_same_library"
 ],
 "sprintprep": [
 "hype-batch-dec",
@@ -1170,7 +1197,8 @@
 "M39_quiet_work",
 "M44_hard_thing_first",
 "R_M15_nobody_sees_the_reps",
-"R_M18_bad_morning"
+"R_M18_bad_morning",
+"T40_same_library"
 ],
 "wake7236779": [
 "M35_tired_isnt_a_reason",
@@ -1182,7 +1210,8 @@
 "M35_tired_isnt_a_reason",
 "R_M12_excuses_have_a_price",
 "R_M13_stop_negotiating",
-"T37_same_water_bottle"
+"T37_same_water_bottle",
+"T40_same_library"
 ],
 "watch": [
 "hype-batch-dec",
@@ -1190,17 +1219,20 @@
 "R_M18_bad_morning",
 "T21_pay_yourself_first",
 "T32_same_friday",
-"T35_same_trip_home"
+"T35_same_trip_home",
+"T40_same_library"
 ],
 "work5972652": [
 "T15_self_assessment",
 "R_M_keep_one_hour",
-"T18_minimum_payment_trap"
+"T18_minimum_payment_trap",
+"T39_same_car_share"
 ],
 "work5972923": [
 "M37_your_circle",
 "M39_quiet_work",
-"R_T156_shift_real_rate"
+"R_T156_shift_real_rate",
+"T40_same_library"
 ],
 "work6549985": [
 "M35_tired_isnt_a_reason",
@@ -1215,7 +1247,8 @@
 "work6789604": [
 "M35_tired_isnt_a_reason",
 "M39_quiet_work",
-"R_T11_overtime_isnt_normal"
+"R_T11_overtime_isnt_normal",
+"T39_same_car_share"
 ],
 "work8369274": [
 "M47_start_before_ready",
@@ -1232,6 +1265,7 @@
 "work9617515": [
 "T15_self_assessment",
 "R_M_keep_one_hour",
-"R_M_rest_before_resentment"
+"R_M_rest_before_resentment",
+"T40_same_library"
 ]
 }

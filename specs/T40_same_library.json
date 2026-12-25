@@ -1,0 +1,89 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "signoff": "lesson",
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "SAME\nBOOKWORM.",
+   "say": "Same love of books.",
+   "theme": "coffee",
+   "seconds": 2.1
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "One buys two new",
+    "books a month."
+   ],
+   "say": "One buys two new books a month. About ten pounds each.",
+   "theme": "shop",
+   "seconds": 2.1
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "One borrows them",
+    "free from the library."
+   ],
+   "say": "The other borrows the same books free from the local library, or its app.",
+   "theme": "city",
+   "seconds": 2.1
+  },
+  {
+   "type": "punch",
+   "text": "£20 A MONTH.\n(ILLUSTRATIVE)",
+   "say": "That's twenty pounds a month.",
+   "theme": "social",
+   "seconds": 2.1
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Over a year:",
+    "£240."
+   ],
+   "say": "Over a year, two hundred and forty pounds. Same stories.",
+   "theme": "wake",
+   "seconds": 2.1
+  },
+  {
+   "type": "toggles",
+   "off": "Buy",
+   "on": "Borrow",
+   "say": "This week, get a library card. Joining is free.",
+   "theme": "work",
+   "seconds": 2.1
+  },
+  {
+   "type": "clock",
+   "text": "Buy or borrow?",
+   "say": "So next book: buy, or borrow?",
+   "theme": "time",
+   "seconds": 2.1
+  }
+ ],
+ "post": {
+  "title": "Same books. £240 apart #shorts",
+  "tiktok_title": "Same love of books. One buys two a month, one borrows them free.",
+  "caption": "Same love of books. One buys two new books a month at about £10 each, one borrows them free from the library. That's £240 a year apart (illustrative; prices vary).\nBuy or borrow? 👇\nNot financial advice.\n#moneytips #ukmoney #budgeting #richinlife\nFootage: Pexels",
+  "first_comment": "Buy or borrow? One word 👇",
+  "tags": [
+   "money tips",
+   "uk money",
+   "budgeting",
+   "saving money"
+  ]
+ },
+ "voice": "giAoKpl5weRTCJK7uB9b",
+ "cuts": [
+  0.0,
+  1.64,
+  5.4,
+  9.64,
+  11.68,
+  15.88,
+  19.0
+ ]
+}

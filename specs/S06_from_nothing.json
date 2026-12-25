@@ -43,8 +43,8 @@
   },
   {
    "type": "toggles",
-   "off": "Finish line",
-   "on": "Start line",
+   "off": "Finish",
+   "on": "Start",
    "say": "Because debt-free wasn't the finish line. It was the start line.",
    "seconds": 3.4
   },
@@ -70,5 +70,14 @@
  "sign_lines": [
   "Follow for more.",
   "Now move."
+ ],
+ "cuts": [
+  0.0,
+  2.68,
+  4.92,
+  7.88,
+  10.68,
+  13.08,
+  17.0
  ]
 }

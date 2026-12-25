@@ -1,0 +1,81 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "punch",
+   "seconds": 2.0,
+   "text": "£35 A\nMONTH."
+  },
+  {
+   "type": "paper",
+   "seconds": 2.5,
+   "lines": [
+    "You went twice.",
+    "That's £17.50 a go."
+   ],
+   "per_word": 0.2
+  },
+  {
+   "type": "paper",
+   "seconds": 2.5,
+   "lines": [
+    "Twelve months of that:",
+    "£420 a year.",
+    "Illustrative."
+   ],
+   "per_word": 0.18
+  },
+  {
+   "type": "punch",
+   "seconds": 2.2,
+   "text": "GO OR\nCANCEL."
+  },
+  {
+   "type": "paper",
+   "seconds": 2.5,
+   "lines": [
+    "Book three sessions",
+    "in your diary today."
+   ],
+   "per_word": 0.2
+  },
+  {
+   "type": "paper",
+   "seconds": 2.5,
+   "lines": [
+    "Won't book them?",
+    "Check how to cancel."
+   ],
+   "per_word": 0.2
+  },
+  {
+   "type": "toggles",
+   "seconds": 2.2,
+   "off": "Paying",
+   "on": "Going"
+  },
+  {
+   "type": "clock",
+   "seconds": 2.2,
+   "text": "Go or cancel?"
+  },
+  {
+   "type": "outro",
+   "seconds": 2.6
+  }
+ ],
+ "post": {
+  "title": "£35 a month. You went twice #shorts",
+  "tiktok_title": "£35 a month on a gym you went to twice is £17.50 a visit (illustrative).",
+  "caption": "£35 a month and you went twice: that's £17.50 a visit, £420 a year (illustrative). Book three sessions today, or check how to cancel.\nGo or cancel? 👇\nNot financial advice.\n#ukmoney #budgeting #moneytips #richinlife",
+  "first_comment": "Go or cancel? One word 👇",
+  "tags": [
+   "uk money",
+   "budgeting",
+   "money tips",
+   "saving money"
+  ]
+ }
+}
