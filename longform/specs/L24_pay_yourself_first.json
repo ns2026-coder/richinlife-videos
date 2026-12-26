@@ -1,0 +1,174 @@
+{
+ "slug": "L24_pay_yourself_first",
+ "title": "Pay yourself first: the payday habit (UK)",
+ "disclaimer": "General education only. Example figures are illustrative. Not financial advice.",
+ "beats": [
+  {
+   "say": "If you save whatever's left at the end of the month, you'll probably save nothing. Here's why, and the simple fix that changes it.",
+   "tag": "[curious]",
+   "card": {
+    "kind": "number",
+    "value": "£0",
+    "label": "What 'whatever's left' usually saves",
+    "c": "red"
+   }
+  },
+  {
+   "say": "It's called paying yourself first. Your savings leave your account the day you get paid, before you spend a penny. Not last. First.",
+   "tag": "[warm]",
+   "card": {
+    "kind": "title",
+    "text": "Pay yourself first",
+    "sub": "The payday habit that saves for you"
+   }
+  },
+  {
+   "say": "Quick question. Do you save first, save what's left, or not save at all yet? Tell me in the comments.",
+   "tag": "",
+   "card": {
+    "kind": "question",
+    "text": "Save first or what's left?",
+    "options": [
+     "First",
+     "What's left",
+     "Not yet"
+    ]
+   }
+  },
+  {
+   "say": "Why does it work? Because spending grows to fill whatever's in your account. If the money isn't sitting there, you don't miss it.",
+   "tag": "[upbeat]",
+   "card": {
+    "kind": "big",
+    "text": "Spending fills the space",
+    "sub": "Move it before you see it",
+    "c": "white"
+   }
+  },
+  {
+   "say": "Step one. Pick an amount you won't miss. Not a heroic number. Five percent of your take-home pay is a great start.",
+   "tag": "",
+   "card": {
+    "kind": "big",
+    "text": "Step 1: Pick 5%",
+    "sub": "An amount you won't miss",
+    "c": "green"
+   }
+  },
+  {
+   "say": "An illustrative example. Take-home pay of two thousand pounds a month. Five percent is one hundred pounds. Over a year, that's one thousand two hundred pounds, without even thinking about it.",
+   "tag": "[excited]",
+   "card": {
+    "kind": "number",
+    "value": "£1,200",
+    "label": "Illustrative: 5% of £2,000 a month, for a year",
+    "c": "green"
+   }
+  },
+  {
+   "say": "Step two. Set up a standing order for the day after payday, into a separate savings account. Separate matters. Out of sight, out of mind.",
+   "tag": "",
+   "card": {
+    "kind": "list",
+    "title": "Step 2: Automate it",
+    "items": [
+     "Standing order",
+     "Day after payday",
+     "Separate account",
+     "Away from spending"
+    ]
+   }
+  },
+  {
+   "say": "Step three. Every time you get a pay rise, add one percent. You barely notice, because you never had it.",
+   "tag": "[curious]",
+   "card": {
+    "kind": "big",
+    "text": "Step 3: +1% each pay rise",
+    "sub": "You never miss what you never had",
+    "c": "green"
+   }
+  },
+  {
+   "say": "Here's what that does. Start at five percent and add one percent a year, until you reach ten. On the same two thousand pounds, to keep it simple, that's ten thousand eight hundred pounds saved in six years, before any interest.",
+   "tag": "[dramatic pause]",
+   "card": {
+    "kind": "number",
+    "value": "£10,800",
+    "label": "Illustrative: 6 years, 5% rising to 10%",
+    "c": "yellow"
+   }
+  },
+  {
+   "say": "Compare that with saving whatever's left. For most people, that ends up close to nothing.",
+   "tag": "",
+   "card": {
+    "kind": "versus",
+    "a": [
+     "Save what's left",
+     "Often £0"
+    ],
+    "b": [
+     "Pay yourself first",
+     "£10,800"
+    ]
+   }
+  },
+  {
+   "say": "Got expensive debt, like credit cards? Keep a small buffer, then put the extra towards the debt. And if debt is getting heavy, MoneyHelper offers free, confidential help.",
+   "tag": "",
+   "card": {
+    "kind": "big",
+    "text": "Got expensive debt?",
+    "sub": "MoneyHelper: free, confidential help",
+    "c": "white"
+   }
+  },
+  {
+   "say": "And this isn't just about money. Pay yourself first with your time too. Your best hour of the day goes to your goals, before the world gets it.",
+   "tag": "[warm]",
+   "card": {
+    "kind": "big",
+    "text": "Works with time too",
+    "sub": "Your best hour goes to your goals",
+    "c": "yellow"
+   }
+  },
+  {
+   "say": "New Year is five days away. Set it up before then, and January starts with you getting paid first.",
+   "tag": "[upbeat]",
+   "card": {
+    "kind": "big",
+    "text": "Set it up before New Year",
+    "sub": "Five days. Ten minutes.",
+    "c": "green"
+   }
+  },
+  {
+   "say": "So, three steps. Pick five percent. Automate it the day after payday. Add one percent every pay rise.",
+   "tag": "",
+   "card": {
+    "kind": "list",
+    "title": "Pay yourself first",
+    "items": [
+     "Pick 5%",
+     "Automate it after payday",
+     "+1% every pay rise"
+    ]
+   }
+  },
+  {
+   "say": "So tell me. Will you pay yourself first this January? Yes, already do, or not yet? Drop it in the comments. I read them all.",
+   "tag": "[excited]",
+   "card": {
+    "kind": "question",
+    "text": "Paying yourself first?",
+    "options": [
+     "Yes",
+     "Already do",
+     "Not yet"
+    ]
+   }
+  }
+ ]
+}
