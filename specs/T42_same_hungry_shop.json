@@ -1,0 +1,89 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "signoff": "lesson",
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "SAME\nSHOP.",
+   "say": "Same supermarket. Same list.",
+   "theme": "shop",
+   "seconds": 2.1
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "One goes straight",
+    "after work, starving."
+   ],
+   "say": "One goes straight after work, starving.",
+   "theme": "city",
+   "seconds": 2.1
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "One eats first,",
+    "then goes."
+   ],
+   "say": "The other eats something first, then goes.",
+   "theme": "social",
+   "seconds": 2.1
+  },
+  {
+   "type": "punch",
+   "text": "£8 A WEEK.\n(ILLUSTRATIVE)",
+   "say": "Say the hungry trip adds eight pounds of extras a week.",
+   "theme": "pay",
+   "seconds": 2.1
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Over a year:",
+    "£416."
+   ],
+   "say": "Over a year, that's four hundred and sixteen pounds. Same list.",
+   "theme": "plan",
+   "seconds": 2.1
+  },
+  {
+   "type": "toggles",
+   "off": "Hungry",
+   "on": "Fed",
+   "say": "This week, have a snack before you shop. Stick to the list.",
+   "theme": "think",
+   "seconds": 2.1
+  },
+  {
+   "type": "clock",
+   "text": "Hungry or fed?",
+   "say": "So next shop: hungry, or fed?",
+   "theme": "time",
+   "seconds": 2.1
+  }
+ ],
+ "post": {
+  "title": "Same shop. £416 apart #shorts",
+  "tiktok_title": "Same supermarket, same list. One shops starving, one eats first.",
+  "caption": "Same supermarket, same list. One shops straight after work, starving, one eats first. Say the hungry trip adds £8 of extras a week: £416 a year (illustrative).\nHungry or fed? 👇\nNot financial advice.\n#moneytips #ukmoney #budgeting #richinlife\nFootage: Pexels",
+  "first_comment": "Hungry or fed? One word 👇",
+  "tags": [
+   "money tips",
+   "uk money",
+   "budgeting",
+   "saving money"
+  ]
+ },
+ "voice": "giAoKpl5weRTCJK7uB9b",
+ "cuts": [
+  0.0,
+  2.6,
+  5.56,
+  8.44,
+  11.84,
+  16.36,
+  20.04
+ ]
+}

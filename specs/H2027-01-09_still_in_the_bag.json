@@ -1,0 +1,81 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "punch",
+   "seconds": 2.0,
+   "text": "STILL\nIN THE BAG?"
+  },
+  {
+   "type": "paper",
+   "seconds": 2.5,
+   "lines": [
+    "The jumper you'll",
+    "never wear."
+   ],
+   "per_word": 0.2
+  },
+  {
+   "type": "paper",
+   "seconds": 2.5,
+   "lines": [
+    "Three gifts at £20:",
+    "£60 in a drawer.",
+    "Illustrative."
+   ],
+   "per_word": 0.18
+  },
+  {
+   "type": "punch",
+   "seconds": 2.2,
+   "text": "KEEP OR\nRETURN."
+  },
+  {
+   "type": "paper",
+   "seconds": 2.5,
+   "lines": [
+    "Find the receipt.",
+    "Check the return date."
+   ],
+   "per_word": 0.2
+  },
+  {
+   "type": "paper",
+   "seconds": 2.5,
+   "lines": [
+    "Keeping it? Fine.",
+    "Make it a choice."
+   ],
+   "per_word": 0.2
+  },
+  {
+   "type": "toggles",
+   "seconds": 2.2,
+   "off": "Drawer",
+   "on": "Back"
+  },
+  {
+   "type": "clock",
+   "seconds": 2.2,
+   "text": "Keep or return?"
+  },
+  {
+   "type": "outro",
+   "seconds": 2.6
+  }
+ ],
+ "post": {
+  "title": "That jumper is still in the bag #shorts",
+  "tiktok_title": "Three unwanted gifts at £20 each is £60 sitting in a drawer (illustrative).",
+  "caption": "The gift you'll never use is money sitting in a drawer. Three at about £20 each is £60 (illustrative). Find the receipt and check the return date; returns policies vary.\nKeep or return? 👇\nNot financial advice.\n#ukmoney #budgeting #moneytips #richinlife",
+  "first_comment": "Keep or return? One word 👇",
+  "tags": [
+   "uk money",
+   "budgeting",
+   "money tips",
+   "january"
+  ]
+ }
+}

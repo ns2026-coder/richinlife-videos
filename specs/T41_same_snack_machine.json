@@ -1,0 +1,89 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "signoff": "lesson",
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "SAME\nOFFICE.",
+   "say": "Same job. Same three o'clock slump.",
+   "theme": "work",
+   "seconds": 2.1
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "One buys a £2 snack",
+    "every workday."
+   ],
+   "say": "One buys a two pound snack from the machine every workday.",
+   "theme": "coffee",
+   "seconds": 2.1
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "One brings a multipack",
+    "from the weekly shop."
+   ],
+   "say": "The other brings a multipack from the weekly shop. About three pounds a week.",
+   "theme": "shop",
+   "seconds": 2.1
+  },
+  {
+   "type": "punch",
+   "text": "£7 A WEEK.\n(ILLUSTRATIVE)",
+   "say": "That's seven pounds a week apart.",
+   "theme": "calc",
+   "seconds": 2.1
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Over 46 work weeks:",
+    "£322."
+   ],
+   "say": "Over forty six work weeks, three hundred and twenty two pounds. Same snacks.",
+   "theme": "cash",
+   "seconds": 2.1
+  },
+  {
+   "type": "toggles",
+   "off": "Machine",
+   "on": "Bag",
+   "say": "This week, put the snacks in your bag the night before.",
+   "theme": "wake",
+   "seconds": 2.1
+  },
+  {
+   "type": "clock",
+   "text": "Machine or bag?",
+   "say": "So tomorrow at three: machine, or bag?",
+   "theme": "time",
+   "seconds": 2.1
+  }
+ ],
+ "post": {
+  "title": "Same slump. £322 apart #shorts",
+  "tiktok_title": "Same 3pm slump. One buys from the machine, one brings a multipack.",
+  "caption": "Same job, same 3pm slump. One buys a £2 snack from the machine every workday, one brings a multipack from the weekly shop for about £3 a week. Over 46 work weeks that's £322 apart (illustrative; prices vary).\nMachine or bag? 👇\nNot financial advice.\n#moneytips #ukmoney #budgeting #richinlife\nFootage: Pexels",
+  "first_comment": "Machine or bag? One word 👇",
+  "tags": [
+   "money tips",
+   "uk money",
+   "budgeting",
+   "saving money"
+  ]
+ },
+ "voice": "giAoKpl5weRTCJK7uB9b",
+ "cuts": [
+  0.0,
+  3.24,
+  6.88,
+  11.16,
+  13.56,
+  18.76,
+  21.8
+ ]
+}

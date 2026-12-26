@@ -1,0 +1,91 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.14,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "YOU'RE\nA FAN.",
+   "say": "You know every move they made. Every video. Every interview. You're a fan."
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Fans watch.",
+    "Players train."
+   ],
+   "say": "Fans watch. Players train. And nobody ever paid to watch the bloody fan."
+  },
+  {
+   "type": "picture",
+   "pic": "road",
+   "text": "SAVED\nNOT DONE",
+   "say": "You've saved the workout. Saved the recipe. Saved the business idea. Saved. Never done."
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Ten videos on running.",
+    "Zero miles."
+   ],
+   "say": "Ten videos on how to start running. Zero miles. Every tip for saving money. Zero pounds put away."
+  },
+  {
+   "type": "toggles",
+   "off": "Saved",
+   "on": "Done",
+   "say": "Watching feels like progress. It isn't. It's somebody else's progress."
+  },
+  {
+   "type": "picture",
+   "pic": "stairs",
+   "text": "TWENTY\nMINUTES",
+   "say": "So tonight, close the video. Do the thing they did. Twenty minutes. Badly, if you have to."
+  },
+  {
+   "type": "punch",
+   "text": "YOU KNOW\nENOUGH.",
+   "say": "No one more video. No I'll start when I know enough. You know enough. You've known for months."
+  },
+  {
+   "type": "picture",
+   "pic": "summit",
+   "text": "YOUR\nTURN",
+   "say": "Do it every day. Twenty minutes becomes a habit. The habit becomes the result. And one day, someone's watching you."
+  },
+  {
+   "type": "clock",
+   "text": "Fan or player?",
+   "say": "So which one are you? Fan, or player?"
+  }
+ ],
+ "post": {
+  "title": "Fans watch. Players train #shorts",
+  "tiktok_title": "You've saved the workout, the recipe, the idea. Saved. Never done. Fan or player?",
+  "caption": "You've saved the workout. Saved the recipe. Saved the idea. Saved, never done. Fans watch. Players train.\nFan or player? 👇\n#motivation #discipline #mindset #richinlife",
+  "first_comment": "Fan or player? One word 👇",
+  "tags": [
+   "motivation",
+   "discipline",
+   "mindset",
+   "self improvement"
+  ]
+ },
+ "sign_lines": [
+  "Follow for more.",
+  "Now move."
+ ],
+ "voice": "DvhK1yIWv9GpUpAD6dsU",
+ "pilot": "pair 3, ~60 s side (same hook, three beats, CTA and look as M101v; two extra everyday examples added, so example count is a known confound)",
+ "cuts": [
+  0.0,
+  6.04,
+  11.63,
+  18.12,
+  25.48,
+  30.44,
+  36.68,
+  43.4,
+  51.56
+ ]
+}
