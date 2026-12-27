@@ -1,0 +1,91 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.14,
+ "scenes": [
+  {
+   "type": "paper",
+   "lines": [
+    "Same complaint",
+    "as last year."
+   ],
+   "say": "You complained about it again today. The job. The money. Your body. Same complaint as last year."
+  },
+  {
+   "type": "punch",
+   "text": "CHANGE IT.\nOR DROP IT.",
+   "say": "Here's the deal. Change it, or drop it. There is no third option."
+  },
+  {
+   "type": "picture",
+   "pic": "road",
+   "text": "ONE\nAPPLICATION",
+   "say": "Moaning about your pay doesn't raise it. One application does."
+  },
+  {
+   "type": "toggles",
+   "off": "Moaning",
+   "on": "Moving",
+   "say": "Moaning about your body doesn't move it. One walk does. Moaning about money doesn't save it. One transfer does."
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Complaining",
+    "isn't doing."
+   ],
+   "say": "Complaining feels like doing something. It isn't. It's just noise you get bloody used to."
+  },
+  {
+   "type": "picture",
+   "pic": "arms",
+   "text": "TEN\nMINUTES",
+   "say": "So pick the one thing you moan about most. Tonight, do one thing about it. Ten minutes."
+  },
+  {
+   "type": "punch",
+   "text": "DO IT.\nOR DROP IT.",
+   "say": "And if you won't do anything about it, fine. Then stop talking about it. Drop it for good."
+  },
+  {
+   "type": "picture",
+   "pic": "stairs",
+   "text": "EVERY\nDAY",
+   "say": "Every day you act, the complaint gets smaller. Every day you don't, it gets louder. And you know which one you've been doing."
+  },
+  {
+   "type": "clock",
+   "text": "Complain or change?",
+   "say": "So which is it? Complain, or change?"
+  }
+ ],
+ "post": {
+  "title": "Change it or drop it #shorts",
+  "tiktok_title": "You complained about it again today. Change it, or drop it. No third option.",
+  "caption": "You complained about it again today. Same complaint as last year. Change it, or drop it. No third option.\nComplain or change? 👇\n#motivation #discipline #mindset #richinlife",
+  "first_comment": "Complain or change? One word 👇",
+  "tags": [
+   "motivation",
+   "discipline",
+   "mindset",
+   "self improvement"
+  ]
+ },
+ "sign_lines": [
+  "Follow for more.",
+  "Now move."
+ ],
+ "voice": "DvhK1yIWv9GpUpAD6dsU",
+ "pilot": "pair 4, ~60 s side (topic 'complain or change' fixed first, then length drawn at random = 60 s); 11 Jan 12:00 = ~30 s side, same topic",
+ "cuts": [
+  0.0,
+  7.21,
+  11.85,
+  16.35,
+  24.49,
+  30.04,
+  36.19,
+  41.8,
+  49.64
+ ]
+}

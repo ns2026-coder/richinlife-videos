@@ -1,0 +1,89 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "signoff": "lesson",
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "SAME\nSOFA.",
+   "say": "Same sofa. Same evenings.",
+   "theme": "social",
+   "seconds": 2.1
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "One keeps four",
+    "streaming subs."
+   ],
+   "say": "One keeps four streaming subscriptions running, about ten pounds each.",
+   "theme": "phone",
+   "seconds": 2.1
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "One keeps one,",
+    "swaps each month."
+   ],
+   "say": "The other keeps one at a time, and swaps it each month.",
+   "theme": "think",
+   "seconds": 2.1
+  },
+  {
+   "type": "punch",
+   "text": "£30 A MONTH.\n(ILLUSTRATIVE)",
+   "say": "That's thirty pounds a month apart.",
+   "theme": "bills",
+   "seconds": 2.1
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Over a year:",
+    "£360."
+   ],
+   "say": "Over a year, three hundred and sixty pounds. Same shows, just watched in turn.",
+   "theme": "plan",
+   "seconds": 2.1
+  },
+  {
+   "type": "toggles",
+   "off": "Four",
+   "on": "One",
+   "say": "This week, check what you actually watched. Check the cancel terms, then pause the rest.",
+   "theme": "pay",
+   "seconds": 2.1
+  },
+  {
+   "type": "clock",
+   "text": "Four or one?",
+   "say": "So this month: four, or one?",
+   "theme": "time",
+   "seconds": 2.1
+  }
+ ],
+ "post": {
+  "title": "Same sofa. £360 apart #shorts",
+  "tiktok_title": "Same sofa, same evenings. One pays for four streaming subs, one rotates.",
+  "caption": "Same sofa, same evenings. One keeps four streaming subs at about £10 each, one keeps one and swaps monthly. That's £360 a year apart (illustrative; prices vary).\nFour or one? 👇\nNot financial advice.\n#moneytips #ukmoney #budgeting #richinlife\nFootage: Pexels",
+  "first_comment": "Four or one? One word 👇",
+  "tags": [
+   "money tips",
+   "uk money",
+   "budgeting",
+   "saving money"
+  ]
+ },
+ "voice": "giAoKpl5weRTCJK7uB9b",
+ "cuts": [
+  0.0,
+  2.44,
+  6.44,
+  9.72,
+  11.88,
+  17.16,
+  22.52
+ ]
+}

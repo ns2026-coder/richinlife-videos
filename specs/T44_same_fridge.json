@@ -1,0 +1,89 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "signoff": "lesson",
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "SAME\nFRIDGE.",
+   "say": "Same fridge. Same weekly shop.",
+   "theme": "shop",
+   "seconds": 2.1
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "One buys for",
+    "a week of maybes."
+   ],
+   "say": "One buys for a week of maybes, and bins what goes off.",
+   "theme": "city",
+   "seconds": 2.1
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "One plans five meals,",
+    "then shops."
+   ],
+   "say": "The other plans five meals first, then shops for those.",
+   "theme": "plan",
+   "seconds": 2.1
+  },
+  {
+   "type": "punch",
+   "text": "£10 A WEEK.\n(ILLUSTRATIVE)",
+   "say": "If the maybes mean ten pounds of food binned each week,",
+   "theme": "shop",
+   "seconds": 2.1
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Over 52 weeks:",
+    "£520."
+   ],
+   "say": "that's five hundred and twenty pounds over fifty-two weeks. Straight in the bin.",
+   "theme": "bills",
+   "seconds": 2.1
+  },
+  {
+   "type": "toggles",
+   "off": "Maybe",
+   "on": "Planned",
+   "say": "This week, write five meals down before you shop. Buy for those.",
+   "theme": "think",
+   "seconds": 2.1
+  },
+  {
+   "type": "clock",
+   "text": "Bin or plan?",
+   "say": "So this week: bin, or plan?",
+   "theme": "time",
+   "seconds": 2.1
+  }
+ ],
+ "post": {
+  "title": "Same fridge. £520 apart #shorts",
+  "tiktok_title": "Same fridge, same shop. One buys maybes and bins them, one plans five meals.",
+  "caption": "Same fridge, same weekly shop. One buys for a week of maybes, one plans five meals first. If the maybes mean £10 of food binned a week, that's £520 over 52 weeks (illustrative).\nBin or plan? 👇\nNot financial advice.\n#moneytips #ukmoney #budgeting #richinlife\nFootage: Pexels",
+  "first_comment": "Bin or plan? One word 👇",
+  "tags": [
+   "money tips",
+   "uk money",
+   "budgeting",
+   "saving money"
+  ]
+ },
+ "voice": "giAoKpl5weRTCJK7uB9b",
+ "cuts": [
+  0.0,
+  2.44,
+  5.93,
+  9.69,
+  13.04,
+  17.88,
+  22.12
+ ]
+}

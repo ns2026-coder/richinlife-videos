@@ -1,0 +1,81 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "punch",
+   "seconds": 2.0,
+   "text": "3 FOR £10?"
+  },
+  {
+   "type": "paper",
+   "seconds": 2.5,
+   "lines": [
+    "You needed one.",
+    "One was £4."
+   ],
+   "per_word": 0.2
+  },
+  {
+   "type": "paper",
+   "seconds": 2.5,
+   "lines": [
+    "Three for £10:",
+    "£6 more out.",
+    "Illustrative."
+   ],
+   "per_word": 0.18
+  },
+  {
+   "type": "punch",
+   "seconds": 2.2,
+   "text": "NOT A\nSAVING."
+  },
+  {
+   "type": "paper",
+   "seconds": 2.5,
+   "lines": [
+    "Will you use",
+    "all three?"
+   ],
+   "per_word": 0.2
+  },
+  {
+   "type": "paper",
+   "seconds": 2.5,
+   "lines": [
+    "If not,",
+    "buy the one."
+   ],
+   "per_word": 0.2
+  },
+  {
+   "type": "toggles",
+   "seconds": 2.2,
+   "off": "Three",
+   "on": "One"
+  },
+  {
+   "type": "clock",
+   "seconds": 2.2,
+   "text": "One or three?"
+  },
+  {
+   "type": "outro",
+   "seconds": 2.6
+  }
+ ],
+ "post": {
+  "title": "3 for £10. You needed one #shorts",
+  "tiktok_title": "3 for £10 when you needed one at £4? That's £6 more out, not a saving.",
+  "caption": "3 for £10 when you only needed one at £4 is £6 more out (illustrative; prices vary). It's only a deal if you'd use all three.\nOne or three? 👇\nNot financial advice.\n#ukmoney #budgeting #moneytips #richinlife",
+  "first_comment": "One or three? One word 👇",
+  "tags": [
+   "uk money",
+   "budgeting",
+   "money tips",
+   "supermarket"
+  ]
+ }
+}
