@@ -1,0 +1,170 @@
+{
+ "slug": "L25_year_end_money_review",
+ "title": "Your 15-minute year-end money review (UK)",
+ "disclaimer": "General education only. Example figures are illustrative. Not financial advice.",
+ "beats": [
+  {
+   "say": "You've got three days left of this year. Give me fifteen minutes, and five questions, and you'll walk into January knowing exactly where your money stands.",
+   "tag": "[curious]",
+   "card": {
+    "kind": "number",
+    "value": "15 min",
+    "label": "Your end-of-year money review",
+    "c": "yellow"
+   }
+  },
+  {
+   "say": "It's called a year-end money review. No spreadsheets needed. Just a cup of tea, your banking app, and some honesty.",
+   "tag": "[warm]",
+   "card": {
+    "kind": "title",
+    "text": "Your year-end money review",
+    "sub": "Five questions, fifteen minutes"
+   }
+  },
+  {
+   "say": "Quick question first. Have you ever actually reviewed your money at the end of a year? Yes, sort of, or never? Tell me in the comments.",
+   "tag": "",
+   "card": {
+    "kind": "question",
+    "text": "Ever done a money review?",
+    "options": [
+     "Yes",
+     "Sort of",
+     "Never"
+    ]
+   }
+  },
+  {
+   "say": "Question one. Where did my money actually go? Scroll back through the last three months and add up the big categories. Food, transport, fun. The real numbers, not the ones you hope.",
+   "tag": "[upbeat]",
+   "card": {
+    "kind": "list",
+    "title": "Q1: Where did it go?",
+    "items": [
+     "Last three months",
+     "Food",
+     "Transport",
+     "Fun"
+    ]
+   }
+  },
+  {
+   "say": "Question two. What went well? Maybe you cleared a card, or saved your first hundred pounds. Name one win. Progress you notice is progress you repeat.",
+   "tag": "",
+   "card": {
+    "kind": "big",
+    "text": "Q2: What went well?",
+    "sub": "Name one win",
+    "c": "green"
+   }
+  },
+  {
+   "say": "Question three. What's one cost I can cut? An illustrative example. A fifteen pound subscription you forgot about is one hundred and eighty pounds a year. Just one.",
+   "tag": "[curious]",
+   "card": {
+    "kind": "number",
+    "value": "£180",
+    "label": "Illustrative: £15 a month, for a year",
+    "c": "red"
+   }
+  },
+  {
+   "say": "Question four. What's coming next year? Car tax, the M O T, birthdays, renewals. Add up the yearly ones.",
+   "tag": "",
+   "card": {
+    "kind": "list",
+    "title": "Q4: What's coming?",
+    "items": [
+     "Car tax and MOT",
+     "Birthdays",
+     "Renewals",
+     "Holidays"
+    ]
+   }
+  },
+  {
+   "say": "Say they come to six hundred pounds. Divide by twelve, and that's fifty pounds a month put aside now, so none of them land as a shock.",
+   "tag": "[excited]",
+   "card": {
+    "kind": "number",
+    "value": "£50",
+    "label": "Illustrative: £600 of yearly bills ÷ 12",
+    "c": "green"
+   }
+  },
+  {
+   "say": "Question five, the big one. What's my one money goal for next year? One. Not ten. And give it a number and a date.",
+   "tag": "[dramatic pause]",
+   "card": {
+    "kind": "big",
+    "text": "Q5: One goal",
+    "sub": "A number and a date",
+    "c": "yellow"
+   }
+  },
+  {
+   "say": "Compare these. Save more next year. Versus, save one thousand two hundred pounds by December. That's one hundred pounds a month, and you'll know every month if you're on track.",
+   "tag": "",
+   "card": {
+    "kind": "versus",
+    "a": [
+     "Save more",
+     "Vague"
+    ],
+    "b": [
+     "£1,200 by December",
+     "£100 a month"
+    ]
+   }
+  },
+  {
+   "say": "If you looked at the numbers and debt is getting heavy, you're not alone. MoneyHelper offers free, confidential help.",
+   "tag": "",
+   "card": {
+    "kind": "big",
+    "text": "Debt feeling heavy?",
+    "sub": "MoneyHelper: free, confidential help",
+    "c": "white"
+   }
+  },
+  {
+   "say": "And do it for your life too, not just your money. One thing to stop next year. One thing to start. Write them next to your money goal.",
+   "tag": "[warm]",
+   "card": {
+    "kind": "big",
+    "text": "Review your life too",
+    "sub": "One thing to stop, one to start",
+    "c": "yellow"
+   }
+  },
+  {
+   "say": "So, five questions. Where did it go? What went well? What can I cut? What's coming? And what's my one goal?",
+   "tag": "[upbeat]",
+   "card": {
+    "kind": "list",
+    "title": "Your 5 questions",
+    "items": [
+     "Where did it go?",
+     "What went well?",
+     "What can I cut?",
+     "What's coming?",
+     "My one goal"
+    ]
+   }
+  },
+  {
+   "say": "So tell me. What's your one money goal for next year? Drop it in the comments, with a number and a date. I read them all.",
+   "tag": "[excited]",
+   "card": {
+    "kind": "question",
+    "text": "Your one goal for next year?",
+    "options": [
+     "Save",
+     "Clear debt",
+     "Earn more"
+    ]
+   }
+  }
+ ]
+}
