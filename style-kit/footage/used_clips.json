@@ -59,7 +59,9 @@
 "T29_bills_after_payday",
 "R_YH06_nobodys_coming",
 "R_YH08_comparison_thief",
-"T38_same_saved_card"
+"T38_same_saved_card",
+"T45_same_night_out",
+"T46_same_car_wash"
 ],
 "bills6962837": [
 "T15_self_assessment",
@@ -80,7 +82,8 @@
 "R_YH07_budget_isnt_punishment",
 "T34_same_phone_bill",
 "T43_same_streaming",
-"T44_same_fridge"
+"T44_same_fridge",
+"T45_same_night_out"
 ],
 "bills7918631": [
 "T15_self_assessment",
@@ -91,7 +94,8 @@
 "R_YH06_nobodys_coming",
 "T34_same_phone_bill",
 "T43_same_streaming",
-"T44_same_fridge"
+"T44_same_fridge",
+"T46_same_car_wash"
 ],
 "calc6964001": [
 "T22_emergency_fund_target",
@@ -147,23 +151,27 @@
 "T19_sinking_fund_car",
 "R_YH08_comparison_thief",
 "T35_same_trip_home",
-"T39_same_car_share"
+"T39_same_car_share",
+"T46_same_car_wash"
 ],
 "car8470297": [
 "T19_sinking_fund_car",
 "T31_same_pay_rise",
-"T39_same_car_share"
+"T39_same_car_share",
+"T46_same_car_wash"
 ],
 "car8987283": [
 "T19_sinking_fund_car",
 "R_YH08_comparison_thief",
 "T35_same_trip_home",
-"T39_same_car_share"
+"T39_same_car_share",
+"T46_same_car_wash"
 ],
 "car8987408": [
 "T19_sinking_fund_car",
 "T31_same_pay_rise",
-"T39_same_car_share"
+"T39_same_car_share",
+"T46_same_car_wash"
 ],
 "cash34583663": [
 "T16_latte_maths",
@@ -272,7 +280,8 @@
 "city40606875": [
 "M38_finish_the_year",
 "M39_quiet_work",
-"T21_pay_yourself_first"
+"T21_pay_yourself_first",
+"T45_same_night_out"
 ],
 "citynight": [
 "hype-batch-dec",
@@ -288,7 +297,8 @@
 "T32_same_friday",
 "T37_same_water_bottle",
 "T39_same_car_share",
-"T41_same_snack_machine"
+"T41_same_snack_machine",
+"T46_same_car_wash"
 ],
 "clock2": [
 "hype-batch-dec",
@@ -298,7 +308,8 @@
 "T33_same_weekly_shop",
 "T38_same_saved_card",
 "T39_same_car_share",
-"T44_same_fridge"
+"T44_same_fridge",
+"T45_same_night_out"
 ],
 "coffee34800213": [
 "T16_latte_maths",
@@ -343,7 +354,8 @@
 "M46_discomfort_is_the_price",
 "T28_unit_price",
 "R_M13_stop_negotiating",
-"R_M_rest_before_resentment"
+"R_M_rest_before_resentment",
+"T46_same_car_wash"
 ],
 "gears": [
 "hype-batch-dec",
@@ -353,7 +365,8 @@
 "T21_pay_yourself_first",
 "T37_same_water_bottle",
 "T42_same_hungry_shop",
-"T41_same_snack_machine"
+"T41_same_snack_machine",
+"T46_same_car_wash"
 ],
 "gifts35052699": [
 "T24_gift_list_rule",
@@ -496,7 +509,8 @@
 "hype-batch-dec",
 "R_YH09_your_mates_budget",
 "T39_same_car_share",
-"T40_same_library"
+"T40_same_library",
+"T45_same_night_out"
 ],
 "mtnmist": [
 "hype-batch-dec",
@@ -650,7 +664,8 @@
 "R_YH07_budget_isnt_punishment",
 "T36_same_basket",
 "T42_same_hungry_shop",
-"T44_same_fridge"
+"T44_same_fridge",
+"T45_same_night_out"
 ],
 "plan6414261": [
 "T17_one_month_ahead",
@@ -699,7 +714,8 @@
 "R_YH06_nobodys_coming",
 "T37_same_water_bottle",
 "T43_same_streaming",
-"T44_same_fridge"
+"T44_same_fridge",
+"T45_same_night_out"
 ],
 "pushup1": [
 "hype-batch-dec",
@@ -767,7 +783,8 @@
 ],
 "roadsil": [
 "hype-batch-dec",
-"T35_same_trip_home"
+"T35_same_trip_home",
+"T46_same_car_wash"
 ],
 "roadsunset": [
 "hype-batch-dec",
@@ -788,7 +805,8 @@
 "M44_hard_thing_first",
 "R_M14_two_minute_version",
 "R_T07_20_off_spent_more",
-"R_T156_shift_real_rate"
+"R_T156_shift_real_rate",
+"T45_same_night_out"
 ],
 "run8636817": [
 "T15_self_assessment",
@@ -881,27 +899,31 @@
 "skyconstruct": [
 "hype-batch-dec",
 "R_M19_finish_one_thing",
-"R_M_rest_before_resentment"
+"R_M_rest_before_resentment",
+"T46_same_car_wash"
 ],
 "social5847849": [
 "T26_free_fun",
 "R_T12_secret_santa",
 "R_YH09_your_mates_budget",
 "T31_same_pay_rise",
-"T42_same_hungry_shop"
+"T42_same_hungry_shop",
+"T45_same_night_out"
 ],
 "social6174617": [
 "M37_your_circle",
 "T26_free_fun",
 "R_YH07_budget_isnt_punishment",
-"T32_same_friday"
+"T32_same_friday",
+"T45_same_night_out"
 ],
 "social6174622": [
 "M37_your_circle",
 "R_T12_secret_santa",
 "R_YH07_budget_isnt_punishment",
 "R_YH10_dont_lend",
-"T42_same_hungry_shop"
+"T42_same_hungry_shop",
+"T45_same_night_out"
 ],
 "social6531528": [
 "T26_free_fun",
@@ -914,7 +936,8 @@
 "T26_free_fun",
 "R_YH07_budget_isnt_punishment",
 "R_YH09_your_mates_budget",
-"T38_same_saved_card"
+"T38_same_saved_card",
+"T45_same_night_out"
 ],
 "social8757827": [
 "T26_free_fun",
@@ -987,7 +1010,8 @@
 "M44_hard_thing_first",
 "R_M14_two_minute_version",
 "T18_minimum_payment_trap",
-"T33_same_weekly_shop"
+"T33_same_weekly_shop",
+"T45_same_night_out"
 ],
 "sport36294576": [
 "M37_your_circle",
@@ -1022,7 +1046,8 @@
 "M47_start_before_ready",
 "T29_bills_after_payday",
 "T31_same_pay_rise",
-"T34_same_phone_bill"
+"T34_same_phone_bill",
+"T46_same_car_wash"
 ],
 "sport6084028": [
 "T16_latte_maths",
@@ -1072,14 +1097,16 @@
 "T26_free_fun",
 "R_M15_nobody_sees_the_reps",
 "R_T156_shift_real_rate",
-"T39_same_car_share"
+"T39_same_car_share",
+"T45_same_night_out"
 ],
 "sport8685964": [
 "M46_discomfort_is_the_price",
 "T27_overdraft_isnt_savings",
 "R_T06_13_paydays",
 "T31_same_pay_rise",
-"T40_same_library"
+"T40_same_library",
+"T46_same_car_wash"
 ],
 "sprintprep": [
 "hype-batch-dec",
@@ -1097,7 +1124,8 @@
 "R_M14_two_minute_version",
 "R_T06_13_paydays",
 "R_YH05_check_the_renewal",
-"T42_same_hungry_shop"
+"T42_same_hungry_shop",
+"T46_same_car_wash"
 ],
 "stairs2": [
 "hype-batch-dec",
@@ -1142,7 +1170,8 @@
 "R_YH08_comparison_thief",
 "R_YH09_your_mates_budget",
 "R_YH10_dont_lend",
-"T42_same_hungry_shop"
+"T42_same_hungry_shop",
+"T45_same_night_out"
 ],
 "think7196213": [
 "T16_latte_maths",
@@ -1160,7 +1189,8 @@
 "R_YH06_nobodys_coming",
 "R_YH09_your_mates_budget",
 "R_YH10_dont_lend",
-"T42_same_hungry_shop"
+"T42_same_hungry_shop",
+"T45_same_night_out"
 ],
 "think7320074": [
 "T17_one_month_ahead",
@@ -1178,7 +1208,8 @@
 "R_YH08_comparison_thief",
 "R_YH09_your_mates_budget",
 "R_YH10_dont_lend",
-"T38_same_saved_card"
+"T38_same_saved_card",
+"T46_same_car_wash"
 ],
 "think8555709": [
 "T16_latte_maths",
@@ -1215,7 +1246,8 @@
 "R_YH07_budget_isnt_punishment",
 "R_YH09_your_mates_budget",
 "T36_same_basket",
-"T43_same_streaming"
+"T43_same_streaming",
+"T46_same_car_wash"
 ],
 "think9198031": [
 "T17_one_month_ahead",
@@ -1287,7 +1319,8 @@
 "T32_same_friday",
 "T35_same_trip_home",
 "T40_same_library",
-"T42_same_hungry_shop"
+"T42_same_hungry_shop",
+"T45_same_night_out"
 ],
 "work5972652": [
 "T15_self_assessment",
@@ -1310,7 +1343,8 @@
 "work6789598": [
 "M47_start_before_ready",
 "R_M19_finish_one_thing",
-"R_M_keep_one_hour"
+"R_M_keep_one_hour",
+"T46_same_car_wash"
 ],
 "work6789604": [
 "M35_tired_isnt_a_reason",

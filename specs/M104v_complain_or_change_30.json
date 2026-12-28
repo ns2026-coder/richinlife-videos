@@ -1,0 +1,69 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.14,
+ "scenes": [
+  {
+   "type": "paper",
+   "lines": [
+    "Same complaint",
+    "as last year."
+   ],
+   "say": "You complained about it again today. Same complaint as last year."
+  },
+  {
+   "type": "punch",
+   "text": "CHANGE IT.\nOR DROP IT.",
+   "say": "Change it, or drop it. No third option."
+  },
+  {
+   "type": "picture",
+   "pic": "road",
+   "text": "ONE\nAPPLICATION",
+   "say": "Moaning about pay doesn't raise it. One application does."
+  },
+  {
+   "type": "toggles",
+   "off": "Moaning",
+   "on": "Moving",
+   "say": "Your body? One walk. Your money? One transfer. Moaning is just bloody noise."
+  },
+  {
+   "type": "picture",
+   "pic": "arms",
+   "text": "TEN\nMINUTES",
+   "say": "Pick the one you moan about most. Ten minutes on it tonight. Or drop it for good."
+  },
+  {
+   "type": "clock",
+   "text": "Complain or change?",
+   "say": "So which is it? Complain, or change?"
+  }
+ ],
+ "post": {
+  "title": "Complain or change? Pick one #shorts",
+  "tiktok_title": "Same complaint as last year. Change it, or drop it. Complain or change?",
+  "caption": "Same complaint as last year. Change it, or drop it. No third option.\nComplain or change? 👇\n#motivation #discipline #mindset #richinlife",
+  "first_comment": "Complain or change? One word 👇",
+  "tags": [
+   "motivation",
+   "discipline",
+   "mindset",
+   "self improvement"
+  ]
+ },
+ "sign_lines": [
+  "Follow for more.",
+  "Now move."
+ ],
+ "voice": "DvhK1yIWv9GpUpAD6dsU",
+ "pilot": "pair 4, ~30 s side of M103v_complain_or_change (topic fixed first, length drawn = 60 s for M103v). Per ChatGPT 28 Dec: same hook, all three examples (pay/body/money), same CTA, voice, order and look; middle beats compressed. Confounds: word count and pacing.",
+ "cuts": [
+  0.0,
+  4.52,
+  7.96,
+  12.28,
+  18.73,
+  23.77
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "punch",
+   "seconds": 2.0,
+   "text": "WANT IT?\nOR NEED IT?"
+  },
+  {
+   "type": "paper",
+   "seconds": 2.5,
+   "lines": [
+    "One £20 impulse buy",
+    "every week."
+   ],
+   "per_word": 0.2
+  },
+  {
+   "type": "paper",
+   "seconds": 2.5,
+   "lines": [
+    "Over a year:",
+    "£1,040.",
+    "Illustrative."
+   ],
+   "per_word": 0.18
+  },
+  {
+   "type": "punch",
+   "seconds": 2.2,
+   "text": "WAIT\n24 HOURS."
+  },
+  {
+   "type": "paper",
+   "seconds": 2.5,
+   "lines": [
+    "Still want it tomorrow?",
+    "Then it's a choice."
+   ],
+   "per_word": 0.2
+  },
+  {
+   "type": "paper",
+   "seconds": 2.5,
+   "lines": [
+    "A planned treat",
+    "is fine."
+   ],
+   "per_word": 0.2
+  },
+  {
+   "type": "toggles",
+   "seconds": 2.2,
+   "off": "Now",
+   "on": "Wait"
+  },
+  {
+   "type": "clock",
+   "seconds": 3.2,
+   "text": "Now or wait?"
+  }
+ ],
+ "post": {
+  "title": "Want it or need it? #shorts",
+  "tiktok_title": "Want it, or need it? One £20 impulse buy a week is £1,040 a year.",
+  "caption": "Want it, or need it? One £20 impulse buy a week is £1,040 a year (illustrative). A planned treat is fine. Wait 24 hours and see if you still want it.\nNow or wait? 👇\nNot financial advice.\n#ukmoney #budgeting #moneytips #richinlife",
+  "first_comment": "Now or wait? One word 👇",
+  "tags": [
+   "uk money",
+   "budgeting",
+   "money tips",
+   "impulse buying"
+  ]
+ },
+ "source": "ChatGPT 28 Dec choice-first highlighter draft for 11 Jan (vault ChatGPT/Rich in Life/2026-12-28 choice-first highlighters.md); amount changed £25 -> £20 because £25/week = £1,300 was already used in the 6 Jan takeaway highlighter."
+}

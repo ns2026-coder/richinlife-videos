@@ -1,0 +1,89 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "signoff": "lesson",
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "SAME\nNIGHT OUT.",
+   "say": "Same night out. Same mates.",
+   "theme": "social",
+   "seconds": 2.1
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "One taps the card",
+    "all night."
+   ],
+   "say": "One taps the card all night, and ends up twenty pounds over.",
+   "theme": "city",
+   "seconds": 2.1
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "One picks the amount",
+    "before leaving."
+   ],
+   "say": "The other picks the amount before leaving, and stops there.",
+   "theme": "plan",
+   "seconds": 2.1
+  },
+  {
+   "type": "punch",
+   "text": "£20 OVER.\n(ILLUSTRATIVE)",
+   "say": "If that's twenty pounds over, twice a month,",
+   "theme": "social",
+   "seconds": 2.1
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Over a year:",
+    "£480."
+   ],
+   "say": "that's four hundred and eighty pounds a year. Same nights. Same fun.",
+   "theme": "bills",
+   "seconds": 2.1
+  },
+  {
+   "type": "toggles",
+   "off": "Tap",
+   "on": "Limit",
+   "say": "Next night out, set the number before you go. Say it out loud.",
+   "theme": "think",
+   "seconds": 2.1
+  },
+  {
+   "type": "clock",
+   "text": "Tap or limit?",
+   "say": "So next time: tap, or limit?",
+   "theme": "time",
+   "seconds": 2.1
+  }
+ ],
+ "post": {
+  "title": "Same night out. £480 apart #shorts",
+  "tiktok_title": "Same night out. One taps all night, one picks the amount before leaving.",
+  "caption": "Same night out. One taps the card all night and ends up about £20 over, one picks the amount before leaving. Twice a month, that's £480 a year (illustrative).\nTap or limit? 👇\nNot financial advice.\n#moneytips #ukmoney #budgeting #richinlife\nFootage: Pexels",
+  "first_comment": "Tap or limit? One word 👇",
+  "tags": [
+   "money tips",
+   "uk money",
+   "budgeting",
+   "saving money"
+  ]
+ },
+ "voice": "giAoKpl5weRTCJK7uB9b",
+ "cuts": [
+  0.0,
+  2.44,
+  6.36,
+  9.69,
+  12.44,
+  17.48,
+  21.56
+ ]
+}

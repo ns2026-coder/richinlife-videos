@@ -1,0 +1,89 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "signoff": "lesson",
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "SAME\nCAR.",
+   "say": "Same car. Same dirty Sunday.",
+   "theme": "car",
+   "seconds": 2.1
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "One pays about £8",
+    "at the car wash."
+   ],
+   "say": "One pays about eight pounds at the car wash, every week.",
+   "theme": "car",
+   "seconds": 2.1
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "One uses a bucket",
+    "for about £1."
+   ],
+   "say": "The other uses a bucket and a sponge at home, for about a pound.",
+   "theme": "work",
+   "seconds": 2.1
+  },
+  {
+   "type": "punch",
+   "text": "£7 A WEEK.\n(ILLUSTRATIVE)",
+   "say": "That's seven pounds a week apart,",
+   "theme": "road",
+   "seconds": 2.1
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Over 52 weeks:",
+    "£364."
+   ],
+   "say": "three hundred and sixty-four pounds over fifty-two weeks. For twenty minutes of work.",
+   "theme": "bills",
+   "seconds": 2.1
+  },
+  {
+   "type": "toggles",
+   "off": "Pay",
+   "on": "Bucket",
+   "say": "This Sunday, try it once yourself. See if it's worth the money.",
+   "theme": "think",
+   "seconds": 2.1
+  },
+  {
+   "type": "clock",
+   "text": "Pay or bucket?",
+   "say": "So this week: pay, or bucket?",
+   "theme": "time",
+   "seconds": 2.1
+  }
+ ],
+ "post": {
+  "title": "Same car. £364 apart #shorts",
+  "tiktok_title": "Same car. One pays £8 a week at the car wash, one uses a bucket at home.",
+  "caption": "Same car. One pays about £8 a week at the car wash, one washes it at home for about £1. That's £364 over 52 weeks (illustrative; prices vary).\nPay or bucket? 👇\nNot financial advice.\n#moneytips #ukmoney #budgeting #richinlife\nFootage: Pexels",
+  "first_comment": "Pay or bucket? One word 👇",
+  "tags": [
+   "money tips",
+   "uk money",
+   "budgeting",
+   "saving money"
+  ]
+ },
+ "voice": "giAoKpl5weRTCJK7uB9b",
+ "cuts": [
+  0.0,
+  3.0,
+  6.52,
+  10.49,
+  12.6,
+  18.04,
+  21.56
+ ]
+}
