@@ -1,0 +1,165 @@
+{
+ "slug": "L26_no_spend_january",
+ "title": "How to do a no-spend month this January (UK)",
+ "disclaimer": "General education only. Example figures are illustrative. Not financial advice.",
+ "beats": [
+  {
+   "say": "You could keep over three hundred pounds this January, without earning a penny more. It's called a no-spend month, and here's how to do it without hating it.",
+   "tag": "[excited]",
+   "card": {
+    "kind": "number",
+    "value": "£310",
+    "label": "Illustrative: one no-spend January",
+    "c": "yellow"
+   }
+  },
+  {
+   "say": "A no-spend month doesn't mean spending nothing. Rent, bills, the food shop and getting to work all carry on. You only pause the extras.",
+   "tag": "[warm]",
+   "card": {
+    "kind": "title",
+    "text": "Your no-spend January",
+    "sub": "Pause the extras, not the essentials"
+   }
+  },
+  {
+   "say": "Quick one. Have you ever tried a no-spend challenge? Yes, I lasted a week, or never? Tell me in the comments.",
+   "tag": "",
+   "card": {
+    "kind": "question",
+    "text": "Tried a no-spend challenge?",
+    "options": [
+     "Yes",
+     "Lasted a week",
+     "Never"
+    ]
+   }
+  },
+  {
+   "say": "Step one. Write two lists. Needs: rent, bills, the food shop, travel to work. Pauses: takeaways, coffees out, new clothes, and late-night online shopping.",
+   "tag": "[upbeat]",
+   "card": {
+    "kind": "versus",
+    "a": [
+     "Rent, bills, food",
+     "Keep"
+    ],
+    "b": [
+     "Takeaways, coffees",
+     "Pause"
+    ]
+   }
+  },
+  {
+   "say": "Step two. Give the money you don't spend a job. A buffer, a debt, a trip. Money with a job is much easier to protect.",
+   "tag": "",
+   "card": {
+    "kind": "big",
+    "text": "Step 2: Give it a job",
+    "sub": "A buffer, a debt or a trip",
+    "c": "green"
+   }
+  },
+  {
+   "say": "Step three. Remove the easy buttons. Delete saved cards from shopping apps, unsubscribe from sale emails, and move your fun money into a separate pot.",
+   "tag": "[curious]",
+   "card": {
+    "kind": "list",
+    "title": "Step 3: Remove easy buttons",
+    "items": [
+     "Delete saved cards",
+     "Unsubscribe from sales",
+     "Use a separate pot"
+    ]
+   }
+  },
+  {
+   "say": "Step four. Plan free fun. Walks, a film night in, the library, cooking with friends. A no-spend month fails when it feels like a punishment.",
+   "tag": "",
+   "card": {
+    "kind": "big",
+    "text": "Step 4: Plan free fun",
+    "sub": "Walks, film nights, the library",
+    "c": "yellow"
+   }
+  },
+  {
+   "say": "Here's the maths, as an illustrative example. Say the extras usually cost you ten pounds a day. Thirty-one days of January, and that's three hundred and ten pounds you kept.",
+   "tag": "[excited]",
+   "card": {
+    "kind": "number",
+    "value": "£310",
+    "label": "Illustrative: £10 a day × 31 days",
+    "c": "green"
+   }
+  },
+  {
+   "say": "And if you slip? Don't quit. One coffee doesn't ruin the month. Write down what triggered it, and carry on tomorrow.",
+   "tag": "[warm]",
+   "card": {
+    "kind": "big",
+    "text": "Slipped? Carry on",
+    "sub": "Note the trigger, keep going",
+    "c": "white"
+   }
+  },
+  {
+   "say": "Step five. On the first of February, move what you kept straight to its job, before the extras creep back in.",
+   "tag": "[dramatic pause]",
+   "card": {
+    "kind": "big",
+    "text": "Step 5: Move it on day one",
+    "sub": "Before the extras creep back",
+    "c": "yellow"
+   }
+  },
+  {
+   "say": "If you're cutting back because debt feels heavy, you're not alone. MoneyHelper offers free, confidential help.",
+   "tag": "",
+   "card": {
+    "kind": "big",
+    "text": "Debt feeling heavy?",
+    "sub": "MoneyHelper: free, confidential help",
+    "c": "white"
+   }
+  },
+  {
+   "say": "And this isn't really about money. It's proof that you can choose. Thirty-one days of choosing builds discipline you keep all year.",
+   "tag": "[warm]",
+   "card": {
+    "kind": "big",
+    "text": "It's really about discipline",
+    "sub": "31 days of choosing",
+    "c": "green"
+   }
+  },
+  {
+   "say": "So. Two lists, one job for the money, remove the easy buttons, plan free fun, and move the money on day one.",
+   "tag": "[upbeat]",
+   "card": {
+    "kind": "list",
+    "title": "Your no-spend month",
+    "items": [
+     "Two lists",
+     "Give it a job",
+     "Remove easy buttons",
+     "Plan free fun",
+     "Move it on day one"
+    ]
+   }
+  },
+  {
+   "say": "So tell me. What's the one extra you'd find hardest to pause for a month? Takeaways, coffee, or online shopping? Drop it in the comments. I read them all.",
+   "tag": "[excited]",
+   "card": {
+    "kind": "question",
+    "text": "Hardest extra to pause?",
+    "options": [
+     "Takeaways",
+     "Coffee",
+     "Online shopping"
+    ]
+   }
+  }
+ ]
+}
