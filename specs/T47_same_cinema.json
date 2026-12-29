@@ -1,0 +1,89 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "signoff": "lesson",
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "SAME\nFILM.",
+   "say": "Same film. Same Friday night.",
+   "theme": "social",
+   "seconds": 2.1
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "One buys snacks at",
+    "the counter: about £12."
+   ],
+   "say": "One buys popcorn and a drink at the counter, about twelve pounds.",
+   "theme": "social",
+   "seconds": 2.1
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "One eats first, buys",
+    "a water: about £2."
+   ],
+   "say": "The other eats before and just buys a water, about two pounds.",
+   "theme": "city",
+   "seconds": 2.1
+  },
+  {
+   "type": "punch",
+   "text": "£10 A TRIP.\n(ILLUSTRATIVE)",
+   "say": "That's ten pounds a trip apart.",
+   "theme": "social",
+   "seconds": 2.1
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Twice a month:",
+    "£240 a year."
+   ],
+   "say": "Twice a month, that's two hundred and forty pounds a year. Same film.",
+   "theme": "social",
+   "seconds": 2.1
+  },
+  {
+   "type": "toggles",
+   "off": "Counter",
+   "on": "Before",
+   "say": "Next time, eat first. You'll enjoy the film just as much.",
+   "theme": "think",
+   "seconds": 2.1
+  },
+  {
+   "type": "clock",
+   "text": "Counter or before?",
+   "say": "So next time: counter, or before?",
+   "theme": "time",
+   "seconds": 2.1
+  }
+ ],
+ "post": {
+  "title": "Same film. £240 apart #shorts",
+  "tiktok_title": "Same film. One spends £12 on snacks at the counter, one eats first and buys a water.",
+  "caption": "Same film. One spends about £12 on snacks at the counter, one eats first and buys a £2 water. Twice a month that's £240 a year (illustrative; prices vary).\nCounter or before? 👇\nNot financial advice.\n#moneytips #ukmoney #budgeting #richinlife\nFootage: Pexels",
+  "first_comment": "Counter or before? One word 👇",
+  "tags": [
+   "money tips",
+   "uk money",
+   "budgeting",
+   "saving money"
+  ]
+ },
+ "voice": "giAoKpl5weRTCJK7uB9b",
+ "cuts": [
+  0.0,
+  2.68,
+  6.64,
+  10.81,
+  13.0,
+  17.88,
+  21.82
+ ]
+}

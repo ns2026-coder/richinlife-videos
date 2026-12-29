@@ -63,5 +63,13 @@
  "sign_lines": [
   "Follow for more.",
   "Now move."
+ ],
+ "cuts": [
+  0.0,
+  3.56,
+  8.07,
+  11.23,
+  12.75,
+  14.92
  ]
 }

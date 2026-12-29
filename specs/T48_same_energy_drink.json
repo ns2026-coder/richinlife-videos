@@ -1,0 +1,89 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "signoff": "lesson",
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "SAME\nSHIFT.",
+   "say": "Same shift. Same three o'clock slump.",
+   "theme": "work",
+   "seconds": 2.1
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "One buys an energy",
+    "drink: about £2."
+   ],
+   "say": "One buys an energy drink every workday, about two pounds.",
+   "theme": "work",
+   "seconds": 2.1
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "One fills a bottle",
+    "and takes a walk."
+   ],
+   "say": "The other fills a water bottle and takes a walk round the block.",
+   "theme": "road",
+   "seconds": 2.1
+  },
+  {
+   "type": "punch",
+   "text": "£10 A WEEK.\n(ILLUSTRATIVE)",
+   "say": "That's ten pounds a week apart,",
+   "theme": "work",
+   "seconds": 2.1
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Over 46 work weeks:",
+    "£460."
+   ],
+   "say": "four hundred and sixty pounds over forty-six work weeks.",
+   "theme": "work",
+   "seconds": 2.1
+  },
+  {
+   "type": "toggles",
+   "off": "Can",
+   "on": "Walk",
+   "say": "Tomorrow, try the walk first. Then see if you still want the can.",
+   "theme": "wake",
+   "seconds": 2.1
+  },
+  {
+   "type": "clock",
+   "text": "Can or walk?",
+   "say": "So tomorrow: can, or walk?",
+   "theme": "time",
+   "seconds": 2.1
+  }
+ ],
+ "post": {
+  "title": "Same shift. £460 apart #shorts",
+  "tiktok_title": "Same shift. One buys a £2 energy drink every workday, one takes a walk.",
+  "caption": "Same shift. One buys a £2 energy drink every workday, one fills a water bottle and takes a walk. That's £460 over 46 work weeks (illustrative; prices vary).\nCan or walk? 👇\nNot financial advice.\n#moneytips #ukmoney #budgeting #richinlife\nFootage: Pexels",
+  "first_comment": "Can or walk? One word 👇",
+  "tags": [
+   "money tips",
+   "uk money",
+   "budgeting",
+   "saving money"
+  ]
+ },
+ "voice": "giAoKpl5weRTCJK7uB9b",
+ "cuts": [
+  0.0,
+  3.32,
+  7.32,
+  10.76,
+  12.92,
+  16.72,
+  20.52
+ ]
+}

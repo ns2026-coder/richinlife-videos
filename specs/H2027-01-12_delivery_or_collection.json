@@ -1,0 +1,78 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "punch",
+   "seconds": 2.2,
+   "text": "CONVENIENCE\nOR CONTROL?"
+  },
+  {
+   "type": "paper",
+   "seconds": 2.5,
+   "lines": [
+    "A £6 delivery fee,",
+    "twice a week."
+   ],
+   "per_word": 0.2
+  },
+  {
+   "type": "paper",
+   "seconds": 2.5,
+   "lines": [
+    "Over a year:",
+    "£624.",
+    "Illustrative."
+   ],
+   "per_word": 0.18
+  },
+  {
+   "type": "paper",
+   "seconds": 2.5,
+   "lines": [
+    "Collection may cost",
+    "time or travel."
+   ],
+   "per_word": 0.2
+  },
+  {
+   "type": "paper",
+   "seconds": 2.5,
+   "lines": [
+    "Convenience has",
+    "value too."
+   ],
+   "per_word": 0.2
+  },
+  {
+   "type": "punch",
+   "seconds": 2.2,
+   "text": "PICK ONE\nON PURPOSE."
+  },
+  {
+   "type": "toggles",
+   "seconds": 2.2,
+   "off": "Deliver",
+   "on": "Collect"
+  },
+  {
+   "type": "clock",
+   "seconds": 3.2,
+   "text": "Delivery or collection?"
+  }
+ ],
+ "post": {
+  "title": "Delivery or collection? #shorts",
+  "tiktok_title": "Convenience or control? A £6 delivery fee twice a week is £624 a year.",
+  "caption": "Convenience or control? A £6 delivery fee twice a week is £624 a year (example fees only). Collection may cost time or travel, and convenience has value too. Just pick one on purpose.\nDelivery or collection? 👇\nNot financial advice.\n#ukmoney #budgeting #moneytips #richinlife",
+  "first_comment": "Delivery or collection? One word 👇",
+  "tags": [
+   "uk money",
+   "budgeting",
+   "money tips",
+   "delivery fees"
+  ]
+ },
+ "source": "ChatGPT 28 Dec choice-first highlighter draft for 12 Jan (vault ChatGPT/Rich in Life/2026-12-28 choice-first highlighters.md), used as written; no outro so the question is the last frame."
+}

@@ -1,0 +1,70 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.14,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "SAME\nSTAIRS.",
+   "say": "Same stairs as last January. And you're still standing at the bottom."
+  },
+  {
+   "type": "picture",
+   "pic": "stairs",
+   "text": "ONE\nSTEP",
+   "say": "Nobody climbs the lot in one go. You take one step. Then the next."
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Ten press-ups.",
+    "One CV sent.",
+    "One pound saved."
+   ],
+   "say": "Ten press-ups. One CV sent. One pound moved to savings. Steps."
+  },
+  {
+   "type": "toggles",
+   "off": "Waiting",
+   "on": "Moving",
+   "say": "Standing still feels safe. It isn't. You're waiting for a bloody lift that never comes."
+  },
+  {
+   "type": "picture",
+   "pic": "summit",
+   "text": "ALL\nIN",
+   "say": "So today, take one step. Tomorrow, the next. That's all the top ever was."
+  },
+  {
+   "type": "clock",
+   "text": "Step or stand still?",
+   "say": "So which is it? One step, or stand still?"
+  }
+ ],
+ "post": {
+  "title": "Same stairs as last January #shorts",
+  "tiktok_title": "Same stairs as last January, still at the bottom. One step, or stand still?",
+  "caption": "Same stairs as last January. Nobody climbs the lot in one go: one step, then the next. The lift isn't coming.\nStep or stand still? 👇\n#motivation #discipline #mindset #richinlife",
+  "first_comment": "Step or stand still? One word 👇",
+  "tags": [
+   "motivation",
+   "discipline",
+   "mindset",
+   "self improvement"
+  ]
+ },
+ "sign_lines": [
+  "Follow for more.",
+  "Now move."
+ ],
+ "voice": "DvhK1yIWv9GpUpAD6dsU",
+ "pilot": "pair 5, topic 'one step or stand still' (ChatGPT's 28 Dec staircase idea) fixed first, length drawn at random = 30 s; the 13 Jan 12:00 should be the ~60 s side on the same topic",
+ "cuts": [
+  0.0,
+  4.68,
+  9.85,
+  15.32,
+  21.14,
+  26.82
+ ]
+}
