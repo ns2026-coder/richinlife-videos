@@ -1,0 +1,158 @@
+{
+ "slug": "L27_credit_file_five_things",
+ "title": "5 things that actually help your credit score (UK)",
+ "disclaimer": "General education only. Example figures are illustrative. Not financial advice.",
+ "beats": [
+  {
+   "say": "You have a credit score, and most people have never once looked at theirs. Here are five things that actually help it, in the UK, before the new year starts.",
+   "tag": "[excited]",
+   "card": {
+    "kind": "number",
+    "value": "5",
+    "label": "Things that actually help your credit file",
+    "c": "yellow"
+   }
+  },
+  {
+   "say": "First, a myth. There isn't one single score. Each lender looks at your credit file and makes its own decision. The file is what matters.",
+   "tag": "[curious]",
+   "card": {
+    "kind": "title",
+    "text": "Your credit file",
+    "sub": "Five things that actually help"
+   }
+  },
+  {
+   "say": "Quick one. Have you ever checked your credit file? Yes, years ago, or never? Tell me in the comments.",
+   "tag": "",
+   "card": {
+    "kind": "question",
+    "text": "Checked your credit file?",
+    "options": [
+     "Yes",
+     "Years ago",
+     "Never"
+    ]
+   }
+  },
+  {
+   "say": "Number one. Get on the electoral register at your current address. It helps lenders confirm who you are and where you live, and it's free.",
+   "tag": "[upbeat]",
+   "card": {
+    "kind": "big",
+    "text": "1: Get on the electoral register",
+    "sub": "At your current address",
+    "c": "green"
+   }
+  },
+  {
+   "say": "Number two. Pay every bill on time, even the small ones. A missed payment can stay on your file for six years. A direct debit for at least the minimum stops the accident.",
+   "tag": "",
+   "card": {
+    "kind": "big",
+    "text": "2: Never miss a payment",
+    "sub": "Direct debit for at least the minimum",
+    "c": "yellow"
+   }
+  },
+  {
+   "say": "Number three. Use a small part of your limit, not most of it. Here's an illustrative example, on a one thousand pound limit. Owe nine hundred pounds, and that's ninety percent used, which can look like you're stretched. Owe three hundred pounds, and it's thirty percent.",
+   "tag": "[dramatic pause]",
+   "card": {
+    "kind": "versus",
+    "a": [
+     "£900 of £1,000",
+     "90% used"
+    ],
+    "b": [
+     "£300 of £1,000",
+     "30% used"
+    ]
+   }
+  },
+  {
+   "say": "Number four. Space out your applications. Every full credit application leaves a mark lenders can see. Lots in a short time can look like you're desperate for credit. Eligibility checkers that use a soft search don't leave that mark.",
+   "tag": "[curious]",
+   "card": {
+    "kind": "list",
+    "title": "4: Space out applications",
+    "items": [
+     "Full applications leave a mark",
+     "Lots at once looks risky",
+     "Soft searches don't"
+    ]
+   }
+  },
+  {
+   "say": "Number five. Check your file for mistakes. You have a legal right to see it, free. Look for accounts you don't recognise, wrong addresses, or someone you're no longer financially linked to. If something's wrong, ask for it to be corrected.",
+   "tag": "[warm]",
+   "card": {
+    "kind": "list",
+    "title": "5: Check for mistakes",
+    "items": [
+     "Accounts you don't know",
+     "Wrong addresses",
+     "Old financial links"
+    ]
+   }
+  },
+  {
+   "say": "And this one surprises people. No credit history at all can make borrowing harder too. A file is built slowly, by paying normal bills on time, month after month.",
+   "tag": "",
+   "card": {
+    "kind": "big",
+    "text": "No history is a problem too",
+    "sub": "Built slowly, on time, every month",
+    "c": "white"
+   }
+  },
+  {
+   "say": "If debt is the reason your file worries you, you're not alone. MoneyHelper offers free, confidential help.",
+   "tag": "",
+   "card": {
+    "kind": "big",
+    "text": "Debt feeling heavy?",
+    "sub": "MoneyHelper: free, confidential help",
+    "c": "white"
+   }
+  },
+  {
+   "say": "And really, a credit file is just a record of promises kept. Every bill paid on time is proof you do what you say.",
+   "tag": "[warm]",
+   "card": {
+    "kind": "big",
+    "text": "A record of promises kept",
+    "sub": "Every bill paid on time counts",
+    "c": "green"
+   }
+  },
+  {
+   "say": "So. Get registered, never miss a payment, use a small part of your limit, space out applications, and check for mistakes.",
+   "tag": "[upbeat]",
+   "card": {
+    "kind": "list",
+    "title": "Your credit file checklist",
+    "items": [
+     "Get registered",
+     "Never miss a payment",
+     "Use a small part",
+     "Space out applications",
+     "Check for mistakes"
+    ]
+   }
+  },
+  {
+   "say": "So tell me. Which one are you doing first? Checking your file, registering to vote, or setting up a direct debit? Drop it in the comments. I read them all.",
+   "tag": "[excited]",
+   "card": {
+    "kind": "question",
+    "text": "Which one first?",
+    "options": [
+     "Check my file",
+     "Register",
+     "Direct debit"
+    ]
+   }
+  }
+ ]
+}
