@@ -1,0 +1,78 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "punch",
+   "seconds": 2.2,
+   "text": "UPGRADE\nOR KEEP IT?"
+  },
+  {
+   "type": "paper",
+   "seconds": 2.5,
+   "lines": [
+    "A £30 a month",
+    "upgrade."
+   ],
+   "per_word": 0.2
+  },
+  {
+   "type": "paper",
+   "seconds": 2.5,
+   "lines": [
+    "Over 12 months:",
+    "£360 extra.",
+    "Illustrative."
+   ],
+   "per_word": 0.18
+  },
+  {
+   "type": "paper",
+   "seconds": 2.5,
+   "lines": [
+    "Check your contract",
+    "first."
+   ],
+   "per_word": 0.2
+  },
+  {
+   "type": "paper",
+   "seconds": 2.8,
+   "lines": [
+    "Compare the extra cost,",
+    "not just the monthly."
+   ],
+   "per_word": 0.2
+  },
+  {
+   "type": "punch",
+   "seconds": 2.2,
+   "text": "DO THE\nMATHS FIRST."
+  },
+  {
+   "type": "toggles",
+   "seconds": 2.2,
+   "off": "Upgrade",
+   "on": "Keep"
+  },
+  {
+   "type": "clock",
+   "seconds": 3.2,
+   "text": "Upgrade or keep?"
+  }
+ ],
+ "post": {
+  "title": "Upgrade or keep it? #shorts",
+  "tiktok_title": "Upgrade or keep it? A £30 a month upgrade is £360 extra over 12 months.",
+  "caption": "Upgrade or keep it? A £30 a month upgrade is £360 extra over 12 months (example only). Check your contract first, and compare the extra cost, not just the monthly payment.\nUpgrade or keep? 👇\nNot financial advice.\n#ukmoney #budgeting #moneytips #richinlife",
+  "first_comment": "Upgrade or keep? One word 👇",
+  "tags": [
+   "uk money",
+   "budgeting",
+   "money tips",
+   "upgrade"
+  ]
+ },
+ "source": "ChatGPT 28 Dec choice-first highlighter draft for 13 Jan (vault ChatGPT/Rich in Life/2026-12-28 choice-first highlighters.md); kept generic (no device named) so it doesn't repeat T34 stay-or-switch; no outro so the question is the last frame."
+}

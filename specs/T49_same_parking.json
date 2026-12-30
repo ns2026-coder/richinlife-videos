@@ -1,0 +1,89 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "signoff": "lesson",
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "SAME\nOFFICE.",
+   "say": "Same office. Same nine o'clock start.",
+   "theme": "work",
+   "seconds": 2.1
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "One parks outside:",
+    "about £5 a day."
+   ],
+   "say": "One pays about five pounds a day to park right outside.",
+   "theme": "car",
+   "seconds": 2.1
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "One parks free,",
+    "a 10-minute walk."
+   ],
+   "say": "The other parks free, a ten minute walk away.",
+   "theme": "road",
+   "seconds": 2.1
+  },
+  {
+   "type": "punch",
+   "text": "£25 A WEEK.\n(ILLUSTRATIVE)",
+   "say": "That's twenty-five pounds a week apart,",
+   "theme": "work",
+   "seconds": 2.1
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Over 46 work weeks:",
+    "£1,150."
+   ],
+   "say": "about one thousand one hundred and fifty pounds over forty-six work weeks.",
+   "theme": "work",
+   "seconds": 2.1
+  },
+  {
+   "type": "toggles",
+   "off": "Outside",
+   "on": "Walk",
+   "say": "Only where it's safe and allowed. But try the walk for one week.",
+   "theme": "wake",
+   "seconds": 2.1
+  },
+  {
+   "type": "clock",
+   "text": "Outside or walk?",
+   "say": "So next week: outside, or walk?",
+   "theme": "time",
+   "seconds": 2.1
+  }
+ ],
+ "post": {
+  "title": "Same office. £1,150 apart #shorts",
+  "tiktok_title": "Same office. One pays £5 a day to park outside, one parks free a 10-minute walk away.",
+  "caption": "Same office. One pays about £5 a day to park outside, one parks free a 10-minute walk away. That's about £1,150 over 46 work weeks (illustrative; costs vary, and only where it's safe and allowed).\nOutside or walk? 👇\nNot financial advice.\n#moneytips #ukmoney #budgeting #richinlife\nFootage: Pexels",
+  "first_comment": "Outside or walk? One word 👇",
+  "tags": [
+   "money tips",
+   "uk money",
+   "budgeting",
+   "saving money"
+  ]
+ },
+ "voice": "giAoKpl5weRTCJK7uB9b",
+ "cuts": [
+  0.0,
+  2.76,
+  6.36,
+  9.13,
+  11.4,
+  15.72,
+  19.96
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.14,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "SAME\nSTAIRS.",
+   "say": "Same stairs as last January. And you're still standing at the bottom."
+  },
+  {
+   "type": "picture",
+   "pic": "stairs",
+   "text": "ONE\nSTEP",
+   "say": "Nobody climbs the lot in one go. You take one step. Then the next."
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Ten press-ups.",
+    "One CV sent.",
+    "One pound saved."
+   ],
+   "say": "Ten press-ups. One CV sent. One pound moved to savings. Steps."
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "One page.",
+    "One call.",
+    "One early night."
+   ],
+   "say": "One page of the book you keep meaning to read. One phone call you've been putting off. One early night instead of one more episode."
+  },
+  {
+   "type": "punch",
+   "text": "LOOKS LIKE\nNOTHING.",
+   "say": "None of it looks like much. That's exactly why most people never bother."
+  },
+  {
+   "type": "toggles",
+   "off": "Waiting",
+   "on": "Moving",
+   "say": "Standing still feels safe. It isn't. You're waiting for a bloody lift that never comes."
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "No perfect Monday.",
+    "No new you in Feb."
+   ],
+   "say": "There's no perfect Monday. No new you in February. Just the next step, or no step."
+  },
+  {
+   "type": "picture",
+   "pic": "summit",
+   "text": "ALL\nIN",
+   "say": "So today, take one step. Tomorrow, the next. Do it again on the days you don't feel like it. That's all the top ever was."
+  },
+  {
+   "type": "clock",
+   "text": "Step or stand still?",
+   "say": "So which is it? One step, or stand still?"
+  }
+ ],
+ "post": {
+  "title": "One step or stand still? #shorts",
+  "tiktok_title": "Same stairs as last January. Nobody climbs the lot in one go. One step, or stand still?",
+  "caption": "Same stairs as last January. One page. One call. One early night. None of it looks like much, and that's why most people never bother. The lift isn't coming.\nStep or stand still? 👇\n#motivation #discipline #mindset #richinlife",
+  "first_comment": "Step or stand still? One word 👇",
+  "tags": [
+   "motivation",
+   "discipline",
+   "mindset",
+   "self improvement"
+  ]
+ },
+ "sign_lines": [
+  "Follow for more.",
+  "Now move."
+ ],
+ "voice": "DvhK1yIWv9GpUpAD6dsU",
+ "pilot": "pair 5, ~60 s side of M105v_step_or_stand (12 Jan 12:00): same hook, CTA, voice, slot and stairs/summit look (ChatGPT 30 Dec); adds two beats (one page/call/early night; no perfect Monday). Example count and word count are known confounds.",
+ "cuts": [
+  0.0,
+  4.63,
+  9.68,
+  14.1,
+  23.28,
+  27.81,
+  34.39,
+  40.6,
+  49.09
+ ]
+}

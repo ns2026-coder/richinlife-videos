@@ -1,0 +1,89 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "signoff": "lesson",
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "SAME\nNEW HOBBY.",
+   "say": "Same new hobby. Same first weeks of January.",
+   "theme": "gym",
+   "seconds": 2.1
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "One buys the kit new:",
+    "about £120."
+   ],
+   "say": "One buys all the kit brand new, about one hundred and twenty pounds.",
+   "theme": "shop",
+   "seconds": 2.1
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "One buys it used:",
+    "about £50."
+   ],
+   "say": "The other buys it second-hand for about fifty, and tries it first.",
+   "theme": "shop",
+   "seconds": 2.1
+  },
+  {
+   "type": "punch",
+   "text": "£70 APART.\n(ILLUSTRATIVE)",
+   "say": "That's seventy pounds apart before either of them has started.",
+   "theme": "social",
+   "seconds": 2.1
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Quit by February?",
+    "It's in the cupboard."
+   ],
+   "say": "And if you quit by February, that's new kit sitting in the cupboard.",
+   "theme": "think",
+   "seconds": 2.1
+  },
+  {
+   "type": "toggles",
+   "off": "New",
+   "on": "Used",
+   "say": "Try it first. Buy new once you know you'll stick at it.",
+   "theme": "wake",
+   "seconds": 2.1
+  },
+  {
+   "type": "clock",
+   "text": "New or used?",
+   "say": "So for your next hobby: new, or used?",
+   "theme": "time",
+   "seconds": 2.1
+  }
+ ],
+ "post": {
+  "title": "Same new hobby. £70 apart #shorts",
+  "tiktok_title": "Same new hobby. One buys all the kit new, one buys it used and tries it first.",
+  "caption": "Same new hobby. One buys all the kit new for about £120, one buys it second-hand for about £50 and tries it first. That's £70 apart before either has started (illustrative; prices vary).\nNew or used? 👇\nNot financial advice.\n#moneytips #ukmoney #budgeting #richinlife\nFootage: Pexels",
+  "first_comment": "New or used? One word 👇",
+  "tags": [
+   "money tips",
+   "uk money",
+   "budgeting",
+   "saving money"
+  ]
+ },
+ "voice": "giAoKpl5weRTCJK7uB9b",
+ "cuts": [
+  0.0,
+  3.48,
+  7.96,
+  11.96,
+  15.68,
+  19.76,
+  23.64
+ ]
+}
