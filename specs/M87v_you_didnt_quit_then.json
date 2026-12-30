@@ -1,0 +1,84 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.14,
+ "scenes": [
+  {
+   "type": "paper",
+   "lines": [
+    "This year tried",
+    "to break you."
+   ],
+   "say": "This year tried to break you."
+  },
+  {
+   "type": "punch",
+   "text": "IT DIDN'T.",
+   "say": "It didn't."
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Bad news. Skint weeks.",
+    "You carried on."
+   ],
+   "say": "Bad news. Skint weeks. You carried on."
+  },
+  {
+   "type": "picture",
+   "pic": "summit",
+   "text": "STILL\nSTANDING",
+   "say": "And you're still standing."
+  },
+  {
+   "type": "punch",
+   "text": "YOU DIDN'T\nQUIT THEN.",
+   "say": "You didn't quit then."
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Don't start",
+    "now."
+   ],
+   "say": "Don't you bloody start now."
+  },
+  {
+   "type": "toggles",
+   "off": "Nearly",
+   "on": "Not once",
+   "say": "Nearly quit? Maybe. But not once did you do it."
+  },
+  {
+   "type": "picture",
+   "pic": "arms",
+   "text": "ALL IN\nAGAIN",
+   "say": "So go all in again!"
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "What got you",
+    "through?"
+   ],
+   "say": "What got you through?"
+  }
+ ],
+ "post": {
+  "title": "You didn't quit then. Don't start now #shorts",
+  "tiktok_title": "This year tried to break you. It didn't",
+  "caption": "Bad news. Skint weeks. You carried on. You didn't quit then. Don't start now.\nWhat got you through? 👇\n#motivation #discipline #mindset #richinlife",
+  "first_comment": "What got you through?",
+  "tags": [
+   "motivation",
+   "discipline",
+   "mindset",
+   "self improvement"
+  ]
+ },
+ "voice": "DvhK1yIWv9GpUpAD6dsU",
+ "sign_lines": [
+  "Follow for more.",
+  "Now move."
+ ]
+}

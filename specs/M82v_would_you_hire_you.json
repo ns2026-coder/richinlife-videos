@@ -1,0 +1,94 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.14,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "WOULD YOU\nHIRE YOU?",
+   "say": "Would you hire you? Honestly?"
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Late. Distracted.",
+    "Always a reason."
+   ],
+   "say": "You turn up late. Distracted. Always got a reason."
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "You'd sack them",
+    "in a week."
+   ],
+   "say": "You'd sack them in a week."
+  },
+  {
+   "type": "punch",
+   "text": "SO WHY\nKEEP YOU?",
+   "say": "So why the hell are you keeping you?"
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "You accept it",
+    "because it's you."
+   ],
+   "say": "You only accept it because it's you."
+  },
+  {
+   "type": "toggles",
+   "off": "Excuses",
+   "on": "Standards",
+   "say": "Stop taking excuses. Set a standard."
+  },
+  {
+   "type": "picture",
+   "pic": "arms",
+   "text": "RAISE\nTHE BAR",
+   "say": "Raise the bloody bar."
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Work like you'd",
+    "want them to."
+   ],
+   "say": "Work like you'd want them to."
+  },
+  {
+   "type": "clock",
+   "text": "Hire or fire?",
+   "say": "So, hire or fire?"
+  }
+ ],
+ "post": {
+  "title": "Would you hire you? #shorts",
+  "tiktok_title": "Would you hire you? Be honest",
+  "caption": "Late. Distracted. Always a reason. You'd sack them in a week.\nHire or fire? 👇\n#motivation #discipline #mindset #richinlife",
+  "first_comment": "Hire or fire?",
+  "tags": [
+   "motivation",
+   "discipline",
+   "mindset",
+   "self improvement"
+  ]
+ },
+ "voice": "DvhK1yIWv9GpUpAD6dsU",
+ "sign_lines": [
+  "Follow for more.",
+  "Now move."
+ ],
+ "cuts": [
+  0.0,
+  2.76,
+  6.84,
+  8.73,
+  11.08,
+  13.8,
+  17.11,
+  18.44,
+  20.36
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.14,
+ "scenes": [
+  {
+   "type": "picture",
+   "pic": "summit",
+   "text": "MOTIVATION\nLEFT.",
+   "say": "Your motivation left."
+  },
+  {
+   "type": "punch",
+   "text": "GOOD.",
+   "say": "Good."
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "It was always",
+    "going to leave."
+   ],
+   "say": "It was always going to leave."
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Feelings come and go.",
+    "The habit stays."
+   ],
+   "say": "Feelings come and go. The habit stays."
+  },
+  {
+   "type": "toggles",
+   "off": "Motivated",
+   "on": "Habit",
+   "say": "You don't need to feel motivated. You need a habit."
+  },
+  {
+   "type": "punch",
+   "text": "DO IT\nANYWAY.",
+   "say": "So do it bloody anyway!"
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Motivation",
+    "or habit?"
+   ],
+   "say": "What are you running on? Motivation, or habit?"
+  }
+ ],
+ "thumb_at": 0.9,
+ "post": {
+  "title": "Motivation left. Good #shorts",
+  "tiktok_title": "Motivation left. Good. It was always going to",
+  "caption": "Motivation was always going to leave. The habit stays.\nMotivation or habit? 👇\n#motivation #discipline #mindset #richinlife",
+  "first_comment": "Motivation or habit?",
+  "tags": [
+   "motivation",
+   "discipline",
+   "mindset",
+   "self improvement"
+  ]
+ },
+ "voice": "DvhK1yIWv9GpUpAD6dsU",
+ "sign_lines": [
+  "Follow for more.",
+  "Now move."
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.14,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "WHAT YOU\nWANT NOW.",
+   "say": "There's what you want now."
+  },
+  {
+   "type": "punch",
+   "text": "WHAT YOU\nWANT MOST.",
+   "say": "And there's what you want most."
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "You can't",
+    "have both tonight."
+   ],
+   "say": "You can't have both tonight."
+  },
+  {
+   "type": "picture",
+   "pic": "wide",
+   "text": "PICK\nONE",
+   "say": "So pick one."
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "The sofa wins",
+    "every time you let it."
+   ],
+   "say": "The sofa wins every damn time you let it."
+  },
+  {
+   "type": "toggles",
+   "off": "Now",
+   "on": "Most",
+   "say": "Not now. Most."
+  },
+  {
+   "type": "picture",
+   "pic": "arms",
+   "text": "NO\nHALF WAY",
+   "say": "No half way!"
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Now or",
+    "most?"
+   ],
+   "say": "So what's it going to be? Now, or most?"
+  }
+ ],
+ "thumb_at": 0.9,
+ "post": {
+  "title": "What you want now or what you want most #shorts",
+  "tiktok_title": "What you want now or what you want most. Pick one",
+  "caption": "You can't have both tonight. Pick one.\nNow or most? 👇\n#motivation #discipline #mindset #richinlife",
+  "first_comment": "Now or most?",
+  "tags": [
+   "motivation",
+   "discipline",
+   "mindset",
+   "self improvement"
+  ]
+ },
+ "voice": "DvhK1yIWv9GpUpAD6dsU",
+ "sign_lines": [
+  "Follow for more.",
+  "Now move."
+ ]
+}

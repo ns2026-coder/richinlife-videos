@@ -1,0 +1,78 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.14,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "SOMEONE'S\nCOPYING YOU.",
+   "say": "Someone's copying you. Right now."
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "A little brother.",
+    "A kid. A mate."
+   ],
+   "say": "A little brother. A kid. A mate."
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "They don't hear",
+    "your advice."
+   ],
+   "say": "They don't hear your advice."
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "They watch",
+    "what you do."
+   ],
+   "say": "They watch what you do."
+  },
+  {
+   "type": "toggles",
+   "off": "Tell them",
+   "on": "Show them",
+   "say": "So stop telling them. Show them."
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Quit, and they",
+    "learn quitting."
+   ],
+   "say": "Quit, and they learn quitting."
+  },
+  {
+   "type": "picture",
+   "pic": "arms",
+   "text": "BE THE\nPROOF",
+   "say": "Be the bloody proof."
+  },
+  {
+   "type": "clock",
+   "text": "Who's watching you?",
+   "say": "So who's watching you?"
+  }
+ ],
+ "post": {
+  "title": "Someone's copying you #shorts",
+  "tiktok_title": "Someone's copying you. What are you showing them?",
+  "caption": "They don't hear your advice. They watch what you do.\nWho's watching you? 👇\n#motivation #discipline #mindset #richinlife",
+  "first_comment": "Who's watching you?",
+  "tags": [
+   "motivation",
+   "discipline",
+   "mindset",
+   "self improvement"
+  ]
+ },
+ "voice": "DvhK1yIWv9GpUpAD6dsU",
+ "sign_lines": [
+  "Follow for more.",
+  "Now move."
+ ]
+}

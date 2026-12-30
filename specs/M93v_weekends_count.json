@@ -1,0 +1,75 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.14,
+ "scenes": [
+  {
+   "type": "paper",
+   "lines": [
+    "It's Saturday.",
+    "The goal didn't take",
+    "the weekend off."
+   ],
+   "say": "It's Saturday. Your goal didn't take the weekend off."
+  },
+  {
+   "type": "punch",
+   "text": "WEEKENDS\nCOUNT.",
+   "say": "Weekends count."
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Two days a week",
+    "is 104 days a year."
+   ],
+   "say": "Two days a week is a hundred and four days a year."
+  },
+  {
+   "type": "picture",
+   "pic": "road",
+   "text": "KEEP\nGOING",
+   "say": "So keep bloody going."
+  },
+  {
+   "type": "toggles",
+   "off": "Day off",
+   "on": "Day on",
+   "say": "It's not a day off. It's a day on."
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Monday won't",
+    "make up for it."
+   ],
+   "say": "Monday won't make up for it."
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Weekend:",
+    "on or off?"
+   ],
+   "say": "So this weekend, are you on, or off?"
+  }
+ ],
+ "thumb_at": 0.9,
+ "post": {
+  "title": "The goal didn't take the weekend off #shorts",
+  "tiktok_title": "It's Saturday. Your goal didn't take the weekend off",
+  "caption": "Two days a week is 104 days a year. Weekends count.\nOn or off? 👇\n#motivation #discipline #mindset #richinlife",
+  "first_comment": "Weekend: on or off?",
+  "tags": [
+   "motivation",
+   "discipline",
+   "mindset",
+   "self improvement"
+  ]
+ },
+ "voice": "DvhK1yIWv9GpUpAD6dsU",
+ "sign_lines": [
+  "Follow for more.",
+  "Now move."
+ ]
+}

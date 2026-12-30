@@ -1,0 +1,93 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.14,
+ "scenes": [
+  {
+   "type": "paper",
+   "lines": [
+    "You wrote",
+    "today off."
+   ],
+   "say": "You've already written today off."
+  },
+  {
+   "type": "punch",
+   "text": "IT'S NOT\nOVER.",
+   "say": "It's not over."
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "One bad morning.",
+    "You binned the lot."
+   ],
+   "say": "One bad morning, and you binned the lot."
+  },
+  {
+   "type": "toggles",
+   "off": "Write it off",
+   "on": "Win it back",
+   "say": "Don't write it off. Win it back."
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "One page.",
+    "One set.",
+    "One email."
+   ],
+   "say": "One page. One set. One email."
+  },
+  {
+   "type": "picture",
+   "pic": "stairs",
+   "text": "ONE\nCOUNTS",
+   "say": "One still counts."
+  },
+  {
+   "type": "punch",
+   "text": "WIN THE\nLAST HOUR.",
+   "say": "Win the last bloody hour!"
+  },
+  {
+   "type": "picture",
+   "pic": "arms",
+   "text": "STILL\nYOURS",
+   "say": "Tonight is still yours."
+  },
+  {
+   "type": "clock",
+   "text": "Page, set or email?",
+   "say": "So what is it? Page, set or email?"
+  }
+ ],
+ "post": {
+  "title": "You wrote today off. It's not over #shorts",
+  "tiktok_title": "You wrote today off. It's not over",
+  "caption": "One bad morning and you binned the lot. Win the last hour.\nPage, set or email? 👇\n#motivation #discipline #mindset #richinlife",
+  "first_comment": "Page, set or email?",
+  "tags": [
+   "motivation",
+   "discipline",
+   "mindset",
+   "self improvement"
+  ]
+ },
+ "voice": "DvhK1yIWv9GpUpAD6dsU",
+ "sign_lines": [
+  "Follow for more.",
+  "Now move."
+ ],
+ "cuts": [
+  0.0,
+  2.33,
+  3.96,
+  6.58,
+  8.84,
+  11.8,
+  13.53,
+  15.74,
+  17.4
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.14,
+ "scenes": [
+  {
+   "type": "paper",
+   "lines": [
+    "1 January.",
+    "Everyone's in bed."
+   ],
+   "say": "First of January. Everyone's still in bed."
+  },
+  {
+   "type": "punch",
+   "text": "YOU'RE\nNOT.",
+   "say": "You're not."
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "They'll start",
+    "next week."
+   ],
+   "say": "They'll start next week. They always bloody do."
+  },
+  {
+   "type": "picture",
+   "pic": "road",
+   "text": "YOU STARTED\nTODAY",
+   "say": "You started today."
+  },
+  {
+   "type": "toggles",
+   "off": "Lie-in",
+   "on": "Head start",
+   "say": "They get the lie-in. You get the head start."
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "One day ahead",
+    "is still ahead."
+   ],
+   "say": "One day ahead is still ahead."
+  },
+  {
+   "type": "picture",
+   "pic": "summit",
+   "text": "STAY\nAHEAD",
+   "say": "Now stay ahead."
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Up or",
+    "in bed?"
+   ],
+   "say": "So are you up, or in bed?"
+  }
+ ],
+ "thumb_at": 0.9,
+ "post": {
+  "title": "1 January. Everyone's in bed. You're not #shorts",
+  "tiktok_title": "1 January. Everyone's in bed. You're not",
+  "caption": "They'll start next week. You started today.\nUp or in bed? 👇\n#motivation #discipline #mindset #richinlife",
+  "first_comment": "Up or in bed?",
+  "tags": [
+   "motivation",
+   "discipline",
+   "mindset",
+   "self improvement"
+  ]
+ },
+ "voice": "DvhK1yIWv9GpUpAD6dsU",
+ "sign_lines": [
+  "Follow for more.",
+  "Now move."
+ ]
+}

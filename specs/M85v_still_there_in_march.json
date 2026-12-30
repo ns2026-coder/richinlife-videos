@@ -1,0 +1,79 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.14,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "GYM'S FULL\nIN JANUARY.",
+   "say": "The gym's full in January."
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Quiet by",
+    "February."
+   ],
+   "say": "Dead quiet by February."
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Same people.",
+    "Same promise."
+   ],
+   "say": "Same people. Same promise. Every damn year."
+  },
+  {
+   "type": "picture",
+   "pic": "road",
+   "text": "WHO'S\nLEFT?",
+   "say": "So who's left?"
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "The ones who came",
+    "on the boring days."
+   ],
+   "say": "The ones who came on the boring days."
+  },
+  {
+   "type": "toggles",
+   "off": "January",
+   "on": "All year",
+   "say": "Anyone can do January. Do the whole year."
+  },
+  {
+   "type": "picture",
+   "pic": "wide",
+   "text": "BE ONE\nOF THEM",
+   "say": "Be one of them."
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Still there",
+    "in March?"
+   ],
+   "say": "Will you still be there in March?"
+  }
+ ],
+ "post": {
+  "title": "Full in January. Quiet by February #shorts",
+  "tiktok_title": "Gym's full in January. Quiet by February. Which one are you?",
+  "caption": "Anyone can do January. Be there on the boring days.\nStill there in March? 👇\n#motivation #discipline #mindset #richinlife",
+  "first_comment": "Still there in March?",
+  "tags": [
+   "motivation",
+   "discipline",
+   "mindset",
+   "self improvement"
+  ]
+ },
+ "voice": "DvhK1yIWv9GpUpAD6dsU",
+ "sign_lines": [
+  "Follow for more.",
+  "Now move."
+ ]
+}

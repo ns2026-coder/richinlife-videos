@@ -1,0 +1,91 @@
+{
+ "frame": "square",
+ "music": 0.14,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "MOST POWERFUL\nMONEY WORDS",
+   "say": "These are the most powerful money words you can learn."
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Compound interest.",
+    "Money that earns money."
+   ],
+   "say": "Compound interest. Your money earns money, then that earns money too."
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Pay yourself first.",
+    "Save before you spend."
+   ],
+   "say": "Pay yourself first. Save before you spend, not after."
+  },
+  {
+   "type": "picture",
+   "pic": "stairs",
+   "text": "EMERGENCY\nFUND",
+   "say": "Emergency fund."
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Three months of bills.",
+    "Set aside. Untouched."
+   ],
+   "say": "A common target is three months of bills. Set aside, and left alone."
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "APR.",
+    "What debt really costs."
+   ],
+   "say": "APR. What debt really costs you over a year."
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Net worth.",
+    "Own minus owe."
+   ],
+   "say": "Net worth. What you own, minus what you owe."
+  },
+  {
+   "type": "toggles",
+   "off": "Spending",
+   "on": "Owning",
+   "say": "Less about spending. More about owning."
+  },
+  {
+   "type": "picture",
+   "pic": "summit",
+   "text": "LEARN THE\nWORDS",
+   "say": "Learn the words, and money gets a lot less scary."
+  },
+  {
+   "type": "clock",
+   "text": "Which one's yours?",
+   "say": "So which one's yours?"
+  }
+ ],
+ "post": {
+  "title": "The most powerful money words right now #shorts",
+  "tiktok_title": "The most powerful money words right now. Which one do you live by?",
+  "caption": "Compound interest. Pay yourself first. Emergency fund. APR. Net worth.\nWhich one's yours? 👇\nFor education only. Not financial advice.\n#money #personalfinance #moneytips #richinlife",
+  "first_comment": "Which money word do you live by?",
+  "tags": [
+   "money",
+   "personal finance",
+   "money tips",
+   "saving"
+  ]
+ },
+ "voice": "giAoKpl5weRTCJK7uB9b",
+ "sign_lines": [
+  "Follow for more.",
+  "Lessons every day."
+ ]
+}

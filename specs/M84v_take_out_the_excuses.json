@@ -1,0 +1,75 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.14,
+ "scenes": [
+  {
+   "type": "paper",
+   "lines": [
+    "Take out",
+    "the excuses."
+   ],
+   "say": "Take out the excuses."
+  },
+  {
+   "type": "punch",
+   "text": "WHAT'S LEFT\nOF 2026?",
+   "say": "What's actually left of your 2026?"
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "The gym you paid for.",
+    "The idea in your notes."
+   ],
+   "say": "The gym you paid for. The idea still sat in your notes."
+  },
+  {
+   "type": "punch",
+   "text": "BE HONEST.",
+   "say": "Be honest."
+  },
+  {
+   "type": "toggles",
+   "off": "The story",
+   "on": "The truth",
+   "say": "Not the story you tell people. The truth."
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "One honest answer",
+    "beats ten promises."
+   ],
+   "say": "One honest answer beats ten bloody promises."
+  },
+  {
+   "type": "picture",
+   "pic": "stairs",
+   "text": "THEN\nMOVE",
+   "say": "Then move."
+  },
+  {
+   "type": "clock",
+   "text": "What got done?",
+   "say": "So what got done?"
+  }
+ ],
+ "post": {
+  "title": "Take out the excuses. What's left? #shorts",
+  "tiktok_title": "Take out the excuses. What's left of your year?",
+  "caption": "The gym you paid for. The idea still in your notes. One honest answer beats ten promises.\nWhat got done? 👇\n#motivation #discipline #mindset #richinlife",
+  "first_comment": "What got done?",
+  "tags": [
+   "motivation",
+   "discipline",
+   "mindset",
+   "self improvement"
+  ]
+ },
+ "voice": "DvhK1yIWv9GpUpAD6dsU",
+ "sign_lines": [
+  "Follow for more.",
+  "Now move."
+ ]
+}

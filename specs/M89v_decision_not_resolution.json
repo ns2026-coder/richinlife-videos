@@ -1,0 +1,76 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.14,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "DON'T MAKE\nA RESOLUTION.",
+   "say": "Don't make a resolution."
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Resolutions",
+    "have a way out."
+   ],
+   "say": "Resolutions have a way out."
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "\"I'll try.\"",
+    "\"We'll see.\""
+   ],
+   "say": "I'll try. We'll see."
+  },
+  {
+   "type": "picture",
+   "pic": "stairs",
+   "text": "MAKE A\nDECISION",
+   "say": "Make a bloody decision."
+  },
+  {
+   "type": "toggles",
+   "off": "Try",
+   "on": "Decide",
+   "say": "Stop trying. Decide."
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "A decision",
+    "has no back door."
+   ],
+   "say": "A decision has no back door."
+  },
+  {
+   "type": "punch",
+   "text": "YOU'RE IN\nOR YOU'RE NOT.",
+   "say": "You're in, or you're not!"
+  },
+  {
+   "type": "clock",
+   "text": "Resolution or decision?",
+   "say": "So which is it? Resolution, or decision?"
+  }
+ ],
+ "thumb_at": 0.9,
+ "post": {
+  "title": "Don't make a resolution. Make a decision #shorts",
+  "tiktok_title": "Don't make a resolution. Make a decision",
+  "caption": "A resolution has a way out. A decision doesn't.\nResolution or decision? 👇\n#motivation #discipline #mindset #richinlife",
+  "first_comment": "Resolution or decision?",
+  "tags": [
+   "motivation",
+   "discipline",
+   "mindset",
+   "self improvement"
+  ]
+ },
+ "voice": "DvhK1yIWv9GpUpAD6dsU",
+ "sign_lines": [
+  "Follow for more.",
+  "Now move."
+ ]
+}
