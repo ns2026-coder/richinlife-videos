@@ -1,0 +1,55 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.14,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "HAPPY\nNEW YEAR.",
+   "say": "Happy New Year from Rich in Life."
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "New year.",
+    "Same you?"
+   ],
+   "say": "New year. But is it the same you?"
+  },
+  {
+   "type": "picture",
+   "pic": "summit",
+   "text": "ALL IN\nTHIS YEAR.",
+   "say": "This is the year you go all in. No half measures. No \"maybe in February\"."
+  },
+  {
+   "type": "clock",
+   "text": "All in or same again?",
+   "say": "So which is it? All in, or same again?"
+  }
+ ],
+ "post": {
+  "title": "Happy New Year. All in or same again? #shorts",
+  "tiktok_title": "Happy New Year from Rich in Life. New year, same you? All in or same again?",
+  "caption": "Happy New Year from Rich in Life 🎆 New year. Same you, or all in this time?\nAll in or same again? 👇\n#happynewyear #newyear #motivation #richinlife",
+  "first_comment": "All in or same again? 👇",
+  "tags": [
+   "happy new year",
+   "new year",
+   "motivation",
+   "mindset"
+  ]
+ },
+ "sign_lines": [
+  "Follow for more.",
+  "Now move."
+ ],
+ "voice": "DvhK1yIWv9GpUpAD6dsU",
+ "note": "Norman 31 Dec (live): happy new year post at exactly midnight UK, 1 Jan 2027. Extra post outside the usual slots.",
+ "cuts": [
+  0.0,
+  2.68,
+  5.88,
+  11.2
+ ]
+}
