@@ -1,0 +1,63 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.14,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "TWO WEEKS IN.",
+   "say": "Two weeks in. Most people have already stopped."
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Not loudly.",
+    "One skipped day.",
+    "Then two."
+   ],
+   "say": "Not loudly. One skipped day. Then two."
+  },
+  {
+   "type": "picture",
+   "pic": "road",
+   "text": "NOBODY\nANNOUNCES IT.",
+   "say": "Nobody announces they've quit. They just stop turning up."
+  },
+  {
+   "type": "toggles",
+   "off": "Stopped",
+   "on": "Going",
+   "say": "There's no half in. You're going, or you've stopped."
+  },
+  {
+   "type": "clock",
+   "text": "Going or stopped?",
+   "say": "So which is it today? Going, or stopped?"
+  }
+ ],
+ "post": {
+  "title": "Two weeks in. Most people stopped #shorts",
+  "tiktok_title": "Two weeks in. Most people have already stopped. Have you?",
+  "caption": "Two weeks in. Most people have already stopped. Not loudly. They just stop turning up.\nGoing or stopped? 👇\n#motivation #discipline #mindset #richinlife",
+  "first_comment": "Going or stopped? One word 👇",
+  "tags": [
+   "motivation",
+   "discipline",
+   "mindset",
+   "self improvement"
+  ]
+ },
+ "sign_lines": [
+  "Follow for more.",
+  "Now move."
+ ],
+ "voice": "DvhK1yIWv9GpUpAD6dsU",
+ "note": "10:00 identity line, ~18 s, code-drawn, matches the day (14 Jan, two weeks into January). Dan.",
+ "cuts": [
+  0.0,
+  3.38,
+  7.38,
+  10.98,
+  14.26
+ ]
+}

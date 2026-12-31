@@ -92,6 +92,22 @@ def scene_picture(pic, text, dur):
             pos = min(n - 1.0, 1 + t / max(dur, 0.1) * (n - 3))
             k = int(pos)
             person(d, (k + 0.5) * sw_, H * S - (k + 1) * shh - H * S * 0.08, H * S * 0.14, "climb", K, step=t * 1.2)
+        elif pic == "doors":  # two doors (ChatGPT/Claude visual test, Jan 2027): left shut, right opens; the figure walks to the right one
+            fy = H * S * (0.80 if SQUARE else 0.88)
+            dw, dh = W * S * 0.24, H * S * (0.30 if SQUARE else 0.34)
+            d.rectangle([0, fy, W * S, H * S], fill=(40, 40, 40))
+            for cx, opened in ((W * S * 0.28, False), (W * S * 0.72, True)):
+                x0, x1, y0 = cx - dw / 2, cx + dw / 2, fy - dh
+                d.rectangle([x0 - 22, y0 - 22, x1 + 22, fy], fill=K)
+                if opened:
+                    o = make.ease((t - 0.3) / 1.2)
+                    d.rectangle([x0, y0, x1, fy], fill=(250, 246, 225))
+                    d.polygon([(x0, y0), (x0 + dw * (1 - 0.75 * o), y0 + dh * 0.06 * o), (x0 + dw * (1 - 0.75 * o), fy - dh * 0.06 * o), (x0, fy)], fill=(60, 60, 60))
+                else:
+                    d.rectangle([x0, y0, x1, fy], fill=(55, 55, 55))
+                    d.ellipse([x1 - dw * 0.16, y0 + dh * 0.5, x1 - dw * 0.08, y0 + dh * 0.5 + dw * 0.08], fill=(150, 150, 150))
+            px = W * S * (0.5 + 0.18 * make.ease(t / max(dur, 0.1)))
+            person(d, px, fy, dh * 0.62, "walk", K, step=t * 1.3)
         elif pic == "road":
             hz = H * S * 0.6
             d.polygon([(W * S * 0.47, hz), (W * S * 0.53, hz), (W * S * 0.95, H * S), (W * S * 0.05, H * S)], fill=K)

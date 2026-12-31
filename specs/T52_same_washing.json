@@ -1,0 +1,89 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "signoff": "lesson",
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "SAME\nWASHING.",
+   "say": "Same washing. Same four loads a week.",
+   "theme": "bills",
+   "seconds": 2.1
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "One tumble dries",
+    "every load."
+   ],
+   "say": "One tumble dries every single load, say sixty pence a go.",
+   "theme": "bills",
+   "seconds": 2.1
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "One uses a rack",
+    "most of the time."
+   ],
+   "say": "The other dries most of it on a rack.",
+   "theme": "think",
+   "seconds": 2.1
+  },
+  {
+   "type": "punch",
+   "text": "ABOUT £125\nA YEAR.\n(ILLUSTRATIVE)",
+   "say": "That's two pounds forty a week. About one hundred and twenty-five pounds a year.",
+   "theme": "cash",
+   "seconds": 2.1
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Energy prices vary.",
+    "Check your own."
+   ],
+   "say": "Energy prices vary, so check what yours costs to run.",
+   "theme": "calc",
+   "seconds": 2.1
+  },
+  {
+   "type": "toggles",
+   "off": "Dryer",
+   "on": "Rack",
+   "say": "Rack when you can. Dryer when you need it.",
+   "theme": "plan",
+   "seconds": 2.1
+  },
+  {
+   "type": "clock",
+   "text": "Dryer or rack?",
+   "say": "So this week: dryer, or rack?",
+   "theme": "time",
+   "seconds": 2.1
+  }
+ ],
+ "post": {
+  "title": "Same washing. About £125 apart #shorts",
+  "tiktok_title": "Same washing. One tumble dries every load. About £125 a year apart.",
+  "caption": "Same washing, four loads a week. Tumble drying every load at, say, 60p a go is £2.40 a week, about £125 a year (illustrative; energy prices vary).\nDryer or rack? 👇\nNot financial advice.\n#moneytips #ukmoney #budgeting #richinlife\nFootage: Pexels",
+  "first_comment": "Dryer or rack? One word 👇",
+  "tags": [
+   "uk money",
+   "money tips",
+   "energy bills",
+   "saving money"
+  ]
+ },
+ "voice": "giAoKpl5weRTCJK7uB9b",
+ "cuts": [
+  0.0,
+  2.96,
+  7.3,
+  9.5,
+  14.18,
+  17.76,
+  20.3
+ ]
+}

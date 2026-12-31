@@ -1,0 +1,79 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "punch",
+   "seconds": 2.2,
+   "text": "MONTHLY\nOR YEARLY?"
+  },
+  {
+   "type": "paper",
+   "seconds": 2.5,
+   "lines": [
+    "Same subscription.",
+    "£10 a month."
+   ],
+   "per_word": 0.2
+  },
+  {
+   "type": "paper",
+   "seconds": 2.5,
+   "lines": [
+    "Monthly for a year:",
+    "£120."
+   ],
+   "per_word": 0.2
+  },
+  {
+   "type": "paper",
+   "seconds": 2.6,
+   "lines": [
+    "Yearly up front:",
+    "say £96.",
+    "Illustrative."
+   ],
+   "per_word": 0.18
+  },
+  {
+   "type": "paper",
+   "seconds": 2.8,
+   "lines": [
+    "£24 less, but only",
+    "if you'll use it",
+    "all year."
+   ],
+   "per_word": 0.18
+  },
+  {
+   "type": "punch",
+   "seconds": 2.2,
+   "text": "PICK IT\nON PURPOSE."
+  },
+  {
+   "type": "toggles",
+   "seconds": 2.2,
+   "off": "Monthly",
+   "on": "Yearly"
+  },
+  {
+   "type": "clock",
+   "seconds": 3.2,
+   "text": "Monthly or yearly?"
+  }
+ ],
+ "post": {
+  "title": "Monthly or yearly? Same subscription #shorts",
+  "tiktok_title": "Monthly or yearly? Same subscription, £24 apart over a year.",
+  "caption": "Monthly or yearly? £10 a month is £120 over a year; paying a yearly price of, say, £96 up front is £24 less (illustrative; prices vary). Only worth it if you'll use it all year.\nMonthly or yearly? 👇\nNot financial advice.\n#ukmoney #budgeting #moneytips #richinlife",
+  "first_comment": "Monthly or yearly? One word 👇",
+  "tags": [
+   "uk money",
+   "budgeting",
+   "money tips",
+   "subscriptions"
+  ]
+ },
+ "source": "Claude, choice-first highlighter for 14 Jan (no ChatGPT draft for this date); question opens and closes it, sum second, no outro."
+}

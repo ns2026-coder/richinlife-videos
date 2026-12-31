@@ -1,0 +1,80 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.14,
+ "scenes": [
+  {
+   "type": "picture",
+   "pic": "doors",
+   "text": "TWO DOORS.",
+   "say": "Two doors. One says easy. One says worth it."
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Easy: snooze.",
+    "Worth it: up."
+   ],
+   "say": "Easy is the snooze button. Worth it is the alarm you actually get up for."
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Easy: takeaway.",
+    "Worth it: the plan."
+   ],
+   "say": "Easy is the takeaway. Worth it is the plan you made on Sunday."
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Easy: next week.",
+    "Worth it: today."
+   ],
+   "say": "Easy is next week. Worth it is today."
+  },
+  {
+   "type": "picture",
+   "pic": "doors",
+   "text": "YOU DON'T\nGET BOTH.",
+   "say": "You don't get both. And your mood doesn't get a bloody vote."
+  },
+  {
+   "type": "punch",
+   "text": "PICK THE DOOR.",
+   "say": "Pick the door before your mood picks it for you."
+  },
+  {
+   "type": "clock",
+   "text": "Easy or worth it?",
+   "say": "So today: easy, or worth it?"
+  }
+ ],
+ "post": {
+  "title": "Easy or worth it? You don't get both #shorts",
+  "tiktok_title": "Two doors. One says easy. One says worth it. You don't get both.",
+  "caption": "Two doors. One says easy. One says worth it. You don't get both.\nEasy or worth it? 👇\n#motivation #discipline #mindset #richinlife",
+  "first_comment": "Easy or worth it? One word 👇",
+  "tags": [
+   "motivation",
+   "discipline",
+   "mindset",
+   "self improvement"
+  ]
+ },
+ "sign_lines": [
+  "Follow for more.",
+  "Now move."
+ ],
+ "voice": "DvhK1yIWv9GpUpAD6dsU",
+ "note": "12:00 ~30 s, code-drawn, Dan. Visual test (ChatGPT 31 Dec): first side = new two-door picture ('doors'), order picked at random. Fresh script, not a copy, because Norman's rule says never reuse a script; script confound logged.",
+ "cuts": [
+  0.0,
+  4.34,
+  9.54,
+  14.14,
+  17.58,
+  21.42,
+  24.4
+ ]
+}
