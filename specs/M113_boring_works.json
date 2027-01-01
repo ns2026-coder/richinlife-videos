@@ -1,0 +1,71 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "BORING\nWORKS.",
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Same meal prep.",
+    "Same early night."
+   ],
+   "seconds": 2.1
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Same walk.",
+    "Same reps."
+   ],
+   "seconds": 2.1
+  },
+  {
+   "type": "picture",
+   "pic": "road",
+   "text": "NOBODY\nPOSTS IT.",
+   "seconds": 2.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "That's exactly",
+    "why it works."
+   ],
+   "seconds": 2.1
+  },
+  {
+   "type": "toggles",
+   "off": "Exciting",
+   "on": "Working",
+   "seconds": 2.0
+  },
+  {
+   "type": "punch",
+   "text": "KEEP IT\nBORING.",
+   "seconds": 1.6
+  },
+  {
+   "type": "clock",
+   "text": "Exciting or effective?",
+   "seconds": 2.8
+  }
+ ],
+ "post": {
+  "title": "Boring works. Nobody posts it #shorts",
+  "tiktok_title": "Boring works. Same meal prep, same early night. Nobody posts it.",
+  "caption": "Same meal prep. Same early night. Nobody posts it. That's why it works.\nExciting or effective? 👇\n#motivation #discipline #mindset #richinlife",
+  "first_comment": "Exciting or effective? One word 👇",
+  "tags": [
+   "motivation",
+   "discipline",
+   "mindset",
+   "self improvement"
+  ]
+ },
+ "note": "15:00 YouTube-only, text + music motivation (credit floor rule)."
+}

@@ -1,0 +1,66 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "TOMORROW\nSTARTS TONIGHT.",
+   "seconds": 2.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Kit out.",
+    "Alarm set."
+   ],
+   "seconds": 2.1
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "First task",
+    "written down."
+   ],
+   "seconds": 2.1
+  },
+  {
+   "type": "picture",
+   "pic": "arms",
+   "text": "READY\nOR NOT?",
+   "seconds": 2.0
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Wake up ready,",
+    "or wake up winging it."
+   ],
+   "seconds": 2.1
+  },
+  {
+   "type": "toggles",
+   "off": "Winging it",
+   "on": "Ready",
+   "seconds": 2.0
+  },
+  {
+   "type": "clock",
+   "text": "Ready or winging it?",
+   "seconds": 2.8
+  }
+ ],
+ "post": {
+  "title": "Tomorrow starts tonight #shorts",
+  "tiktok_title": "Tomorrow starts tonight. Kit out. Alarm set. First task written down.",
+  "caption": "Kit out. Alarm set. First task written down. Tomorrow starts tonight.\nReady or winging it? 👇\n#motivation #discipline #mindset #richinlife",
+  "first_comment": "Ready or winging it? One word 👇",
+  "tags": [
+   "motivation",
+   "discipline",
+   "mindset",
+   "self improvement"
+  ]
+ },
+ "note": "21:00 YouTube-only, text + music motivation (credit floor rule)."
+}

@@ -1,0 +1,80 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "PAY NOW\nOR PAY LATER?",
+   "seconds": 2.2
+  },
+  {
+   "type": "paper",
+   "seconds": 2.5,
+   "lines": [
+    "Same £60 basket.",
+    "Checkout says:",
+    "4 x £15."
+   ],
+   "per_word": 0.18
+  },
+  {
+   "type": "paper",
+   "seconds": 2.5,
+   "lines": [
+    "It still costs £60.",
+    "Illustrative."
+   ],
+   "per_word": 0.2
+  },
+  {
+   "type": "paper",
+   "seconds": 2.8,
+   "lines": [
+    "Three of those",
+    "land on paydays",
+    "you haven't had yet."
+   ],
+   "per_word": 0.18
+  },
+  {
+   "type": "paper",
+   "seconds": 2.6,
+   "lines": [
+    "Read the terms.",
+    "Missed payments",
+    "can cost more."
+   ],
+   "per_word": 0.18
+  },
+  {
+   "type": "punch",
+   "text": "SPLIT IT\nON PURPOSE.",
+   "seconds": 2.2
+  },
+  {
+   "type": "toggles",
+   "off": "Later",
+   "on": "Now",
+   "seconds": 2.2
+  },
+  {
+   "type": "clock",
+   "text": "Pay now or pay later?",
+   "seconds": 3.2
+  }
+ ],
+ "post": {
+  "title": "Pay now or pay later? Same £60 #shorts",
+  "tiktok_title": "Pay now or pay later? 4 x £15 is still £60.",
+  "caption": "Pay now or pay later? A £60 basket split into 4 x £15 still costs £60, and three of those payments land on paydays you haven't had yet (illustrative). Read the terms: missed payments can cost more.\nNow or later? 👇\nNot financial advice.\n#ukmoney #budgeting #moneytips #richinlife",
+  "first_comment": "Now or later? One word 👇",
+  "tags": [
+   "uk money",
+   "budgeting",
+   "money tips",
+   "pay later"
+  ]
+ },
+ "source": "Claude, choice-first highlighter for 15 Jan (no ChatGPT draft for this date); question opens and closes it, sum second, no outro, no provider named."
+}

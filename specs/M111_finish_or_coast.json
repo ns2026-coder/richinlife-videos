@@ -1,0 +1,63 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "THE WEEK\nISN'T OVER.",
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "It's Friday.",
+    "Everyone's checked out."
+   ],
+   "seconds": 2.1
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "You don't get",
+    "half a week."
+   ],
+   "seconds": 2.1
+  },
+  {
+   "type": "picture",
+   "pic": "wide",
+   "text": "FINISH\nIT.",
+   "seconds": 2.0
+  },
+  {
+   "type": "toggles",
+   "off": "Coasting",
+   "on": "Finishing",
+   "seconds": 2.0
+  },
+  {
+   "type": "punch",
+   "text": "ALL OF IT.\nOR NONE.",
+   "seconds": 1.6
+  },
+  {
+   "type": "clock",
+   "text": "Finish or coast?",
+   "seconds": 2.6
+  }
+ ],
+ "post": {
+  "title": "It's Friday. The week isn't over #shorts",
+  "tiktok_title": "It's Friday. Everyone's checked out. You don't get half a week.",
+  "caption": "It's Friday. Everyone's checked out. You don't get half a week.\nFinish or coast? 👇\n#motivation #discipline #mindset #richinlife",
+  "first_comment": "Finish or coast? One word 👇",
+  "tags": [
+   "motivation",
+   "discipline",
+   "mindset",
+   "self improvement"
+  ]
+ },
+ "note": "10:00 identity line, text + music (ElevenLabs under the 25k long-form floor before the 2 Jan reset). Day-matched: Friday."
+}

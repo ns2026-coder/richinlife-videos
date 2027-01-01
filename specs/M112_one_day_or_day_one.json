@@ -1,0 +1,71 @@
+{
+ "frame": "square",
+ "disclaimer": "",
+ "music": 0.9,
+ "scenes": [
+  {
+   "type": "punch",
+   "text": "'ONE DAY'\nISN'T A DATE.",
+   "seconds": 1.8
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Check the calendar.",
+    "It's not on there."
+   ],
+   "seconds": 2.1
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "Monday. Saturday.",
+    "Never 'one day'."
+   ],
+   "seconds": 2.1
+  },
+  {
+   "type": "picture",
+   "pic": "summit",
+   "text": "PICK\nA DATE.",
+   "seconds": 2.1
+  },
+  {
+   "type": "paper",
+   "lines": [
+    "It's the 15th.",
+    "Today has a date."
+   ],
+   "seconds": 2.1
+  },
+  {
+   "type": "toggles",
+   "off": "One day",
+   "on": "Day one",
+   "seconds": 2.0
+  },
+  {
+   "type": "punch",
+   "text": "TODAY.\nOR NEVER.",
+   "seconds": 1.6
+  },
+  {
+   "type": "clock",
+   "text": "One day or day one?",
+   "seconds": 2.8
+  }
+ ],
+ "post": {
+  "title": "'One day' isn't a date #shorts",
+  "tiktok_title": "'One day' isn't on any calendar. Today is.",
+  "caption": "'One day' isn't on any calendar. Today is.\nOne day or day one? 👇\n#motivation #discipline #mindset #richinlife",
+  "first_comment": "One day or day one? One word 👇",
+  "tags": [
+   "motivation",
+   "discipline",
+   "mindset",
+   "self improvement"
+  ]
+ },
+ "note": "12:00 text + music (credit floor). Staircase/lift visual-test side deferred to a voiced run after the 2 Jan reset so it matches the Dan-voiced two-door side."
+}
