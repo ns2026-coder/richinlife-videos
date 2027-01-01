@@ -1,0 +1,171 @@
+{
+ "slug": "L30_weekly_money_check_in",
+ "title": "The 10-minute weekly money check-in (UK)",
+ "disclaimer": "General education only. Example figures are illustrative. Not financial advice.",
+ "beats": [
+  {
+   "say": "Ten minutes a week. That's all it takes to stop wondering where your money went. It's under nine hours across a whole year, and it might be the best habit you start this January.",
+   "tag": "[excited]",
+   "card": {
+    "kind": "number",
+    "value": "10 min",
+    "label": "A week. Under 9 hours a year.",
+    "c": "green"
+   }
+  },
+  {
+   "say": "Quick question first. How often do you actually check your bank balance? Daily, weekly, or rarely? Tell me in the comments.",
+   "tag": "",
+   "card": {
+    "kind": "question",
+    "text": "How often do you check?",
+    "options": [
+     "Daily",
+     "Weekly",
+     "Rarely"
+    ]
+   }
+  },
+  {
+   "say": "Here's the idea. Pick one time each week. Same day, same time. Sunday evening, or the day after payday. Put it in your calendar like a meeting with yourself. Because that's exactly what it is.",
+   "tag": "[curious]",
+   "card": {
+    "kind": "big",
+    "text": "Book a weekly money date",
+    "sub": "Same day, same time",
+    "c": "yellow"
+   }
+  },
+  {
+   "say": "The check-in has five steps, and it takes about ten minutes. Let's go through them.",
+   "tag": "[upbeat]",
+   "card": {
+    "kind": "list",
+    "title": "The five steps",
+    "items": [
+     "Check your balance",
+     "Scan the last 7 days",
+     "Look at the next 7 days",
+     "Move money to a goal",
+     "Write down one win"
+    ]
+   }
+  },
+  {
+   "say": "Step one. Check your balance, and don't look away. No judging. You're just finding out where you stand. Knowing is always better than guessing.",
+   "tag": "[warm]",
+   "card": {
+    "kind": "big",
+    "text": "Step 1: Check your balance",
+    "sub": "No judging. Just facts.",
+    "c": "white"
+   }
+  },
+  {
+   "say": "Step two. Scan the last seven days. Anything you don't recognise? A subscription you forgot about? A takeaway that somehow turned into three?",
+   "tag": "[curious]",
+   "card": {
+    "kind": "list",
+    "title": "Step 2: The last 7 days",
+    "items": [
+     "Anything you don't recognise?",
+     "Forgotten subscriptions?",
+     "Spending that crept up?"
+    ]
+   }
+  },
+  {
+   "say": "And here's why it matters. Say you spot one forgotten fifteen pound a month subscription. Cancel it, and that's one hundred and eighty pounds a year back in your pocket. From one ten minute check.",
+   "tag": "[dramatic pause]",
+   "card": {
+    "kind": "number",
+    "value": "£180",
+    "label": "A year from one £15 a month subscription (illustrative)",
+    "c": "green"
+   }
+  },
+  {
+   "say": "Step three. Look at the next seven days. Any bills, birthdays or plans coming up? No surprises means no panic.",
+   "tag": "",
+   "card": {
+    "kind": "big",
+    "text": "Step 3: Look ahead 7 days",
+    "sub": "Bills, birthdays, plans",
+    "c": "yellow"
+   }
+  },
+  {
+   "say": "Step four. Move some money towards a goal. Even ten pounds a week adds up to five hundred and twenty pounds by the end of the year.",
+   "tag": "[upbeat]",
+   "card": {
+    "kind": "versus",
+    "a": [
+     "Each week",
+     "£10"
+    ],
+    "b": [
+     "After a year",
+     "£520"
+    ]
+   }
+  },
+  {
+   "say": "Step five. Write down one win. You stuck to your budget, you cooked instead of ordering, you left the card at home. Small wins are what keep you coming back.",
+   "tag": "[warm]",
+   "card": {
+    "kind": "big",
+    "text": "Step 5: Write down one win",
+    "sub": "Small wins build the habit",
+    "c": "green"
+   }
+  },
+  {
+   "say": "And if you miss a week? That's fine. Don't try to catch up on everything. Just do the next one. The habit matters more than being perfect.",
+   "tag": "[curious]",
+   "card": {
+    "kind": "big",
+    "text": "Missed a week?",
+    "sub": "Just do the next one",
+    "c": "white"
+   }
+  },
+  {
+   "say": "If your check-in shows debt is getting on top of you, you're not alone. MoneyHelper offers free, confidential help.",
+   "tag": "",
+   "card": {
+    "kind": "big",
+    "text": "Need help with debt?",
+    "sub": "MoneyHelper: free, confidential guidance",
+    "c": "white"
+   }
+  },
+  {
+   "say": "So. One booked time each week. Your balance, the last seven days, the next seven days, move money to a goal, and one win. Ten minutes.",
+   "tag": "[upbeat]",
+   "card": {
+    "kind": "list",
+    "title": "Your weekly check-in",
+    "items": [
+     "Check your balance",
+     "Last 7 days",
+     "Next 7 days",
+     "Move money to a goal",
+     "One win"
+    ]
+   }
+  },
+  {
+   "say": "Start this weekend. So tell me. Which day will your money check-in be? Sunday, payday, or Friday? Drop it in the comments. I read them all.",
+   "tag": "[excited]",
+   "card": {
+    "kind": "question",
+    "text": "Which day is yours?",
+    "options": [
+     "Sunday",
+     "Payday",
+     "Friday"
+    ]
+   }
+  }
+ ]
+}
