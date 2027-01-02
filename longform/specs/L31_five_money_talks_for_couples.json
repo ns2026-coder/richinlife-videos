@@ -1,0 +1,152 @@
+{
+ "slug": "L31_five_money_talks_for_couples",
+ "title": "5 money conversations every couple should have (UK)",
+ "disclaimer": "General education only. Example figures are illustrative. Not financial advice.",
+ "beats": [
+  {
+   "say": "Five conversations. That's what stands between most couples and years of rows about money. Most money rows come from never actually talking.",
+   "tag": "[excited]",
+   "card": {
+    "kind": "number",
+    "value": "5",
+    "label": "Money talks every couple should have",
+    "c": "green"
+   }
+  },
+  {
+   "say": "Quick question before we start. Do you and your partner talk about money? Often, sometimes, or never? Tell me in the comments.",
+   "tag": "",
+   "card": {
+    "kind": "question",
+    "text": "Do you talk about money?",
+    "options": [
+     "Often",
+     "Sometimes",
+     "Never"
+    ]
+   }
+  },
+  {
+   "say": "Conversation one. Where are we right now? Both of you put everything on the table. What you earn, what you owe, what you've saved. No judging. You can't plan together if one of you is guessing.",
+   "tag": "[warm]",
+   "card": {
+    "kind": "big",
+    "text": "1: Where are we now?",
+    "sub": "Earnings, debts, savings. No judging.",
+    "c": "yellow"
+   }
+  },
+  {
+   "say": "Conversation two. How do we split the bills? Fifty fifty sounds fair, but it isn't always. If one of you earns thirty thousand pounds and the other earns twenty thousand, you could split by income instead. Sixty percent and forty percent.",
+   "tag": "[curious]",
+   "card": {
+    "kind": "big",
+    "text": "Split by income: 60% / 40%",
+    "sub": "Earns £30,000 and earns £20,000 (illustrative)",
+    "c": "yellow"
+   }
+  },
+  {
+   "say": "So on one thousand five hundred pounds of shared bills a month, that's nine hundred pounds and six hundred pounds. Both of you pay the same share of what you earn. There's no right answer, just the one you both agree on.",
+   "tag": "[dramatic pause]",
+   "card": {
+    "kind": "list",
+    "title": "£1,500 of bills a month",
+    "items": [
+     "Earns £30,000: pays £900",
+     "Earns £20,000: pays £600"
+    ]
+   }
+  },
+  {
+   "say": "Conversation three. What's our spending limit before we check with each other? Pick a number, say one hundred pounds. Anything above it, you talk first. It stops the surprise parcel turning into a row.",
+   "tag": "[upbeat]",
+   "card": {
+    "kind": "number",
+    "value": "£100",
+    "label": "Check with each other above this (illustrative)",
+    "c": "yellow"
+   }
+  },
+  {
+   "say": "And here's the other half. Each of you keeps some fun money that's yours. No questions asked. Freedom inside the plan is what makes the plan last.",
+   "tag": "[warm]",
+   "card": {
+    "kind": "big",
+    "text": "Keep your own fun money",
+    "sub": "No questions asked",
+    "c": "green"
+   }
+  },
+  {
+   "say": "Conversation four. What are we saving for? A holiday, a deposit, a wedding, a safety net. Start with the safety net. Three months of those shared bills would be four thousand five hundred pounds.",
+   "tag": "[curious]",
+   "card": {
+    "kind": "number",
+    "value": "£4,500",
+    "label": "3 months of £1,500 bills (illustrative)",
+    "c": "green"
+   }
+  },
+  {
+   "say": "Conversation five. What happens if things go wrong? A job loss, an illness, a baby. Agree now what you'd cut first, so you're not deciding in a panic.",
+   "tag": "",
+   "card": {
+    "kind": "big",
+    "text": "5: What if things go wrong?",
+    "sub": "Decide before you need to",
+    "c": "white"
+   }
+  },
+  {
+   "say": "One rule for all five. Pick a calm moment. Not payday, not after a big bill, and definitely not in the middle of an argument. A cup of tea on a Sunday works.",
+   "tag": "[upbeat]",
+   "card": {
+    "kind": "big",
+    "text": "Pick a calm moment",
+    "sub": "Never in the middle of a row",
+    "c": "yellow"
+   }
+  },
+  {
+   "say": "If the first conversation shows debt is getting on top of either of you, you're not alone. MoneyHelper offers free, confidential help.",
+   "tag": "",
+   "card": {
+    "kind": "big",
+    "text": "Need help with debt?",
+    "sub": "MoneyHelper: free, confidential guidance",
+    "c": "white"
+   }
+  },
+  {
+   "say": "So. Where are we now. How do we split the bills. Our check-in limit. What we're saving for. And what if things go wrong. Five talks.",
+   "tag": "[upbeat]",
+   "card": {
+    "kind": "list",
+    "title": "Your five money talks",
+    "items": [
+     "Where are we now?",
+     "How do we split bills?",
+     "Our check-in limit",
+     "What are we saving for?",
+     "What if it goes wrong?"
+    ]
+   }
+  },
+  {
+   "say": "So tell me. Which of these five would be the hardest conversation in your house? Drop the number in the comments. I read them all.",
+   "tag": "[excited]",
+   "card": {
+    "kind": "question",
+    "text": "Which is hardest?",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5"
+    ]
+   }
+  }
+ ]
+}
